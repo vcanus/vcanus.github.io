@@ -50,3 +50,30 @@
     background-color: var(--color-base-bg-3);
   }
 }
+// 본문 표 — 마크다운 테이블은 클래스 없는 <table> 로 나와 Bootstrap 의 .table
+// 패딩을 받지 못한다. 셀 패딩이 없어 열끼리 글자가 붙어 보이던 문제를 고친다.
+// 블로그 글(layout: post)과 제품 페이지(layout: service)가 같은 .content 를 쓴다.
+.content {
+  table {
+    font-size: 16px;
+    margin: 24px auto;
+
+    th,
+    td {
+      padding: 10px 16px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--bs-border-color);
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--color-base-text);
+      background-color: var(--color-base-bg-3);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+  }
+}
