@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <rect width="1100" height="360" fill="#f0fdf4"/>
+  <rect width="1100" height="360" rx="14" fill="#f8fafc"/>
   <text x="550" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#166534">Composable Views &amp; Reports</text>
   <text x="550" y="60" text-anchor="middle" font-size="13" fill="#15803d">Real-time visualization of large-scale data · interactive exploration and alerts</text>
 

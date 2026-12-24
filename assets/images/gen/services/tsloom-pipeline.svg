@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="100%" role="img"
      aria-label="The common setup splits into separate products joined by integration work, while TSLoom runs on one canvas">
+  <rect width="880" height="360" rx="14" fill="#f8fafc"/>
 <style>
  .t{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif}
  .lbl{font-size:13px;fill:#5b6678;letter-spacing:.2px}
