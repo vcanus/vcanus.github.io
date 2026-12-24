@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <rect width="1100" height="380" fill="#ecfeff"/>
+  <rect width="1100" height="380" rx="14" fill="#f8fafc"/>
   <text x="550" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#0e7490">Workflow Assembly</text>
   <text x="550" y="60" text-anchor="middle" font-size="13" fill="#0891b2">Node-based workflow design · automated operation on distributed infrastructure</text>
 

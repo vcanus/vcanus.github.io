@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="100%" role="img"
      aria-label="흔한 구성은 제품이 나뉘어 사이를 연동 개발로 잇지만, TSLoom 은 한 캔버스에서 이어진다">
+  <rect width="880" height="360" rx="14" fill="#f8fafc"/>
 <style>
  .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
  .lbl{font-size:13px;fill:#5b6678;letter-spacing:.3px}
