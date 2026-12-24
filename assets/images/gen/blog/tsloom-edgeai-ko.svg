@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <rect width="1100" height="440" fill="#f8fafc"/>
+  <text x="550" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#1e3a8a">모델 운용 — 관찰에서 교체, 되돌리기까지</text>
+  <text x="550" y="58" text-anchor="middle" font-size="13" fill="#7e22ce">워크플로우는 그대로 두고 모델 버전만 바뀝니다 · 이전 버전은 남습니다</text>
+
+  <!-- 6 단계 -->
+  <g>
+    <!-- 1 지켜봄 -->
+    <rect x="44" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="74" cy="110" r="15" fill="#3b82f6"/><text x="74" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+    <text x="60" y="152" font-size="13" font-weight="700" fill="#1e3a8a">관찰</text>
+    <text x="60" y="174" font-size="10.5" fill="#475569">운영 중인 모델의</text>
+    <text x="60" y="190" font-size="10.5" fill="#475569">판정을 계속 기록</text>
+    <text x="60" y="206" font-size="10.5" fill="#64748b">들어오는 자료도 함께</text>
+    <polygon points="200,140 212,146 200,152" fill="#3b82f6"/>
+
+    <!-- 2 파악 -->
+    <rect x="216" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="246" cy="110" r="15" fill="#3b82f6"/><text x="246" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+    <text x="232" y="152" font-size="13" font-weight="700" fill="#1e3a8a">인식</text>
+    <text x="232" y="174" font-size="10.5" fill="#475569">기준을 벗어나면</text>
+    <text x="232" y="190" font-size="10.5" fill="#475569">담당자에게 알림</text>
+    <text x="232" y="206" font-size="10.5" fill="#64748b">무엇이 달라졌는지</text>
+    <polygon points="372,140 384,146 372,152" fill="#3b82f6"/>
+
+    <!-- 3 재학습 -->
+    <rect x="388" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="418" cy="110" r="15" fill="#3b82f6"/><text x="418" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+    <text x="404" y="152" font-size="13" font-weight="700" fill="#1e3a8a">재학습</text>
+    <text x="404" y="174" font-size="10.5" fill="#475569">최근 현장 자료로</text>
+    <text x="404" y="190" font-size="10.5" fill="#475569">새 버전을 학습</text>
+    <text x="404" y="206" font-size="10.5" fill="#64748b">일정 또는 신호로</text>
+    <polygon points="544,140 556,146 544,152" fill="#3b82f6"/>
+
+    <!-- 4 나란히 비교 (강조) -->
+    <rect x="560" y="80" width="152" height="132" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+    <circle cx="590" cy="110" r="15" fill="#ffffff"/><text x="590" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">4</text>
+    <text x="576" y="152" font-size="13" font-weight="700" fill="#ffffff">비교 검증</text>
+    <text x="576" y="174" font-size="10.5" fill="#dbeafe">지금 버전과 같은</text>
+    <text x="576" y="190" font-size="10.5" fill="#dbeafe">같은 자료로 대조</text>
+    <text x="576" y="206" font-size="10.5" fill="#93c5fd">나아졌을 때만 후보</text>
+    <polygon points="716,140 728,146 716,152" fill="#3b82f6"/>
+
+    <!-- 5 교체 (강조) -->
+    <rect x="732" y="80" width="152" height="132" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+    <circle cx="762" cy="110" r="15" fill="#ffffff"/><text x="762" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">5</text>
+    <text x="748" y="152" font-size="13" font-weight="700" fill="#ffffff">교체</text>
+    <text x="748" y="174" font-size="10.5" fill="#dbeafe">자동 또는 승인 후</text>
+    <text x="748" y="190" font-size="10.5" fill="#dbeafe">운영 중인 노드에 적용</text>
+    <text x="748" y="206" font-size="10.5" fill="#93c5fd">워크플로우 정지 없음</text>
+    <polygon points="888,140 900,146 888,152" fill="#3b82f6"/>
+
+    <!-- 6 되돌리기 -->
+    <rect x="904" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="934" cy="110" r="15" fill="#3b82f6"/><text x="934" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">6</text>
+    <text x="920" y="152" font-size="13" font-weight="700" fill="#1e3a8a">되돌리기</text>
+    <text x="920" y="174" font-size="10.5" fill="#475569">이전 버전이 남아</text>
+    <text x="920" y="190" font-size="10.5" fill="#475569">언제든 복귀</text>
+    <text x="920" y="206" font-size="10.5" fill="#64748b">한 번에 되돌립니다</text>
+  </g>
+
+  <!-- 교체 방식 -->
+  <rect x="44" y="228" width="490" height="118" rx="10" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="60" y="252" font-size="13" font-weight="700" fill="#1e3a8a">교체 방식은 고르실 수 있습니다</text>
+
+  <rect x="60" y="264" width="130" height="26" rx="13" fill="#3b82f6"/>
+  <text x="125" y="282" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">자동 교체</text>
+  <text x="202" y="282" font-size="11" fill="#475569">기준을 넘으면 바로 교체됩니다. 사람이 개입하지 않습니다.</text>
+
+  <rect x="60" y="298" width="130" height="26" rx="13" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="125" y="316" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">승인 후 교체</text>
+  <text x="202" y="316" font-size="11" fill="#475569">비교 결과를 받아 보고 담당자가 정합니다.</text>
+
+  <text x="60" y="338" font-size="10.5" fill="#64748b">공정마다 따로 고를 수 있습니다.</text>
+
+  <!-- 판 보관 -->
+  <rect x="546" y="228" width="510" height="118" rx="10" fill="#0f172a"/>
+  <text x="562" y="252" font-size="13" font-weight="700" fill="#ffffff">버전 보관 — 무엇으로 만든 버전인지 남습니다</text>
+
+  <g font-size="10.5" font-weight="600">
+    <rect x="562" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="589" y="280" text-anchor="middle" fill="#cbd5e1">v1</text>
+    <rect x="624" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="651" y="280" text-anchor="middle" fill="#cbd5e1">v2</text>
+    <rect x="686" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="713" y="280" text-anchor="middle" fill="#cbd5e1">v3</text>
+    <rect x="748" y="264" width="86" height="24" rx="12" fill="#3b82f6"/><text x="791" y="280" text-anchor="middle" fill="#ffffff">v4 · 운영 중</text>
+    <rect x="842" y="264" width="80" height="24" rx="12" fill="#1e293b" stroke="#475569"/><text x="882" y="280" text-anchor="middle" fill="#64748b">후보</text>
+  </g>
+
+  <text x="562" y="310" font-size="11" fill="#cbd5e1">버전마다 — 학습에 쓴 자료 범위 · 비교 결과 · 올린 사람 · 올린 시각</text>
+  <text x="562" y="330" font-size="11" fill="#cbd5e1">밖에서 만든 모델도 패키지로 들여옵니다 — ONNX · manifest</text>
+
+  <!-- 하단 띠 -->
+  <rect x="44" y="358" width="325" height="60" rx="10" fill="#eff6ff"/>
+  <text x="62" y="382" font-size="12" font-weight="700" fill="#1e3a8a">워크플로우는 다시 구성하지 않습니다</text>
+  <text x="62" y="402" font-size="10.5" fill="#1e40af">앞뒤 노드는 그대로. 모델 버전만 바뀝니다.</text>
+
+  <rect x="387" y="358" width="326" height="60" rx="10" fill="#eff6ff"/>
+  <text x="405" y="382" font-size="12" font-weight="700" fill="#1e3a8a">바뀐 이력이 남습니다</text>
+  <text x="405" y="402" font-size="10.5" fill="#1e40af">누가 · 언제 · 어느 버전에서 어느 버전으로.</text>
+
+  <rect x="731" y="358" width="325" height="60" rx="10" fill="#eff6ff"/>
+  <text x="749" y="382" font-size="12" font-weight="700" fill="#1e3a8a">학습도 워크플로우 안에서</text>
+  <text x="749" y="402" font-size="10.5" fill="#1e40af">학습 실험 추적 · 모델 카탈로그 등록.</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="100%" role="img"
+     aria-label="From one machine to many plants, grown as far as you need">
+<style>
+ .t{font-family:-apple-system,"Segoe UI",Roboto,sans-serif}
+ .cap{font-size:16px;font-weight:700;fill:#10151f}
+ .sub{font-size:12px;fill:#5b6678}
+ .step{font-size:13.5px;font-weight:700;fill:#1d4ed8}
+ .bx{font-size:11.5px;font-weight:700;fill:#10151f}
+ .bw{font-size:11.5px;font-weight:700;fill:#ffffff}
+ .sm{font-size:11px;fill:#5b6678}
+ .xs{font-size:10px;fill:#8a94a5}
+ .ft{font-size:12px;font-weight:700;fill:#1d4ed8}
+</style>
+<g class="t">
+ <text x="440" y="24" text-anchor="middle" class="cap">Three shapes — pick the one your scale calls for</text>
+ <text x="440" y="45" text-anchor="middle" class="sub">Start at the left and move right whenever you need to</text>
+
+ <rect x="24" y="62" width="262" height="212" rx="10" fill="#ffffff" stroke="#d9dfe8"/>
+ <text x="155" y="88" text-anchor="middle" class="step">All on one</text>
+ <rect x="63" y="104" width="184" height="86" rx="8" fill="#f7faff" stroke="#1d6fe0" stroke-width="1.6"/>
+ <text x="155" y="130" text-anchor="middle" class="bx">A single server</text>
+ <text x="155" y="150" text-anchor="middle" class="sm">Decisions · training · views</text>
+ <text x="155" y="170" text-anchor="middle" class="xs">all in the same place</text>
+ <text x="155" y="216" text-anchor="middle" class="sm">One machine · one line</text>
+ <text x="155" y="238" text-anchor="middle" class="xs">Where you start small</text>
+ <text x="155" y="260" text-anchor="middle" class="xs">An edge PC is enough</text>
+ <polygon points="290,160 304,168 290,176" fill="#1d6fe0"/>
+
+ <rect x="308" y="62" width="262" height="212" rx="10" fill="#ffffff" stroke="#d9dfe8"/>
+ <text x="439" y="88" text-anchor="middle" class="step">Floor + centre</text>
+ <rect x="325" y="104" width="104" height="86" rx="8" fill="#f7faff" stroke="#1d6fe0" stroke-width="1.6"/>
+ <text x="377" y="130" text-anchor="middle" class="bx">Floor</text>
+ <text x="377" y="150" text-anchor="middle" class="sm">Decides beside</text>
+ <text x="377" y="168" text-anchor="middle" class="sm">the equipment</text>
+ <path d="M429 147 H449" stroke="#1d6fe0" stroke-width="1.8"/>
+ <rect x="449" y="104" width="104" height="86" rx="8" fill="#1d4ed8"/>
+ <text x="501" y="130" text-anchor="middle" class="bw">Centre</text>
+ <text x="501" y="150" text-anchor="middle" style="font-size:11px;fill:#dbeafe">Training · ops</text>
+ <text x="501" y="168" text-anchor="middle" style="font-size:11px;fill:#dbeafe">Views · records</text>
+ <text x="439" y="216" text-anchor="middle" class="sm">The line rides out a brief outage</text>
+ <text x="439" y="238" text-anchor="middle" class="xs">Raw data stays where it is</text>
+ <text x="439" y="260" text-anchor="middle" class="xs">When a decision has to be fast</text>
+ <polygon points="574,160 588,168 574,176" fill="#1d6fe0"/>
+
+ <rect x="592" y="62" width="262" height="212" rx="10" fill="#ffffff" stroke="#d9dfe8"/>
+ <text x="723" y="88" text-anchor="middle" class="step">As far as you need</text>
+ <rect x="619" y="98" width="90" height="72" rx="8" fill="#c7dcf8" stroke="#ffffff" stroke-width="2"/>
+ <rect x="612" y="105" width="90" height="72" rx="8" fill="#e8f1fd" stroke="#ffffff" stroke-width="2"/>
+ <rect x="605" y="112" width="90" height="72" rx="8" fill="#ffffff" stroke="#1d6fe0" stroke-width="1.8"/>
+ <text x="650" y="136" text-anchor="middle" class="bx">Floor</text>
+ <text x="650" y="155" text-anchor="middle" class="sm">One more per</text>
+ <text x="650" y="172" text-anchor="middle" class="sm">process added</text>
+ <path d="M695 148 H736" stroke="#1d6fe0" stroke-width="1.8"/>
+ <rect x="754" y="98" width="90" height="72" rx="8" fill="#9dbcf2" stroke="#ffffff" stroke-width="2"/>
+ <rect x="747" y="105" width="90" height="72" rx="8" fill="#5486e5" stroke="#ffffff" stroke-width="2"/>
+ <rect x="740" y="112" width="90" height="72" rx="8" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.8"/>
+ <text x="785" y="136" text-anchor="middle" class="bw">Centre</text>
+ <text x="785" y="155" text-anchor="middle" style="font-size:11px;fill:#dbeafe">More servers</text>
+ <text x="785" y="172" text-anchor="middle" style="font-size:11px;fill:#dbeafe">as load grows</text>
+ <text x="723" y="216" text-anchor="middle" class="sm">Both sides grow</text>
+ <text x="723" y="238" text-anchor="middle" class="xs">Training and operations stay in one place</text>
+ <text x="723" y="260" text-anchor="middle" class="xs">More than one plant, or heavy load</text>
+
+ <rect x="24" y="290" width="830" height="52" rx="10" fill="#eef4fd" stroke="#bfd4f5"/>
+ <text x="440" y="312" text-anchor="middle" class="ft">The workflow, the views and the access rules are the same in all three</text>
+ <text x="440" y="332" text-anchor="middle" class="sm">On-premises · cloud · air-gapped — changing the shape never means building it again</text>
+</g></svg>
