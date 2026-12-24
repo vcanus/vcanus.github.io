@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="100%" role="img"
      aria-label="현장 판정은 1 밀리초 안팎, 클라우드 왕복 구성은 수십 밀리초가 더 든다">
+  <rect width="880" height="250" rx="14" fill="#f8fafc"/>
 <style>
  .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
  .cap{font-size:15px;font-weight:700;fill:#10151f}

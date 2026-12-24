@@ -59,7 +59,7 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 
 > Assemble. Connect. Decide. Show. Keep the models right. Run it anywhere.
 
-### 1 · Workflow assembly
+### 1. Workflow assembly
 
 **Build it by connecting nodes. Let AI write the first draft.**
 
@@ -73,7 +73,7 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 
 *An anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
 
-### 2 · Connectivity and data
+### 2. Connectivity and data
 
 **It reads from the equipment and talks to the systems you already run.**
 
@@ -85,7 +85,7 @@ Outward, TSLoom connects both ways to the **FDC, EDS, VM, MES and ERP** you alre
 
 *On the scope of integration — those systems differ by product and by site, so **an integration node is built against your interface** and that work comes with the project. The scope of it is one node, and workflows already running are left alone.*
 
-### 3 · Prediction and diagnosis
+### 3. Prediction and diagnosis
 
 **Know early. Say why.**
 
@@ -108,7 +108,7 @@ You don't need a library of past failures. The models **learn what normal looks 
 
 *Not one number, but the grounds for it — threshold, operating mode, clustering.*
 
-### 4 · Composable views and reporting
+### 4. Composable views and reporting
 
 **Views assemble the way workflows do. You won't need a separate BI tool.**
 
@@ -122,7 +122,7 @@ You aren't picking from a fixed set of widgets — **you compose the widget itse
 
 *Values bound to each point on the drawing refresh with every roll. Only dryer zone 3 is flagged.*
 
-### 5 · Model operations
+### 5. Model operations
 
 **Still right six months from now.**
 
@@ -132,7 +132,7 @@ Accuracy decays. Machines are changed, materials are changed, seasons turn. TSLo
 
 ![Training through deployment, performance watch and version swap, as one cycle](/assets/images/gen/services/tsloom-edgeai.svg)
 
-### 6 · Deployment, operations and security
+### 6. Deployment, operations and security
 
 **From one machine to many plants — grown as far as you need.**
 
