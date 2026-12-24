@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <rect width="1100" height="380" fill="#ecfeff"/>
+  <text x="550" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#0e7490">워크플로우 조립</text>
+  <text x="550" y="60" text-anchor="middle" font-size="13" fill="#0891b2">노드를 연결하는 워크플로우 설계 · 분산 인프라의 자동 운영</text>
+
+  <!-- Canvas mock -->
+  <rect x="40" y="90" width="600" height="270" rx="10" fill="#0f172a"/>
+  <text x="55" y="115" font-size="12" font-weight="700" fill="#67e8f9">워크플로우 캔버스</text>
+
+  <!-- Source -->
+  <rect x="70" y="140" width="110" height="50" rx="8" fill="#06b6d4"/>
+  <text x="125" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Source</text>
+  <text x="125" y="178" text-anchor="middle" font-size="10" fill="#cffafe">데이터 수집</text>
+
+  <!-- Process -->
+  <rect x="220" y="140" width="110" height="50" rx="8" fill="#0891b2"/>
+  <text x="275" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Process</text>
+  <text x="275" y="178" text-anchor="middle" font-size="10" fill="#cffafe">전처리·집계</text>
+
+  <!-- ML -->
+  <rect x="370" y="140" width="110" height="50" rx="8" fill="#7c3aed"/>
+  <text x="425" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">ML 추론</text>
+  <text x="425" y="178" text-anchor="middle" font-size="10" fill="#e9d5ff">모델 적용</text>
+
+  <!-- Sink -->
+  <rect x="520" y="140" width="100" height="50" rx="8" fill="#10b981"/>
+  <text x="570" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">시각화</text>
+
+  <!-- connections -->
+  <line x1="180" y1="165" x2="220" y2="165" stroke="#67e8f9" stroke-width="2"/>
+  <line x1="330" y1="165" x2="370" y2="165" stroke="#67e8f9" stroke-width="2"/>
+  <line x1="480" y1="165" x2="520" y2="165" stroke="#67e8f9" stroke-width="2"/>
+
+  <!-- distributed nodes -->
+  <text x="55" y="225" font-size="12" font-weight="700" fill="#67e8f9">분산 인프라 · 자동 운영</text>
+  <g>
+    <rect x="70" y="240" width="100" height="60" rx="8" fill="#1e293b" stroke="#22c55e"/>
+    <text x="120" y="260" text-anchor="middle" font-size="11" fill="#86efac">● 정상 노드</text>
+    <text x="120" y="278" text-anchor="middle" font-size="10" fill="#cbd5e1">저부하</text>
+    <text x="120" y="295" text-anchor="middle" font-size="10" fill="#86efac">healthy</text>
+
+    <rect x="180" y="240" width="100" height="60" rx="8" fill="#1e293b" stroke="#eab308"/>
+    <text x="230" y="260" text-anchor="middle" font-size="11" fill="#fde68a">● 정상 노드</text>
+    <text x="230" y="278" text-anchor="middle" font-size="10" fill="#cbd5e1">중부하</text>
+    <text x="230" y="295" text-anchor="middle" font-size="10" fill="#fde68a">healthy</text>
+
+    <rect x="290" y="240" width="100" height="60" rx="8" fill="#1e293b" stroke="#ef4444"/>
+    <text x="340" y="260" text-anchor="middle" font-size="11" fill="#fca5a5">✕ 장애 노드</text>
+    <text x="340" y="278" text-anchor="middle" font-size="10" fill="#cbd5e1">자동 격리</text>
+    <text x="340" y="295" text-anchor="middle" font-size="10" fill="#fca5a5">↺ Failover</text>
+
+    <rect x="400" y="240" width="100" height="60" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-dasharray="4,4"/>
+    <text x="450" y="260" text-anchor="middle" font-size="11" fill="#67e8f9">+ 신규 노드</text>
+    <text x="450" y="278" text-anchor="middle" font-size="10" fill="#cbd5e1">동적 추가</text>
+    <text x="450" y="295" text-anchor="middle" font-size="10" fill="#67e8f9">scaling-out</text>
+
+    <rect x="510" y="240" width="110" height="60" rx="8" fill="#1e293b" stroke="#0d9488" stroke-dasharray="4,4"/>
+    <text x="565" y="260" text-anchor="middle" font-size="11" fill="#5eead4">+ 대기 풀</text>
+    <text x="565" y="278" text-anchor="middle" font-size="10" fill="#cbd5e1">정책대로 유지</text>
+    <text x="565" y="295" text-anchor="middle" font-size="10" fill="#5eead4">on demand</text>
+  </g>
+
+  <text x="55" y="335" font-size="11" fill="#cbd5e1">자동 장애 대응 · 즉시 배정 · 운영 이력 관리</text>
+
+  <!-- features panel -->
+  <rect x="660" y="90" width="400" height="270" rx="10" fill="#ffffff" stroke="#0891b2"/>
+  <text x="675" y="115" font-size="14" font-weight="700" fill="#0e7490">워크플로우 설계</text>
+  <text x="675" y="135" font-size="11" fill="#155e75">• 드래그 앤 드롭 기반 편집기</text>
+  <text x="675" y="153" font-size="11" fill="#155e75">• 수집→처리→추론→시각화 단일 캔버스</text>
+  <text x="675" y="171" font-size="11" fill="#155e75">• 개발자가 아니어도 다루는 캔버스 환경</text>
+  <text x="675" y="189" font-size="11" fill="#155e75">• 재사용 워크플로우 템플릿</text>
+  <text x="675" y="207" font-size="11" fill="#155e75">• 버전 관리 · 원클릭 배포</text>
+
+  <text x="675" y="235" font-size="14" font-weight="700" fill="#0e7490">고가용성 분산 인프라</text>
+  <text x="675" y="255" font-size="11" fill="#155e75">• 운영 환경에 맞는 동적 노드 배치</text>
+  <text x="675" y="273" font-size="11" fill="#155e75">• 정책 기반 대기 풀 유지</text>
+  <text x="675" y="291" font-size="11" fill="#155e75">• 라인을 멈추지 않고 노드 추가 · 교체</text>
+  <text x="675" y="309" font-size="11" fill="#155e75">• 배정 호스트에서 자동 복구</text>
+  <text x="675" y="327" font-size="11" fill="#155e75">• 대기 풀에서 즉시 배정</text>
+  <text x="675" y="345" font-size="11" fill="#155e75">• 워크플로우 실시간 상태 모니터링</text>
+</svg>

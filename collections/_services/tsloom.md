@@ -1,6 +1,6 @@
 ---
 title: "TSLoom"
-description: "Distributed Industrial Time-Series Data Platform"
+description: "An industrial workflow platform — built by connecting field-proven nodes"
 date: 2023-12-15
 weight: 1
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/tsloom-hero.webp"
 hero:
   enabled: true
   heading: "TSLoom"
-  sub_heading: "Distributed Industrial Time-Series Data Platform"
+  sub_heading: "Acquisition to decision to keeping the models right — an industrial workflow platform built by connecting field-proven nodes"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,182 +33,191 @@ hero:
         style: "primary"
 ---
 
-## TSLoom — Distributed Industrial Time-Series Data Platform
+**TSLoom gathers data from the factory floor, analyzes it, catches trouble before it surfaces, and turns the result into live views and inspection reports.** When a model goes stale, it notices and retrains.
 
-**TSLoom** is an integrated platform that **collects, processes, analyzes, and visualizes** diverse industrial data in real time. Built on a distributed **Workflow Engine**, it connects the journey from data to decision in a single pipeline — supporting digital transformation across **semiconductor, battery, and smart-factory** industries.
+You can build every piece of that from scratch. But connecting nodes that already run in production is faster, simpler, and gets it right more often.
 
-**Six Core Pillars**
-
-- **Diverse Data Connectivity** — Unified integration of heterogeneous industrial equipment and IT systems
-- **Real-Time Data Processing** — Stable real-time processing tailored to industrial environments
-- **High-Performance Visualization & Analytics** — Intuitive visualization of large-scale data
-- **Edge · AI · MLOps Integration** — Simplified AI model development and operations
-- **Visual Workflow** — No-code / low-code based operational automation
-- **Enterprise Security** — Security framework aligned with industrial and regulatory environments
+![One canvas carries you from acquisition to inspection report](/assets/images/gen/services/tsloom-pipeline.svg)
 
 ---
 
-## Business Value — Turning Field Challenges into Outcomes
+## The problem on the floor — data piles up, decisions don't follow
 
-TSLoom addresses persistent industrial challenges — difficult data integration, heavy analytics setup, and operational efficiency limits — through one unified platform.
+Most plants get stuck at the same point. It breaks in **three places** — gathering the data, analyzing it, and getting the answer back to the floor.
 
-<img src="/assets/images/gen/services/tsloom-business-value.svg" alt="TSLoom business value overview" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+| | |
+|---|---|
+| **The data** | Averaged and summarised on the way in, so whatever happened in between never reaches the record |
+| **The analysis** | Every new process starts from a specification again, and a changed machine or product puts the tuning out. Even a tuned model loses accuracy over time |
+| **The connection** | It doesn't reach the MES and FDC you already run, so someone carries the numbers across — and what the decision was based on isn't kept |
 
-**Industry Applications**
-
-- **Semiconductor** — Process monitoring, virtual metrology, defect classification, and other quality management areas
-- **Battery** — Charge/discharge analytics, lifespan prediction, and operational optimization
-- **Smart Factory** — Predictive maintenance and equipment efficiency improvement
-
-> Industrial data is still significantly underutilized. TSLoom shortens the path from data collection to decision-making, turning data into operational value.
+Where it breaks differs by plant — a smaller manufacturer has nobody to own it, a large one struggles to widen it process by process, and semiconductor and display need resolution and traceability.
 
 ---
 
-## Architecture Overview
+## Six things, inside one product, that follow from each other
 
-The **Workflow Engine** connects data ingestion, processing, inference, and visualization into a single pipeline. Designed to scale flexibly on top of distributed infrastructure tailored to operational environments.
+> Assemble. Connect. Decide. Show. Keep the models right. Run it anywhere.
 
-<img src="/assets/images/gen/services/tsloom-architecture.svg" alt="TSLoom architecture overview" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+### 1 · Workflow assembly
 
----
+**Build it by connecting nodes. Let AI write the first draft.**
 
-## Capability 1 — Diverse Data Connectivity
+You lay out the path from acquisition to decision as nodes on a canvas. Those nodes already run in the field, so the work is **choosing and connecting** rather than building.
 
-Unifies heterogeneous industrial equipment, IT systems, and cloud services in one platform. New connectors can be added at runtime via a **plugin-based architecture**.
+- Connect nodes on a canvas, from a library of field-proven nodes and a marketplace
+- AI drafts the workflow for you — **optional**
+- Missing a node? Write and test one in the browser editor
 
-<img src="/assets/images/gen/services/tsloom-multisource.svg" alt="Diverse Data Connectivity" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+![The TSLoom workflow canvas](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
-**Industrial Equipment Integration**
-- Industrial fieldbus protocol support
-- Major CNC controller integration
-- Industrial DAQ device connectivity
+*An anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
 
-**Data Infrastructure Integration**
-- Wide range of database integration (relational · non-relational · time-series)
-- Cloud environment support
+### 2 · Connectivity and data
 
-**External System Integration**
-- Message-based communication and standard API integration
-- Native integration with MES · ERP and other enterprise systems
-- Plugin-based extensible ecosystem
+**It reads from the equipment and talks to the systems you already run.**
 
----
+PLCs, CNCs, motion controllers, robots, DAQ, vision cameras and metrology arrive the same way wherever they sit. Time-series ingest runs at **700,000 points a second or more on a single server** — add servers and it scales at 80 % efficiency.
 
-## Capability 2 — Real-Time Data Processing
+Outward, TSLoom connects both ways to the **FDC, EDS, VM, MES and ERP** you already run, **extending what they do.** Where your MES has not reached a process, a built-in MES layer covers that part alone.
 
-Processes large-scale time-series data with the responsiveness and reliability that industrial environments require.
+![Equipment, devices and sensors arrive the same way wherever they sit](/assets/images/gen/services/tsloom-multisource.svg)
 
-<img src="/assets/images/gen/services/tsloom-latency.svg" alt="Real-Time Data Processing" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+*On the scope of integration — those systems differ by product and by site, so **an integration node is built against your interface** and that work comes with the project. The scope of it is one node, and workflows already running are left alone.*
 
-**Processing Performance**
-- Low-latency, high-throughput data processing tailored to industrial environments
-- Simultaneous real-time processing of multiple channels
+### 3 · Prediction and diagnosis
 
-**Multi-Stream Integrated Processing**
-- Inline data transformation and aggregation
-- Event-based triggers and routing
-- Window-based statistical processing
-- Hierarchical multi-source orchestration
+**Know early. Say why.**
 
-**Data Reliability**
-- Multi-stream timeline alignment
-- Real-time outlier and missing-value detection and correction
-- Lossless message ingestion
+You don't need a library of past failures. The models **learn what normal looks like** and flag departures from it. Where the quality measurement won't come back for hours, they predict the result before it arrives.
 
----
+- Anomaly detection — trains on normal data alone, scores continuously, adapts thresholds
+- Operating events and timing — state transitions and elapsed time, for diagnosing the machine itself
+- Process and quality prediction — late-arriving ground truth, forecast fusion
+- Decision context — rule registry, decision history, asset structure, physical units
+- Cause analysis — ranked causes with a way to check each, and remediation guidance — **optional**
+- Combined decisions — time series and imagery judged together in one workflow
 
-## Capability 3 — High-Performance Visualization & Analytics
+**You can start without adding a single sensor.** The process data and operating events your controllers already publish are enough to catch wear, clogging and leakage early — state transitions and elapsed time shift before the waveform does.
 
-Visualizes large-scale data quickly and provides an interactive environment so operators can analyze and respond immediately.
+**It analyses in numbers and explains against the equipment.** Judging from the data is the workflow's job; reading it against the equipment and the physics is the AI service's job. That turns into a sentence: dryer zone 3 ran 3.3 °C over its limit, and over the same stretch line speed dropped, so dwell time rose. **Moving the machine is for people.**
 
-<img src="/assets/images/gen/services/tsloom-visualization.svg" alt="High-Performance Visualization & Analytics" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+**Remaining useful life (RUL) runs on the same node structure — not "so many days left", but how urgently it needs attention.**
 
-**Visualization Engine**
-- Accelerated high-performance chart rendering
-- Real-time rendering of large-scale time-series data
-- Diverse scientific charts (time-series · spectrum · heatmap, and more)
-- Equipment status visualization and video stream integration
+![Anomaly score and alarm threshold on one widget](/assets/images/gen/services/tsloom-dashboard.jpg)
 
-**Dashboard Operations**
-- User-defined widget placement and customizable layouts
-- Concurrent display of multiple data sources
-- Dashboard saving · sharing · permission management
+*Not one number, but the grounds for it — threshold, operating mode, clustering.*
 
-**Interactive Analytics**
-- Threshold-based alarms and event log
-- Time-series exploration (zoom · pan · range select)
-- Data history lookup and export to common formats
+### 4 · Composable views and reporting
 
----
+**Views assemble the way workflows do. You won't need a separate BI tool.**
 
-## Capability 4 — Edge · AI · MLOps Integration
+You aren't picking from a fixed set of widgets — **you compose the widget itself from primitives.** Drop measurement points onto a process drawing and bind data to them.
 
-Provides an AI operations architecture that combines edge and central environments. Model development, deployment, operations, and retraining are all handled within an integrated environment.
+- Real-time charts over large time-series, analysis charts by type
+- Callout — compose widgets from primitives
+- Edit report forms, show tolerances, export
 
-<img src="/assets/images/gen/services/tsloom-edgeai.svg" alt="Edge · AI · MLOps Integration" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+![A Callout view with measurement points placed on a process drawing](/assets/images/gen/services/tsloom-callout-view.jpg)
 
-**AI Model Development Environment**
-- Standard data processing · analytics · trigger nodes
-- Algorithm support across multiple programming languages
-- Multimodal data inputs
-- Experiment tracking and version control
+*Values bound to each point on the drawing refresh with every roll. Only dryer zone 3 is flagged.*
 
-**Edge–Central Tiered Inference**
-- Combines fast first-pass diagnosis at the edge with deep analysis in central environments
-- Automatic data routing aligned with the operating environment
-- Real-time monitoring of model performance metrics
+### 5 · Model operations
 
-**MLOps Automation**
-- Automated pipeline from training to deployment
-- Model versioning and catalog (Model Registry)
-- Automated model performance monitoring
-- Gradual rollout and rollback support
+**Still right six months from now.**
+
+Accuracy decays. Machines are changed, materials are changed, seasons turn. TSLoom **notices the decay itself** and trains a fresh version. What it does not do is **put that version straight into production** — it runs on the same data as the live one first, and becomes a candidate only if it does better.
+
+**Watch → notice → retrain → compare → swap → roll back.** The swap is automatic or on your engineer's approval, chosen per process. It is applied to the node already running, and **the workflow is not rebuilt.**
+
+![Training through deployment, performance watch and version swap, as one cycle](/assets/images/gen/services/tsloom-edgeai.svg)
+
+### 6 · Deployment, operations and security
+
+**From one machine to many plants — grown as far as you need.**
+
+For a single machine or one line, **decisions, training, views and records all sit on one server.** When a decision has to be fast, **only the deciding moves out** to the equipment; grow further and both floor and centre grow.
+
+**Growing never means rebuilding the workflow.** The workflow, the views and the access rules are the same in all three. Install every component on your own servers and run with no outbound connection, or run it in the cloud.
+
+![You only choose where the same workflow runs](/assets/images/gen/services/tsloom-deployment.svg)
+
+- Edge inference, training servers and operations servers deployed separately
+- On-premises, cloud, or air-gapped operation
+- Per-role page access, audit history, node credential rotation before expiry
+- Security packs — control network, plant IT logs, response tiers (observe, block, isolate)
 
 ---
 
-## Capability 5 — Visual Workflow & Operational Automation
+## Proven on public benchmarks
 
-Design data flows on a no-code / low-code canvas and run them reliably on distributed infrastructure.
+| Dataset | Result |
+|---|---|
+| **Anomaly detection** — DCASE 2020 Task 2 (fan) | Mean AUC **0.837** across machine IDs. Official baseline 0.658, best reported challenge result 0.823 |
+| **Prediction** — public run-to-failure datasets (XJTU-SY, FEMTO) | Data from machines actually run to failure. **In most cases the sign appeared well before half the service life had elapsed** |
 
-<img src="/assets/images/gen/services/tsloom-workflow.svg" alt="Visual Workflow & Operational Automation" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
-
-**Workflow Design**
-- Drag-and-drop editor
-- Single-canvas authoring: ingest → process → infer → visualize
-- No-code environment accessible to non-developers
-- Reusable workflow templates
-
-**High-Availability Distributed Infrastructure**
-- Dynamic node placement aligned with the operating environment
-- Load-based automatic scaling
-- Hot-swap node operations
-
-**Operational Automation**
-- Automatic failure response and continuous service operation
-- Zero-downtime deployment and operational history management
-- Real-time workflow status monitoring
+Every algorithm used in that validation **ships as a production node**, so we can reproduce the same result on your data.
 
 ---
 
-## Capability 6 — Enterprise Security & Regulatory Compliance
+## What changes
 
-Designed to satisfy security policies and regulatory requirements expected in industrial, financial, and public-sector environments.
+![The span between the first sign and failure is your time to act](/assets/images/gen/services/tsloom-earlywarning.svg)
 
-<img src="/assets/images/gen/services/tsloom-security.svg" alt="Enterprise Security & Regulatory Compliance" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+| | Before | After |
+|---|---|---|
+| **The data** | Averaged and summarised on the way in | Full signal resolution — **700,000 points per second** |
+| **Building it** | A development project per process, starting from a specification | Connect field-proven nodes; your own engineers can change it afterward |
+| **Process anomalies** | Find the cause after the line has stopped | Catch the departure from normal early, and keep time to act |
+| **Process outcomes** | Wait for the measurement before responding | Predict the result and adjust conditions ahead of it |
+| **Cause analysis** | A hypothesis formed from numbers and charts | Equipment structure and physics are read, causes ranked with a way to check each |
+| **Keeping models current** | Someone has to notice, and the swap is done by hand | Decay detected automatically, retraining follows, swap automatic or on approval |
+| **Views and reports** | Buy an analysis tool, then develop the integration | Boards, widgets and inspection reports from the same platform |
+| **Existing systems** | A new system collides with the MES you already run | It integrates with FDC and MES and extends what they do |
+| **System topology** | A change in topology means building it again | Start on one machine and grow as far as you need — the workflow stays the same |
 
-**Access Control**
-- Role-based access control (RBAC)
-- Enterprise authentication system integration
-- Multi-factor authentication and API access management
+**Your existing analytics stay where they are.** FDC, VM, PdM and RCA are not torn out; what goes on top of them is **resolution, algorithms, interpretation and upkeep**. → [Technical notes](/blog/2026-12-24-tsloom-tech/)
 
-**Data Security**
-- Standard encryption for data in transit and at rest
-- Sensitive data masking and anonymization
-- Air-gapped on-premise deployment option
-- Data retention policies and lineage management
+---
 
-**Audit & Compliance**
-- System audit logs
-- User activity tracing
-- Security event alerts
-- Backup and Disaster Recovery (DR) support
+## Where it's used
+
+What a decision applies to differs by process — a lot of wafers, a single part, a single batch, or a stretch of something flowing. All four are handled.
+
+| Process type | Unit of decision | Example |
+|---|---|---|
+| **Semiconductor and display** | Lot, wafer, die | Metrology is hours away, so thickness is predicted from chamber sensors alone and the next lot is corrected before it runs |
+| **Discrete assembly** — automotive, electronics | Part, work order | Door panel measurement points sit on the drawing, are judged against tolerance, and print as a report |
+| **Batch** — food, pharmaceutical, chemical | Batch, control plan | Control items are recorded per batch, and a deviation carries through to corrective action and a signature |
+| **Continuous and roll-to-roll** — battery, materials | Roll, time interval | Electrode coating loading drifts toward the tolerance limit, so the die gap is adjusted before the next roll |
+
+Whatever the process type, the same structure also carries **equipment health and prognostics**, **unified equipment and process data**, and **security monitoring**.
+
+**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and audits are met with append-only history, electronic signatures and a calibration register. → [Technical notes](/blog/2026-12-24-tsloom-tech/)
+
+---
+
+## Products that work with it
+
+| | When you add it |
+|---|---|
+| **VURT-X** | The diagnosis has to move the equipment |
+| **DeepVi** | The judgment is on images or video |
+
+All three products share one foundation, so connecting them takes no additional development. Taken together they form the **VCANUS Suite**.
+
+---
+
+## Next steps
+
+You do not have to change everything. The workflow you prove on one process is the one that moves to the next.
+
+| | | |
+|---|---|---|
+| **1** | **Fit review** | We work out together what each machine can give you, and how far the integration reaches |
+| **2** | **Trial run** | On your own data, collection through to judgment — one full cycle, run as it is |
+| **3** | **One process live** | The proven workflow goes into operation, and you widen it process by process |
+
+To arrange a trial run — **sales@vcanus.com**
+
+Architecture, integration scope, measured performance and validation are in the [technical notes](/blog/2026-12-24-tsloom-tech/).

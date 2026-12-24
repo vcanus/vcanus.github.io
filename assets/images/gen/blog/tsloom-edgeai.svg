@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <rect width="1100" height="440" fill="#f8fafc"/>
+  <text x="550" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#1e3a8a">Model operations — from noticing to swapping and back</text>
+  <text x="550" y="58" text-anchor="middle" font-size="13" fill="#7e22ce">The workflow stays as it is and only the model version changes · earlier versions are kept</text>
+
+  <g>
+    <rect x="44" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="74" cy="110" r="15" fill="#3b82f6"/><text x="74" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text>
+    <text x="60" y="152" font-size="13" font-weight="700" fill="#1e3a8a">Watch</text>
+    <text x="60" y="174" font-size="10.5" fill="#475569">Every decision the</text>
+    <text x="60" y="190" font-size="10.5" fill="#475569">running model makes</text>
+    <text x="60" y="206" font-size="10.5" fill="#64748b">and what came in</text>
+    <polygon points="200,140 212,146 200,152" fill="#3b82f6"/>
+
+    <rect x="216" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="246" cy="110" r="15" fill="#3b82f6"/><text x="246" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text>
+    <text x="232" y="152" font-size="13" font-weight="700" fill="#1e3a8a">Notice</text>
+    <text x="232" y="174" font-size="10.5" fill="#475569">Past your threshold,</text>
+    <text x="232" y="190" font-size="10.5" fill="#475569">your team is told</text>
+    <text x="232" y="206" font-size="10.5" fill="#64748b">and what shifted</text>
+    <polygon points="372,140 384,146 372,152" fill="#3b82f6"/>
+
+    <rect x="388" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="418" cy="110" r="15" fill="#3b82f6"/><text x="418" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text>
+    <text x="404" y="152" font-size="13" font-weight="700" fill="#1e3a8a">Retrain</text>
+    <text x="404" y="174" font-size="10.5" fill="#475569">A fresh version on</text>
+    <text x="404" y="190" font-size="10.5" fill="#475569">recent floor data</text>
+    <text x="404" y="206" font-size="10.5" fill="#64748b">on schedule or signal</text>
+    <polygon points="544,140 556,146 544,152" fill="#3b82f6"/>
+
+    <rect x="560" y="80" width="152" height="132" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+    <circle cx="590" cy="110" r="15" fill="#ffffff"/><text x="590" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">4</text>
+    <text x="576" y="152" font-size="13" font-weight="700" fill="#ffffff">Compare</text>
+    <text x="576" y="174" font-size="10.5" fill="#dbeafe">Run it on the same</text>
+    <text x="576" y="190" font-size="10.5" fill="#dbeafe">data, side by side</text>
+    <text x="576" y="206" font-size="10.5" fill="#93c5fd">a candidate only if better</text>
+    <polygon points="716,140 728,146 716,152" fill="#3b82f6"/>
+
+    <rect x="732" y="80" width="152" height="132" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="2"/>
+    <circle cx="762" cy="110" r="15" fill="#ffffff"/><text x="762" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">5</text>
+    <text x="748" y="152" font-size="13" font-weight="700" fill="#ffffff">Swap</text>
+    <text x="748" y="174" font-size="10.5" fill="#dbeafe">Automatically or on</text>
+    <text x="748" y="190" font-size="10.5" fill="#dbeafe">your approval</text>
+    <text x="748" y="206" font-size="10.5" fill="#93c5fd">no workflow downtime</text>
+    <polygon points="888,140 900,146 888,152" fill="#3b82f6"/>
+
+    <rect x="904" y="80" width="152" height="132" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+    <circle cx="934" cy="110" r="15" fill="#3b82f6"/><text x="934" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">6</text>
+    <text x="920" y="152" font-size="13" font-weight="700" fill="#1e3a8a">Roll back</text>
+    <text x="920" y="174" font-size="10.5" fill="#475569">The earlier version</text>
+    <text x="920" y="190" font-size="10.5" fill="#475569">is still there</text>
+    <text x="920" y="206" font-size="10.5" fill="#64748b">in one step</text>
+  </g>
+
+  <rect x="44" y="228" width="490" height="118" rx="10" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="60" y="252" font-size="13" font-weight="700" fill="#1e3a8a">How it gets swapped in is your choice</text>
+
+  <rect x="60" y="264" width="130" height="26" rx="13" fill="#3b82f6"/>
+  <text x="125" y="282" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">Automatic</text>
+  <text x="202" y="282" font-size="11" fill="#475569">Past the threshold it changes itself. No one has to act.</text>
+
+  <rect x="60" y="298" width="130" height="26" rx="13" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="125" y="316" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">On approval</text>
+  <text x="202" y="316" font-size="11" fill="#475569">Your engineer reads the comparison and decides.</text>
+
+  <text x="60" y="338" font-size="10.5" fill="#64748b">Chosen per process, not once for the whole plant.</text>
+
+  <rect x="546" y="228" width="510" height="118" rx="10" fill="#0f172a"/>
+  <text x="562" y="252" font-size="13" font-weight="700" fill="#ffffff">Versions kept — with what each was built from</text>
+
+  <g font-size="10.5" font-weight="600">
+    <rect x="562" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="589" y="280" text-anchor="middle" fill="#cbd5e1">v1</text>
+    <rect x="624" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="651" y="280" text-anchor="middle" fill="#cbd5e1">v2</text>
+    <rect x="686" y="264" width="54" height="24" rx="12" fill="#334155"/><text x="713" y="280" text-anchor="middle" fill="#cbd5e1">v3</text>
+    <rect x="748" y="264" width="92" height="24" rx="12" fill="#3b82f6"/><text x="794" y="280" text-anchor="middle" fill="#ffffff">v4 · live</text>
+    <rect x="848" y="264" width="86" height="24" rx="12" fill="#1e293b" stroke="#475569"/><text x="891" y="280" text-anchor="middle" fill="#64748b">candidate</text>
+  </g>
+
+  <text x="562" y="310" font-size="11" fill="#cbd5e1">Per version — the data range it trained on, the comparison, who, when</text>
+  <text x="562" y="330" font-size="11" fill="#cbd5e1">Models built elsewhere come in as packages — ONNX, manifest</text>
+
+  <rect x="44" y="358" width="325" height="60" rx="10" fill="#eff6ff"/>
+  <text x="62" y="382" font-size="12" font-weight="700" fill="#1e3a8a">The workflow is not rebuilt</text>
+  <text x="62" y="402" font-size="10.5" fill="#1e40af">Neighbouring nodes stay. Only the version changes.</text>
+
+  <rect x="387" y="358" width="326" height="60" rx="10" fill="#eff6ff"/>
+  <text x="405" y="382" font-size="12" font-weight="700" fill="#1e3a8a">Every change is on record</text>
+  <text x="405" y="402" font-size="10.5" fill="#1e40af">Who, when, from which version to which.</text>
+
+  <rect x="731" y="358" width="325" height="60" rx="10" fill="#eff6ff"/>
+  <text x="749" y="382" font-size="12" font-weight="700" fill="#1e3a8a">Training lives in the workflow</text>
+  <text x="749" y="402" font-size="10.5" fill="#1e40af">Experiments tracked, models registered.</text>
+</svg>

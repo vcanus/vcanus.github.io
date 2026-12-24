@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" role="img"
+     aria-label="이상 점수가 판정 기준을 넘는 시점과 고장 사이에 조치할 시간이 생긴다">
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .key{font-size:13px;font-weight:700;fill:#1d4ed8}
+ .warn{font-size:13px;font-weight:700;fill:#c2410c}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">고장이 나기 전에 알립니다</text>
+ <text x="196" y="26" class="lbl">조짐이 보이는 시점과 고장 사이가 조치할 수 있는 시간입니다</text>
+ <rect x="535" y="58" width="225" height="166" fill="#eff6ff"/>
+ <line x1="80" y1="224" x2="845" y2="224" stroke="#c6cedb"/>
+ <line x1="80" y1="58" x2="80" y2="224" stroke="#c6cedb"/>
+ <text x="72" y="64" text-anchor="end" class="sm">높음</text>
+ <text x="72" y="228" text-anchor="end" class="sm">낮음</text>
+ <text x="80" y="50" text-anchor="start" class="sm">이상 점수</text>
+ <text x="845" y="245" text-anchor="end" class="sm">시간</text>
+ <line x1="80" y1="140" x2="845" y2="140" stroke="#1d6fe0" stroke-width="1.5" stroke-dasharray="6 4"/>
+ <text x="845" y="134" text-anchor="end" class="key">판정 기준</text>
+ <polyline fill="none" stroke="#10151f" stroke-width="2.2" stroke-linejoin="round" points="
+   80,198 110,192 140,200 170,194 200,197 230,191 260,199 290,193 320,196 350,190 380,194
+   410,186 440,178 470,168 500,156 535,142 560,130 590,120 620,110 650,98 680,90 710,84
+   740,78 760,74 800,72 830,71"/>
+ <line x1="535" y1="58" x2="535" y2="224" stroke="#1d6fe0" stroke-width="1.5"/>
+ <circle cx="535" cy="142" r="5" fill="#1d6fe0"/>
+ <text x="535" y="268" text-anchor="middle" class="key">조짐</text>
+ <text x="535" y="285" text-anchor="middle" class="sm">기준을 넘음</text>
+ <line x1="760" y1="58" x2="760" y2="224" stroke="#c2410c" stroke-width="1.5"/>
+ <circle cx="760" cy="74" r="5" fill="#c2410c"/>
+ <text x="760" y="268" text-anchor="middle" class="warn">고장</text>
+ <path d="M545 92 H750" stroke="#1d6fe0" stroke-width="1.5"/>
+ <path d="M545 92 l9 -4 v8 z M750 92 l-9 -4 v8 z" fill="#1d6fe0"/>
+ <text x="647" y="84" text-anchor="middle" class="key">조치할 시간</text>
+ <text x="300" y="248" text-anchor="middle" class="sm">정상 운전</text>
+</g></svg>
