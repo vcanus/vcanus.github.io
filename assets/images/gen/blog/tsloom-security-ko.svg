@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+  <rect width="1100" height="360" fill="#f8fafc"/>
+  <text x="550" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#1e40af">운영 · 보안</text>
+  <text x="550" y="60" text-anchor="middle" font-size="13" fill="#1d4ed8">권한 · 자격 · 감사 이력 — 온프레미스 · 클라우드 · 폐쇄망 어디서나</text>
+
+  <!-- RBAC table -->
+  <rect x="40" y="90" width="430" height="240" rx="10" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="55" y="115" font-size="14" font-weight="700" fill="#1e40af">역할 기반 접근 제어 (RBAC)</text>
+  <g font-size="12" font-weight="600">
+    <rect x="55" y="130" width="100" height="32" fill="#dbeafe"/>
+    <text x="105" y="150" text-anchor="middle" fill="#0b1f3b">Role</text>
+    <rect x="155" y="130" width="80" height="32" fill="#dbeafe"/>
+    <text x="195" y="150" text-anchor="middle" fill="#0b1f3b">Read</text>
+    <rect x="235" y="130" width="80" height="32" fill="#dbeafe"/>
+    <text x="275" y="150" text-anchor="middle" fill="#0b1f3b">Write</text>
+    <rect x="315" y="130" width="100" height="32" fill="#dbeafe"/>
+    <text x="365" y="150" text-anchor="middle" fill="#0b1f3b">Deploy</text>
+
+    <rect x="55" y="162" width="360" height="32" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="105" y="182" text-anchor="middle" fill="#0b1f3b">Owner</text>
+    <text x="195" y="182" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+    <text x="275" y="182" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+    <text x="365" y="182" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+
+    <rect x="55" y="194" width="360" height="32" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="105" y="214" text-anchor="middle" fill="#0b1f3b">Manager</text>
+    <text x="195" y="214" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+    <text x="275" y="214" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+    <text x="365" y="214" text-anchor="middle" fill="#9ca3af" font-size="14">○</text>
+
+    <rect x="55" y="226" width="360" height="32" fill="#ffffff" stroke="#bfdbfe"/>
+    <text x="105" y="246" text-anchor="middle" fill="#0b1f3b">Viewer</text>
+    <text x="195" y="246" text-anchor="middle" fill="#16a34a" font-size="14">●</text>
+    <text x="275" y="246" text-anchor="middle" fill="#9ca3af" font-size="14">○</text>
+    <text x="365" y="246" text-anchor="middle" fill="#9ca3af" font-size="14">○</text>
+  </g>
+
+  <text x="55" y="285" font-size="11" fill="#1d4ed8">• 운영 콘솔 · 테넌트 · 그룹 관리</text>
+  <text x="55" y="303" font-size="11" fill="#1d4ed8">• 클라이언트 허용 목록 · 토큰 기반 API 접근</text>
+
+  <!-- Audit log -->
+  <rect x="490" y="90" width="290" height="240" rx="10" fill="#0f172a"/>
+  <text x="505" y="115" font-size="13" font-weight="700" fill="#bfdbfe">감사 로그</text>
+  <rect x="505" y="125" width="260" height="30" rx="4" fill="#1e293b"/>
+  <text x="515" y="145" font-size="11" fill="#86efac">[INFO] 인증 성공</text>
+  <rect x="505" y="160" width="260" height="30" rx="4" fill="#1e293b"/>
+  <text x="515" y="180" font-size="11" fill="#bfdbfe">[WARN] 권한 외 접근 시도</text>
+  <rect x="505" y="195" width="260" height="30" rx="4" fill="#1e293b"/>
+  <text x="515" y="215" font-size="11" fill="#fca5a5">[ALERT] 비정상 호출 감지</text>
+  <rect x="505" y="230" width="260" height="30" rx="4" fill="#1e293b"/>
+  <text x="515" y="250" font-size="11" fill="#cbd5e1">[INFO] 모델 배포 완료</text>
+  <text x="505" y="285" font-size="11" fill="#cbd5e1">• 시스템 감사 로그</text>
+  <text x="505" y="303" font-size="11" fill="#cbd5e1">• 사용자 행위 이력 추적</text>
+  <text x="505" y="320" font-size="11" fill="#cbd5e1">• 보안 이벤트 알림 · 보고</text>
+
+  <!-- Data security panel -->
+  <rect x="800" y="90" width="260" height="240" rx="10" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="815" y="115" font-size="14" font-weight="700" fill="#1e40af">운영 · 노드 보안</text>
+  <g font-size="10" font-weight="600">
+    <rect x="815" y="128" width="65" height="24" rx="12" fill="#1d4ed8"/><text x="847" y="144" text-anchor="middle" fill="#ffffff">암호화</text>
+    <rect x="885" y="128" width="65" height="24" rx="12" fill="#1d4ed8"/><text x="917" y="144" text-anchor="middle" fill="#ffffff">격리</text>
+    <rect x="955" y="128" width="65" height="24" rx="12" fill="#1d4ed8"/><text x="987" y="144" text-anchor="middle" fill="#ffffff">대응</text>
+  </g>
+  <text x="815" y="180" font-size="11" fill="#1d4ed8">• 전송 데이터 표준 암호화</text>
+  <text x="815" y="200" font-size="11" fill="#1d4ed8">• 테넌트 격리 · 역할별 화면 권한</text>
+  <text x="815" y="220" font-size="11" fill="#1d4ed8">• 노드 자격 생애주기 · 자동 갈아타기</text>
+  <text x="815" y="240" font-size="11" fill="#1d4ed8">• 온프레미스 격리 배포 옵션</text>
+  <text x="815" y="260" font-size="11" fill="#1d4ed8">• 보안 팩 — 제어망 · 공장 IT 로그</text>
+  <text x="815" y="280" font-size="11" fill="#1d4ed8">• 대응 계층 — 관찰 · 차단 · 격리</text>
+  <text x="815" y="300" font-size="11" fill="#1d4ed8">• 그룹 단위 사용량 계량</text>
+  <text x="815" y="320" font-size="11" fill="#1d4ed8">• 워크플로우 편집권</text>
+</svg>

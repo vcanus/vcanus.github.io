@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="100%" role="img"
+     aria-label="현장 판정은 1 밀리초 안팎, 클라우드 왕복 구성은 수십 밀리초가 더 든다">
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .bx{font-size:13px;font-weight:700;fill:#10151f}
+ .key{font-size:16px;font-weight:700;fill:#1d4ed8}
+ .warn{font-size:16px;font-weight:700;fill:#c2410c}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">판정이 현장에서 끝납니다</text>
+ <text x="214" y="26" class="lbl">공정 속도를 따라가야 하는 곳에서는 이 차이가 도입 가능 여부를 가릅니다</text>
+ <text x="20" y="72" class="bx">TSLoom · 현장 판정</text>
+ <g>
+  <rect x="200" y="56" width="92" height="30" rx="6" fill="#fff" stroke="#1d6fe0"/>
+  <text x="246" y="76" text-anchor="middle" class="sm">설비</text>
+  <path d="M292 71 H330" stroke="#1d6fe0" stroke-width="2"/>
+  <path d="M330 71 l-9 -4 v8 z" fill="#1d6fe0"/>
+  <rect x="330" y="56" width="110" height="30" rx="6" fill="#eff6ff" stroke="#1d6fe0"/>
+  <text x="385" y="76" text-anchor="middle" class="sm">판정 노드</text>
+  <path d="M440 71 H478" stroke="#1d6fe0" stroke-width="2"/>
+  <path d="M478 71 l-9 -4 v8 z" fill="#1d6fe0"/>
+  <rect x="478" y="56" width="92" height="30" rx="6" fill="#fff" stroke="#1d6fe0"/>
+  <text x="524" y="76" text-anchor="middle" class="sm">조치</text>
+  <text x="600" y="77" class="key">1 ms 안팎</text>
+ </g>
+ <line x1="20" y1="112" x2="860" y2="112" stroke="#e8ecf2"/>
+ <text x="20" y="150" class="bx">클라우드 왕복 구성</text>
+ <g>
+  <rect x="200" y="134" width="92" height="30" rx="6" fill="#fff" stroke="#c6cedb"/>
+  <text x="246" y="154" text-anchor="middle" class="sm">설비</text>
+  <path d="M292 149 H330" stroke="#8a94a5" stroke-width="2"/>
+  <path d="M330 149 l-9 -4 v8 z" fill="#8a94a5"/>
+  <rect x="330" y="134" width="240" height="30" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-dasharray="5 4"/>
+  <text x="450" y="154" text-anchor="middle" class="sm">올려 보내고 · 판정하고 · 내려받고</text>
+  <path d="M570 149 H608" stroke="#8a94a5" stroke-width="2"/>
+  <path d="M608 149 l-9 -4 v8 z" fill="#8a94a5"/>
+  <rect x="608" y="134" width="92" height="30" rx="6" fill="#fff" stroke="#c6cedb"/>
+  <text x="654" y="154" text-anchor="middle" class="sm">조치</text>
+  <text x="730" y="155" class="warn">수십 ms</text>
+ </g>
+ <rect x="200" y="192" width="660" height="40" rx="8" fill="#f7faff" stroke="#bfd4f5"/>
+ <text x="220" y="217" class="lbl">망이 끊겨도 현장 판정은 계속됩니다. 폐쇄망 · 외부망 금지 현장에 그대로 들어갑니다.</text>
+</g></svg>
