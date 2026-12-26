@@ -77,3 +77,13 @@
     }
   }
 }
+
+// 한글은 기본적으로 음절 단위로 줄이 바뀌어 「소프트웨/어를」처럼 낱말이 쪼개진다.
+// keep-all 로 어절 단위로 끊고, 끊을 곳이 없는 긴 영문·URL 만 낱자로 넘긴다.
+html[lang="ko"] {
+  h1, h2, h3, h4, h5, h6,
+  p, li, td, th, .card-title, .hero-content, .info-content {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+}

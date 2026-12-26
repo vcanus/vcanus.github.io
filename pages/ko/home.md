@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "데이터를 지능으로.<br>한 바이트씩."
-  sub_heading: "VCANUS는 실시간 분석, Edge AI, 디지털 트윈을 활용하여 다양한 산업에서 더 스마트한 의사결정, 효율적인 자동화, 향상된 정밀도를 실현합니다."
+  heading: "데이터에서 제어까지.<br>코딩을 넘어, 조립으로."
+  sub_heading: "데이터 수집과 분석, 판정에서 로봇 제어까지 — 산업 현장이 필요로 하는 소프트웨어를 만듭니다."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -37,24 +37,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "데이터가 발전을 만나는 곳."
-  sub_heading: "AI 기반 솔루션이 원시 데이터를 실용적인 인사이트로 변환하여, 기업이 운영의 효율성·정밀도·적응력을 최적화할 수 있도록 지원합니다."
+  heading: "까다로운 현장에서 검증했습니다"
+  sub_heading: "공개된 기준 자료로 성능을 확인했고, 검증에 쓴 구성을 그대로 실행해 드립니다."
   features:
-    enabled: false
+    enabled: true
     list:
-      - text: "Configure the homepage sections in front-matter."
-        fa_icon: "fas fa-check"
-      - text: "An advanced hero image section with dozens of design options."
-        fa_icon: "fas fa-check"
-      - text: "Fully responsive and SEO optimised."
-        fa_icon: "fas fa-check"
-      - text: "Multiple content types including services, projects, blog and more."
-        fa_icon: "fas fa-check"
+      - text: "공개 기준 자료로 검증 — 쓴 알고리즘은 모두 정식 노드 구성으로 재현할 수 있습니다"
+        fa_icon: "fas fa-clipboard-check"
+      - text: "사내망에서 완결 — 외부 연결 없이 공장 안에서 끝납니다"
+        fa_icon: "fas fa-shield-halved"
+      - text: "AI 는 선택 — 규칙만으로도, AI 를 더해서도 운영합니다"
+        fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "회사 소개"
-        url: "/about"
+      - text: "기술 자료 보기"
+        url: "/blog/2026-12-24-tsloom-tech/"
         external: false
         fa_icon: ""
         size: large
@@ -81,21 +79,15 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "데이터 기반 전문성으로 복잡한 과제를 해결하세요."
-  sub_heading: "개념에서 배포까지—여러분의 비전을 지능형 솔루션으로 전환합니다."
+  heading: "현장에 맞는 구성부터 함께 봅니다"
+  sub_heading: "어떤 설비에서 무엇을 모으고, 어디까지 자동화할지 — 지금 상태를 보고 단계를 제안해 드립니다."
   features:
     enabled: false
-    list:
-      - text: "실시간 분석으로 즉각적인 인사이트."
-        fa_icon: "fas fa-bolt"
-      - text: "Edge AI로 저지연 온디바이스 지능 구현."
-        fa_icon: "fas fa-microchip"
-      - text: "디지털 트윈으로 가상 테스트 및 시뮬레이션."
-        fa_icon: "fas fa-project-diagram"
+    list: []
   buttons:
     enabled: true
     list:
-      - text: "지금 문의하기"
+      - text: "문의하기"
         url: "/contact"
         external: false
         size: "large"

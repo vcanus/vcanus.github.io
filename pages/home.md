@@ -8,8 +8,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "Turning Data into Intelligence.<br>One Byte at a Time."
-  sub_heading: "VCANUS leverages real-time analytics, Edge AI, and digital twins to enable smarter decision-making, streamlined automation, and enhanced precision across industries."
+  heading: "From Data to Control.<br>Assembled, Not Just Coded."
+  sub_heading: "From data acquisition and analysis to judgment and robot control — we build the software the factory floor needs."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -36,24 +36,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "Where Data Meets Progress."
-  sub_heading: "Our AI-powered solutions convert raw data into actionable insights, enabling businesses to optimize efficiency, precision, and adaptability in their operations."
+  heading: "Proven where it matters"
+  sub_heading: "We verified performance on public reference datasets, and we will run that same setup on your data."
   features:
-    enabled: false
+    enabled: true
     list:
-      - text: "Configure the homepage sections in front-matter."
-        fa_icon: "fas fa-check"
-      - text: "An advanced hero image section with dozens of design options."
-        fa_icon: "fas fa-check"
-      - text: "Fully responsive and SEO optimised."
-        fa_icon: "fas fa-check"
-      - text: "Multiple content types including services, projects, blog and more."
-        fa_icon: "fas fa-check"
+      - text: "Verified on public reference data — every algorithm we used is reproducible as a standard node setup"
+        fa_icon: "fas fa-clipboard-check"
+      - text: "Self-contained on your own network — nothing leaves the plant"
+        fa_icon: "fas fa-shield-halved"
+      - text: "AI is optional — run on rules alone, or add AI where it pays"
+        fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "About Us"
-        url: "/about"
+      - text: "Read the technical write-up"
+        url: "/blog/2026-12-24-tsloom-tech/"
         external: false
         fa_icon: ""
         size: large
@@ -80,21 +78,15 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "Solve complex challenges with our data-driven expertise."
-  sub_heading: "We turn your vision into intelligent solutions—from concept to deployment."
+  heading: "Let's start with what your floor actually needs"
+  sub_heading: "Which equipment, which signals, how far to automate — we look at where you are and propose the steps."
   features:
     enabled: false
-    list:
-      - text: "Real-time analytics for instant insights."
-        fa_icon: "fas fa-bolt"
-      - text: "Edge AI for low-latency, on-device intelligence."
-        fa_icon: "fas fa-microchip"
-      - text: "Digital twins for virtual testing and simulation."
-        fa_icon: "fas fa-project-diagram"
+    list: []
   buttons:
     enabled: true
     list:
-      - text: "Contact Us Today"
+      - text: "Talk to us"
         url: "/contact"
         external: false
         size: "large"
