@@ -1,83 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <defs>
-    <linearGradient id="ovGrad" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#1e40af"/><stop offset="1" stop-color="#3b82f6"/>
-    </linearGradient>
-    <marker id="ovArr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L9,3 z" fill="#1e40af"/>
-    </marker>
-    <marker id="ovArrLoop" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L9,3 z" fill="#16a34a"/>
-    </marker>
-  </defs>
-  <rect width="1100" height="380" fill="#f8fafc"/>
-  <text x="550" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">DeepVi — End-to-End AI 비전 파이프라인</text>
-  <text x="550" y="65" text-anchor="middle" font-size="13" fill="#475569">데이터 수집부터 모델 개선까지 단일 플랫폼에서 완결 · No-Code 환경 · On-Premise / Cloud 선택</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="100%" role="img"
+     aria-label="DeepVi 는 참조 영상 · 학습 모델 · 시각 언어 모델 세 가지로 분석하고, 저장소부터 리뷰까지 여섯 단계가 고리로 이어지며, 리뷰 결과로 모델을 채점해 자동으로 재학습한다">
+  <rect width="1100" height="470" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .lbl{font-size:13px;fill:#5b6678;letter-spacing:.3px}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .bx{font-size:14px;font-weight:600;fill:#10151f}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .nd{font-size:11px;fill:#1d4ed8;font-weight:600}
+ .num{font-size:13px;font-weight:700;fill:#1d4ed8}
+</style>
+<defs>
+ <marker id="ar" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+  <path d="M0 0 L9 3.5 L0 7 z" fill="#9aa4b4"/>
+ </marker>
+ <marker id="arb" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+  <path d="M0 0 L9 3.5 L0 7 z" fill="#1d4ed8"/>
+ </marker>
+</defs>
+<g class="t">
 
-  <!-- 6 stages -->
-  <g>
-    <!-- Storage -->
-    <rect x="40" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="117" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">①  Storage</text>
-    <text x="117" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">데이터 관리</text>
-    <text x="117" y="183" text-anchor="middle" font-size="10" fill="#ffffff">대용량 이미지 일괄</text>
-    <text x="117" y="198" text-anchor="middle" font-size="10" fill="#ffffff">업로드 · 영구 보관</text>
-    <text x="117" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">폴더 · 썸네일 관리</text>
+ <text x="20" y="28" class="cap">영상을 분석하는 세 가지 방법</text>
+ <text x="258" y="28" class="lbl">참조 영상이냐 · 학습한 모델이냐 · 시각 언어 모델이냐 — 맞는 것을 선택해 조합합니다</text>
 
-    <!-- Dataset -->
-    <rect x="210" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="287" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">②  Dataset</text>
-    <text x="287" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">라벨링</text>
-    <text x="287" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Classification</text>
-    <text x="287" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Detection · Segmentation</text>
-    <text x="287" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">통합 라벨링 환경</text>
+ <g>
+  <rect x="20" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="38" y="70" class="num">①</text>
+  <text x="58" y="70" class="bx">참조 영상 기반 — 정상품 영상이 곧 기준</text>
+  <text x="38" y="94" class="sm">계측 · 정렬 · 이상 탐지 — 보정 · 거리 · 각도 · 반지름</text>
+  <text x="38" y="113" class="sm">공칭값과 상하한으로 OK/NG · 코드 판독 · 면적 기준</text>
+  <text x="38" y="135" class="nd">정상품 영상이 곧 기준</text>
 
-    <!-- Training -->
-    <rect x="380" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="457" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">③  Training</text>
-    <text x="457" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">워크플로 학습</text>
-    <text x="457" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Workflow 내장</text>
-    <text x="457" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Fast · Standard 모델</text>
-    <text x="457" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">mAP · Loss 모니터링</text>
+  <rect x="380" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="398" y="70" class="num">②</text>
+  <text x="418" y="70" class="bx">학습 모델 기반 — 현장 데이터로 학습</text>
+  <text x="398" y="94" class="sm">분류 · 검출 · 분할 — 무엇인지 · 어디에 · 경계까지</text>
+  <text x="398" y="113" class="sm">기본 학습 구성이 준비됨 · 모델 계열 선택</text>
+  <text x="398" y="135" class="nd">현장 데이터로 가르쳐 씁니다</text>
 
-    <!-- Align · Inspection -->
-    <rect x="550" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="627" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">④  Align · Inspection</text>
-    <text x="627" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">정밀 검사</text>
-    <text x="627" y="183" text-anchor="middle" font-size="10" fill="#ffffff">이동·회전 보정</text>
-    <text x="627" y="198" text-anchor="middle" font-size="10" fill="#ffffff">계측 · 코드 판독</text>
-    <text x="627" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">공차 기반 OK/NG</text>
+  <rect x="740" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="758" y="70" class="num">③</text>
+  <text x="778" y="70" class="bx">시각 언어 모델 기반 — 말로 적어 대조</text>
+  <text x="758" y="94" class="sm">보이는 것을 부위별 속성으로 풀어냅니다</text>
+  <text x="758" y="113" class="sm">있어야 함 · 없어야 함 · 생김새</text>
+  <text x="758" y="135" class="nd">가르치지 않고 그대로 씁니다</text>
+ </g>
 
-    <!-- Inference -->
-    <rect x="720" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="797" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">⑤  Inference</text>
-    <text x="797" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">실시간 추론</text>
-    <text x="797" y="183" text-anchor="middle" font-size="10" fill="#ffffff">카메라 · 파일 연동</text>
-    <text x="797" y="198" text-anchor="middle" font-size="10" fill="#ffffff">결과 자동 저장</text>
-    <text x="797" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">이력 조회</text>
+ <line x1="20" y1="176" x2="1080" y2="176" stroke="#e8ecf2"/>
 
-    <!-- Review -->
-    <rect x="890" y="110" width="170" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="975" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">⑥  Review</text>
-    <text x="975" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">모델 개선</text>
-    <text x="975" y="183" text-anchor="middle" font-size="10" fill="#ffffff">오탐 검토 · 재라벨링</text>
-    <text x="975" y="198" text-anchor="middle" font-size="10" fill="#ffffff">데이터셋 반영</text>
-    <text x="975" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">재학습 루프</text>
-  </g>
+ <text x="20" y="210" class="cap">여섯 단계</text>
+ <text x="106" y="210" class="lbl">한 제품 안에서 이어집니다 — 리뷰에서 고친 데이터가 다음 학습에 사용됩니다</text>
 
-  <!-- forward arrows between boxes -->
-  <line x1="197" y1="170" x2="207" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="367" y1="170" x2="377" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="537" y1="170" x2="547" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="707" y1="170" x2="717" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="877" y1="170" x2="887" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
+ <g>
+  <rect x="20" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="100" y="254" text-anchor="middle" class="bx">데이터 저장소</text>
+  <text x="100" y="274" text-anchor="middle" class="sm">대량 업로드</text>
 
-  <!-- Continuous Improvement Loop arrow Review → Dataset -->
-  <path d="M 975 230 Q 975 290 760 290 Q 287 290 287 240" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#ovArrLoop)"/>
-  <rect x="500" y="275" width="220" height="28" rx="14" fill="#16a34a"/>
-  <text x="610" y="294" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Continuous Improvement Loop</text>
+  <rect x="200" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="280" y="254" text-anchor="middle" class="bx">데이터셋</text>
+  <text x="280" y="274" text-anchor="middle" class="sm">라벨링 · AI 보조</text>
 
-  <!-- Bottom badge -->
-  <rect x="40" y="330" width="1020" height="32" rx="16" fill="#0f172a"/>
-  <text x="550" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">No-Code  ·  End-to-End  ·  On-Premise / Cloud  ·  산업 무관 동일 파이프라인 — 클래스명·데이터만 바꾸면 즉시 적용</text>
+  <rect x="380" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="460" y="254" text-anchor="middle" class="bx">학습</text>
+  <text x="460" y="274" text-anchor="middle" class="sm">지표 · 손실 그래프</text>
+
+  <rect x="560" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="640" y="254" text-anchor="middle" class="bx">정렬 · 검사</text>
+  <text x="640" y="274" text-anchor="middle" class="sm">레시피 구성</text>
+
+  <rect x="740" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="820" y="254" text-anchor="middle" class="bx">추론</text>
+  <text x="820" y="274" text-anchor="middle" class="sm">스트림 · 파일</text>
+
+  <rect x="920" y="228" width="160" height="62" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="1000" y="254" text-anchor="middle" class="bx">리뷰</text>
+  <text x="1000" y="274" text-anchor="middle" class="sm">검토 · 재라벨링</text>
+
+  <path d="M182 259 H196" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M362 259 H376" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M542 259 H556" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M722 259 H736" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M902 259 H916" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <path d="M1000 292 V318 H280 V291" stroke="#1d4ed8" stroke-width="1.6" fill="none"
+        stroke-dasharray="5 4" marker-end="url(#arb)"/>
+  <text x="640" y="313" text-anchor="middle" class="nd">고친 데이터가 다음 학습으로</text>
+ </g>
+
+ <line x1="20" y1="348" x2="1080" y2="348" stroke="#e8ecf2"/>
+
+ <text x="20" y="382" class="cap">모델 유지</text>
+ <text x="106" y="382" class="lbl">운영 중에 계속 채점합니다</text>
+
+ <g>
+  <rect x="20" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="118" y="420" text-anchor="middle" class="bx">채점</text>
+  <text x="118" y="438" text-anchor="middle" class="sm">클래스별 재현율 · 정밀도</text>
+
+  <rect x="236" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="334" y="420" text-anchor="middle" class="bx">자동 재학습</text>
+  <text x="334" y="438" text-anchor="middle" class="sm">기준 미달 구간이 이어지면</text>
+
+  <rect x="452" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="550" y="420" text-anchor="middle" class="bx">후보 비교</text>
+  <text x="550" y="438" text-anchor="middle" class="sm">같은 이미지로 대조</text>
+
+  <rect x="668" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="766" y="420" text-anchor="middle" class="bx">승격</text>
+  <text x="766" y="438" text-anchor="middle" class="sm">더 나을 때만</text>
+
+  <rect x="884" y="398" width="196" height="50" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="982" y="420" text-anchor="middle" class="bx">되돌림 감시</text>
+  <text x="982" y="438" text-anchor="middle" class="sm">떨어지면 이전 모델로</text>
+
+  <path d="M218 423 H232" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M434 423 H448" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M650 423 H664" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M866 423 H880" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+ </g>
+
+</g>
 </svg>
