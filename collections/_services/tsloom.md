@@ -79,7 +79,7 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 
 Tools that assemble workflows from nodes have been around for years. But those tools **hand you a model** and stop there; attaching it to the equipment is still your job. What sets TSLoom apart is that **what you assemble is what goes into operation.**
 
-- **It receives at full resolution** — not a scan that polls tags on an interval. Vibration and acoustics come in at kHz, and the variables the equipment emits are not averaged or summarized away. PLCs, CNCs, robots, DAQ, cameras and metrology connect directly, so there is no collection layer to lay down first
+- **It receives at full resolution** — PLC tags are polled on an interval here too. It just doesn't stop there. Vibration and acoustics stream in from the device at kHz, and the variables the equipment pushes out are not averaged or summarized away. Both paths **converge in one workflow.** PLCs, CNCs, robots, DAQ, cameras and metrology connect directly, so there is no collection layer to lay down first
 - **It doesn't defer** — no batching up to run later. Decisions are made in flight, around 1 ms when it sits beside the machine
 - **It holds** — when accuracy drifts it finds that itself, retrains, measures against the version in use, and switches only when the new one is better
 - **It keeps the record** — screens and inspection reports are part of the same product. No separate BI tool, no separate reporting tool to buy
