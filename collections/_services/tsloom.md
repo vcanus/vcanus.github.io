@@ -55,6 +55,19 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 
 ---
 
+## It doesn't stop at assembly — it runs the line
+
+Tools that assemble workflows from nodes have been around for years. But those tools **hand you a model** and stop there; attaching it to the equipment, building the screens and keeping the records is still your job. What sets TSLoom apart is that **what you build becomes the operation.**
+
+- **One product** — no separate BI tool, no separate reporting tool to buy. Acquisition, decisions, screens and records live in the same product, with no seams to wire together
+- **No transplant** — the workflow you validated on the canvas is the one that runs the line. You don't rebuild it for production
+- **No lowered spec** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions land in about 1 ms beside the machine, and it stays complete on an air-gapped network
+- **The same in six months** — it finds drifting accuracy itself, retrains, measures against the version in use, and switches only when the new one is better
+
+The conditions a plant demands are not negotiated down: **700,000 points/s ingest** on one machine (**35 to 70 times** a typical equipment-data-acquisition spec), decisions in **about 1 ms** beside the machine, fully self-contained on an air-gapped network.
+
+When acquisition, real-time processing, screens and records are bought separately and wired together, **every seam needs a person and every seam fails.** Inside one product there are no seams.
+
 ## Six things, inside one product, that follow from each other
 
 > Assemble. Connect. Decide. Show. Keep the models right. Run it anywhere.
@@ -74,19 +87,6 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 ![The TSLoom workflow canvas](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
 *An anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
-
-### 1-1. It doesn't stop at assembly — it runs the line
-
-Tools that assemble workflows from nodes have been around for years. But those tools **hand you a model** and stop there; attaching it to the equipment is still your job. What sets TSLoom apart is that **what you assemble is what goes into operation.**
-
-- **It receives at full resolution** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. You see **the raw signal, not a digest.** PLCs, CNCs, robots, DAQ, cameras and metrology connect directly, so there is no collection layer to lay down first
-- **It doesn't defer** — no batching up to run later. Decisions are made in flight, around 1 ms when it sits beside the machine
-- **It holds** — when accuracy drifts it finds that itself, retrains, measures against the version in use, and switches only when the new one is better
-- **It keeps the record** — screens and inspection reports are part of the same product. No separate BI tool, no separate reporting tool to buy
-
-While a single workflow is running: **700,000 points/s ingest, 1 GB/s data transfer.** Not a storage-only figure — acquisition, preprocessing and decisions are all running at the time. Equipment data acquisition (EDA) is typically specced at 1,000–2,000 variables at 10 Hz, or 10,000–20,000 points/s — **35 to 70 times less.**
-
-When acquisition, real-time processing, screens and records are bought separately and wired together, **every seam needs a person and every seam fails.** Inside one product there are no seams.
 
 ### 2. Connectivity and data
 
