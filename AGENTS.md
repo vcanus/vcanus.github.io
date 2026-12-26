@@ -10,7 +10,10 @@
   - `pages/about.md` → `pages/ko/about.md`, `pages/de/about.md`
   - `collections/_services/deepvi.md` → `collections/_services/ko/deepvi.md` …
   - 번역 파일 front matter 첫 줄은 `lang: <code>`. permalink 등 나머지 값은 원문과 같게.
-- 번역이 없는 페이지는 영어 원문이 그 언어 경로로 대신 나간다 (블로그는 영어만).
+- 번역이 없는 페이지는 원문이 그 언어 경로로 대신 나간다.
+- **블로그 글은 영어와 한글 둘 다 쓴다** (2026-12-27). 다만 번역을 두지 않으면 **쓴 언어 그대로 여섯 언어 경로 전부로 나간다** —
+  `lang:` 을 줘도 한 언어로 한정되지 않는다(실제 빌드로 확인). 한글 글을 공개하려면 각 언어 번역을 함께 두거나,
+  독자가 정해진 자료는 `published: false` 로 둔다.
 - 메뉴·푸터·폼·주소 같은 공통 문구는 `_data/i18n.yml`. 메뉴는 `_data/menu.yml` 의 name 이 키.
 - 글자가 들어간 이미지(SVG)는 `assets/images/gen/<lang>/…` 에 언어별로 둔다. 없으면 영어 그림을 쓴다.
 
