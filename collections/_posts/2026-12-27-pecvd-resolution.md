@@ -1,76 +1,75 @@
 ---
 layout: post
-published: false        # 대외 공개 전 — 게시 여부는 확인 후 결정(2026-12-27)
-title: "공정 데이터 분해능과 막두께 예측 — PECVD 합성 데이터 시험"
+title: "Process-data resolution and film-thickness prediction — a PECVD synthetic-data study"
 date: 2026-12-27T00:00:00+09:00
 authors: ["SG Lee"]
 categories: ["Product"]
-description: "같은 공정에서 표본 간격만 바꾸면 예측 설명력이 어떻게 달라지는가 — 디스플레이 패널 PECVD 를 모사한 합성 데이터 시험"
+description: "How predictive power changes when only the sampling interval moves — a synthetic-data study modeled on display-panel PECVD"
 ---
 
-PECVD 막두께는 아크, 가스와 RF 의 겹침 시간, 압력 헌팅처럼 **1 초 안팎에서 일어나는 비선형 현상**의 영향을 받습니다. 1 초마다 순간값 하나를 기록하는 방식에서는 이런 현상이 표본 시각에 따라 **기록되기도 하고 누락되기도 합니다.**
+PECVD film thickness is shaped by **nonlinear phenomena that play out in about a second** — arcing, the overlap between gas and RF, pressure hunting. When a system records one instantaneous value per second, such events are **captured or missed depending on where the sample lands.**
 
-이 글은 디스플레이 패널 PECVD 공정을 모사한 합성 데이터에서 **표본 간격만 달리하여** 막두께 예측 설명력이 어떻게 변하는지 시험한 결과입니다. 아래에 기술 자료 전문을 싣습니다.
+This post reports what happens to film-thickness predictive power when **only the sampling interval changes**, in synthetic data modeled on a display-panel PECVD process. The full technical note is embedded below.
 
-> **합성 데이터 시험입니다.** 글라스 1 000 장의 공정 데이터와 막두께를 계산 모형으로 생성했으며, **실제 공정 측정값이 아닙니다.** 이 자료가 보이려는 것은 특정 시스템의 성능이 아니라 「데이터 분해능이 높을수록 공정 데이터로 설명할 수 있는 변동이 커진다」는 원리입니다.
+> **This is a synthetic-data study.** Process data and film thickness for 1 000 glass substrates were generated with a computational model; these are **not measurements from a real process.** What the note sets out to show is not the performance of any particular system but a principle: the finer the data resolution, the more of the variation process data can explain.
 
 ---
 
-## 결과 요약
+## Results at a glance
 
-| 표본 간격 | R² | 오차(RMSE) |
+| Sampling interval | R² | Error (RMSE) |
 |---|---|---|
-| 0.1 초 — EDA 수준 | **0.76** | 막두께 σ 의 49 % |
-| 0.25 초 — 장비 제어기 수준 | 0.74 | σ 의 51 % |
-| 1 초 순간값 — FDC 수준 | 0.58 | σ 의 64 % · **오차 31 % 증가** |
-| 1 초 · 표본 누락 포함 | 0.44 | σ 의 75 % · **오차 52 % 증가** |
+| 0.1 s — EDA class | **0.76** | 49 % of thickness σ |
+| 0.25 s — tool controller class | 0.74 | 51 % of σ |
+| 1 s instantaneous — FDC class | 0.58 | 64 % of σ · **error up 31 %** |
+| 1 s · with dropped samples | 0.44 | 75 % of σ · **error up 52 %** |
 
-시험셋 300 장 기준입니다. 모사에 **공정 데이터에 남지 않는 변동**(유입 글라스 차이, 측정 오차, 장비 상태 변화)을 포함했으므로 R² 의 상한은 약 0.9 입니다. 즉 0.76 은 상한에 가까운 값이고, 0.44 는 설명 가능한 변동의 절반을 놓친 값입니다.
+Figures are for a 300-glass test set. Because the simulation includes **variation that leaves no trace in the process data** — incoming glass differences, measurement error, equipment state — the ceiling on R² is about 0.9. So 0.76 sits close to that ceiling, and 0.44 misses half of what could be explained.
 
-차이가 나는 까닭은 모델이 아니라 **기록**에 있습니다. 문턱을 넘는 아크는 1 초 기록에서 세 번 중 두 번이 남지 않고, 압력 헌팅은 다른 주기의 진동으로 나타납니다. 같은 상태의 글라스가 표본 시각에 따라 다르게 기록되면, 그만큼은 1 초 데이터로 설명할 수 없는 변동으로 남습니다.
+The gap comes from the **record**, not the model. Arcs that cross the threshold go unrecorded about two times in three at 1 s, and pressure hunting appears as an oscillation at the wrong period. When two glasses in the same state are logged differently depending on sample timing, that difference stays as variation the 1 s data cannot explain.
 
-## 전문
+## The full note
 
-아래 자료에는 현상별 사례 셋(아크 · 가스와 RF 의 겹침 · 압력 헌팅)의 파형 비교, 시험 설계, 모사 가정과 한계가 들어 있습니다. **차트에 마우스를 올리면 시각별 값을 볼 수 있습니다.**
+The note below compares waveforms for three phenomena — arcing, gas–RF overlap, pressure hunting — and sets out the study design, the simulation assumptions and the limits. **Hover a chart to read values at each instant.**
 
 <div class="report-embed">
-<iframe id="pecvd-report" src="/assets/reports/pecvd-resolution-vm.html"
-        title="짧은 시간의 비선형 현상을 포착하려면 데이터 분해능이 필요합니다"
+<iframe id="pecvd-report" src="/assets/reports/pecvd-resolution-vm.en.html"
+        title="Capturing sub-second nonlinear behavior takes process-data resolution"
         loading="lazy" scrolling="no"
         style="width:100%; border:0; display:block; min-height:600px;"></iframe>
 </div>
 
-<p style="margin-top:.5rem;"><a href="/assets/reports/pecvd-resolution-vm.html" target="_blank" rel="noopener">자료를 새 탭에서 열기</a></p>
+<p style="margin-top:.5rem;"><a href="/assets/reports/pecvd-resolution-vm.en.html" target="_blank" rel="noopener">Open the note in a new tab</a></p>
 
 <script>
 (function () {
   var f = document.getElementById("pecvd-report");
   if (!f) return;
 
-  // 사이트의 밝게·어둡게 설정을 iframe 안으로 넘긴다.
-  // 자료는 기본적으로 OS 설정(prefers-color-scheme)을 따르지만 data-theme 속성이
-  // 그보다 우선하므로, 사이트의 data-bs-theme 를 그 속성으로 옮겨 준다.
-  // iframe 의 color-scheme 으로는 자식 문서의 미디어 쿼리가 바뀌지 않는다.
+  // Pass the site's light/dark setting into the iframe.
+  // The note follows prefers-color-scheme by default, but its data-theme attribute
+  // takes precedence, so the site's data-bs-theme is copied onto that attribute.
+  // Setting color-scheme on the iframe does not change the child document's media query.
   function syncTheme() {
     try {
       var dark = document.documentElement.getAttribute("data-bs-theme") === "dark";
       var root = f.contentDocument && f.contentDocument.documentElement;
       if (root) root.setAttribute("data-theme", dark ? "dark" : "light");
-    } catch (e) { /* 같은 출처가 아니면 자료의 기본 동작에 맡긴다 */ }
+    } catch (e) { /* cross-origin: leave the note's own behavior alone */ }
   }
 
-  // 내용 높이에 맞춰 늘린다 — 스크롤이 두 겹으로 생기지 않게.
+  // Grow to the content height so no second scrollbar appears.
   function fit() {
     try {
       var d = f.contentDocument;
       if (d && d.documentElement) f.style.height = d.documentElement.scrollHeight + "px";
-    } catch (e) { /* 같은 출처가 아니면 그대로 둔다 */ }
+    } catch (e) { /* cross-origin: leave it */ }
   }
 
   f.addEventListener("load", function () {
     syncTheme();
     fit();
-    setTimeout(fit, 400);   // 차트가 그려진 뒤 한 번 더
+    setTimeout(fit, 400);   // once more after the charts draw
   });
 
   new MutationObserver(function () { syncTheme(); setTimeout(fit, 100); })
@@ -83,8 +82,8 @@ PECVD 막두께는 아크, 가스와 RF 의 겹침 시간, 압력 헌팅처럼 *
 
 ---
 
-## TSLoom 에서는
+## What this means for TSLoom
 
-기존 FDC 는 대개 1 초 안팎의 주기로 순간값을 수집하고 스텝 요약값을 중심으로 관리합니다. TSLoom 에서는 장비 제어기나 **EDA(Interface A) 같은 고해상도 데이터 원천**과 연동해 원형 trace 를 보관하고, 그 위에서 스텝 정렬 · 공정 원리 특징 생성 · 예측을 **하나의 워크플로우로** 구성하는 방안을 제안합니다.
+An existing FDC system typically collects instantaneous values at about a 1 s period and manages the process around step summary values. In TSLoom the proposal is to connect to **high-resolution sources such as the tool controller or EDA (Interface A)**, keep the raw traces, and build step alignment, physics-based feature generation and prediction **as a single workflow** on top of them.
 
-제품 소개는 [TSLoom 제품 페이지](/services/tsloom/)에 있습니다.
+The product itself is described on the [TSLoom product page](/services/tsloom/).
