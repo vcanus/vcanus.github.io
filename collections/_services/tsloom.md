@@ -59,6 +59,8 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 
 > Assemble. Connect. Decide. Show. Keep the models right. Run it anywhere.
 
+![Collection, analysis, decision, screens and records sit on one foundation](/assets/images/gen/services/tsloom-architecture.svg)
+
 ### 1. Workflow assembly
 
 **Build it by connecting nodes. Let AI write the first draft.**
@@ -66,7 +68,7 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 You lay out the path from acquisition to decision as nodes on a canvas. Those nodes already run in the field, so the work is **choosing and connecting** rather than building.
 
 - Connect nodes on a canvas, from a library of field-proven nodes and a marketplace
-- AI drafts the workflow for you — **optional**
+- AI drafts the workflow for you — **optional** (needs a language model)
 - Missing a node? Write and test one in the browser editor
 
 ![The TSLoom workflow canvas](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
@@ -93,14 +95,16 @@ You don't need a library of past failures. The models **learn what normal looks 
 
 - Anomaly detection — trains on normal data alone, scores continuously, adapts thresholds
 - Operating events and timing — state transitions and elapsed time, for diagnosing the machine itself
-- Process and quality prediction — late-arriving ground truth, forecast fusion
+- Process and quality prediction — the measured value predicted before it is measured (virtual metrology); ground truth folds back in to correct the next one
 - Decision context — rule registry, decision history, asset structure, physical units
-- Cause analysis — ranked causes with a way to check each, and remediation guidance — **optional**
+- Cause analysis — candidate causes **ranked**, each with a way to check it, then remediation guidance — **optional** (needs a language model)
 - Combined decisions — time series and imagery judged together in one workflow
 
 **You can start without adding a single sensor.** The process data and operating events your controllers already publish are enough to catch wear, clogging and leakage early — state transitions and elapsed time shift before the waveform does.
 
-**It analyses in numbers and explains against the equipment.** Judging from the data is the workflow's job; reading it against the equipment and the physics is the AI service's job. That turns into a sentence: dryer zone 3 ran 3.3 °C over its limit, and over the same stretch line speed dropped, so dwell time rose. **Moving the machine is for people.**
+**It analyses in numbers and explains against the equipment.** Judging from the data is the workflow's job; reading it against the equipment and the physics is the language model's job. That turns into a sentence: "Dryer zone 3 ran 3.3 °C over its limit while line speed dropped, so dwell time rose 1.6×. Those two variables account for 70 % of the contribution to this run's thickness deviation. Longer dwell driving off more solvent is the first thing to suspect — check it against weight loss across the drying section. Try lowering zone 3 by 2 °C and see whether the next roll's deviation narrows, before you go back for the speed." — the contributions come from the nodes; reading them against the equipment and turning them into **a hypothesis with a way to check it** is the language model's job. It does not declare a cause. **Moving the machine is for people.**
+
+The language model can sit on your own servers. Skip it and **the decision context is still there** — rules and history remain for people to read.
 
 **Remaining useful life (RUL) runs on the same node structure — not "so many days left", but how urgently it needs attention.**
 
@@ -118,9 +122,9 @@ You aren't picking from a fixed set of widgets — **you compose the widget itse
 - Callout — compose widgets from primitives
 - Edit report forms, show tolerances, export
 
-![A Callout view with measurement points placed on a process drawing](/assets/images/gen/services/tsloom-callout-view.jpg)
+![The Callout editor: measurement points placed on the process drawing at left, data and scene bound at right](/assets/images/gen/services/tsloom-callout-edit.jpg)
 
-*Values bound to each point on the drawing refresh with every roll. Only dryer zone 3 is flagged.*
+*Points go on the drawing at left and are bound to a table and a scene at right. Only dryer zone 3 is flagged.*
 
 ### 5. Model operations
 
@@ -144,8 +148,11 @@ For a single machine or one line, **decisions, training, views and records all s
 
 - Edge inference, training servers and operations servers deployed separately
 - On-premises, cloud, or air-gapped operation
+
 - Per-role page access, audit history, node credential rotation before expiry
 - Security packs — control network, plant IT logs, response tiers (observe, block, isolate)
+
+![Role-based access control and audit logs](/assets/images/gen/services/tsloom-security.svg)
 
 ---
 
@@ -176,7 +183,7 @@ Every algorithm used in that validation **ships as a production node**, so we ca
 | **Existing systems** | A new system collides with the MES you already run | It integrates with FDC and MES and extends what they do |
 | **System topology** | A change in topology means building it again | Start on one machine and grow as far as you need — the workflow stays the same |
 
-**Your existing analytics stay where they are.** FDC, VM, PdM and RCA are not torn out; what goes on top of them is **resolution, algorithms, interpretation and upkeep**. → [Technical notes](/blog/2026-12-24-tsloom-tech/)
+**Your existing analytics stay where they are.** FDC, VM, PdM and RCA are not torn out; what goes on top of them is **resolution, algorithms, interpretation and upkeep**.
 
 ---
 
@@ -193,7 +200,7 @@ What a decision applies to differs by process — a lot of wafers, a single part
 
 Whatever the process type, the same structure also carries **equipment health and prognostics**, **unified equipment and process data**, and **security monitoring**.
 
-**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and audits are met with append-only history, electronic signatures and a calibration register. → [Technical notes](/blog/2026-12-24-tsloom-tech/)
+**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and audits are met with append-only history, electronic signatures and a calibration register.
 
 ---
 
@@ -220,4 +227,4 @@ You do not have to change everything. The workflow you prove on one process is t
 
 To arrange a trial run — **sales@vcanus.com**
 
-Architecture, integration scope, measured performance and validation are in the [technical notes](/blog/2026-12-24-tsloom-tech/).
+Architecture, integration scope, measured performance and validation are available as a separate document on request.
