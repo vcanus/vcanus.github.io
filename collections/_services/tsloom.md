@@ -79,9 +79,9 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 
 **It reads from the equipment and talks to the systems you already run.**
 
-PLCs, CNCs, motion controllers, robots, DAQ, vision cameras and metrology arrive the same way wherever they sit. Time-series ingest runs at **700,000 points a second or more on a single server** — add servers and it scales at 80 % efficiency.
+PLCs, CNCs, motion controllers, robots, DAQ, vision cameras and metrology arrive the same way wherever they sit. Time-series ingest runs at **700,000 points a second or more on one PC-class machine** — raise the spec or add machines and it grows with them.
 
-Outward, TSLoom connects both ways to the **FDC, EDS, VM, MES and ERP** you already run, **extending what they do.** Where your MES has not reached a process, a built-in MES layer covers that part alone.
+Outward, TSLoom connects both ways to the **FDC, EDS, VM, APC, MES and ERP** you already run, **extending what they do.** Prediction and judgment results leave the workflow as an HTTP service, so process control (APC) can take them and fold them into the recipe. Where your MES has not reached a process, a built-in MES layer covers that part alone.
 
 ![Equipment, devices and sensors arrive the same way wherever they sit](/assets/images/gen/services/tsloom-multisource.svg)
 
@@ -142,6 +142,8 @@ Accuracy decays. Machines are changed, materials are changed, seasons turn. TSLo
 
 For a single machine or one line, **decisions, training, views and records all sit on one server.** When a decision has to be fast, **only the deciding moves out** to the equipment; grow further and both floor and centre grow.
 
+Where the deciding sits is what sets the latency — **about 1 ms beside the equipment, a few ms on a floor server, tens of ms over the cloud** depending on the network. Where the process has to be kept up with, how close you put it decides whether it can be adopted at all.
+
 **Growing never means rebuilding the workflow.** The workflow, the views and the access rules are the same in all three. Install every component on your own servers and run with no outbound connection, or run it in the cloud.
 
 ![You only choose where the same workflow runs](/assets/images/gen/services/tsloom-deployment.svg)
@@ -149,7 +151,7 @@ For a single machine or one line, **decisions, training, views and records all s
 - Edge inference, training servers and operations servers deployed separately
 - On-premises, cloud, or air-gapped operation
 
-- Per-role page access, audit history, node credential rotation before expiry
+- Per-role page access, append-only audit history, access credentials kept scoped and time-bound
 - Security packs — control network, plant IT logs, response tiers (observe, block, isolate)
 
 ![Role-based access control and audit logs](/assets/images/gen/services/tsloom-security.svg)
@@ -180,7 +182,7 @@ Every algorithm used in that validation **ships as a production node**, so we ca
 | **Cause analysis** | A hypothesis formed from numbers and charts | Equipment structure and physics are read, causes ranked with a way to check each |
 | **Keeping models current** | Someone has to notice, and the swap is done by hand | Decay detected automatically, retraining follows, swap automatic or on approval |
 | **Views and reports** | Buy an analysis tool, then develop the integration | Boards, widgets and inspection reports from the same platform |
-| **Existing systems** | A new system collides with the MES you already run | It integrates with FDC and MES and extends what they do |
+| **Existing systems** | A new system collides with what you already run | It integrates with your existing systems and extends them (MES, FDC, EDS, VM, APC and the like) |
 | **System topology** | A change in topology means building it again | Start on one machine and grow as far as you need — the workflow stays the same |
 
 **Your existing analytics stay where they are.** FDC, VM, PdM and RCA are not torn out; what goes on top of them is **resolution, algorithms, interpretation and upkeep**.
@@ -200,7 +202,7 @@ What a decision applies to differs by process — a lot of wafers, a single part
 
 Whatever the process type, the same structure also carries **equipment health and prognostics**, **unified equipment and process data**, and **security monitoring**.
 
-**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and audits are met with append-only history, electronic signatures and a calibration register.
+**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and when process control (APC) changes a condition on the strength of a prediction, that fact is kept in history that cannot be erased — the measurement, once it arrives, sits beside the prediction so it can be checked afterward. Records that matter carry an electronic signature, and where real metrology is used alongside, a calibration register is kept.
 
 ---
 
