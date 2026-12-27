@@ -33,7 +33,7 @@ hero:
         style: "light"
 ---
 
-**DeepVi** lets you **start judging from images on the floor right away**. Classification, detection and segmentation come with **a training setup already in place** — load your data and go — and dimensional measurement sits on the same screen. **It doesn't stop at a verdict** — reading what is visible as attributes and checking it against written conditions happens in the same platform. Six stages, from image collection through keeping the model right, run inside one product.
+**DeepVi** takes you from camera acquisition through to the verdict, and lets you **start on the floor right away**. Classification, detection and segmentation come with **a training setup already in place** — load your data and go — and dimensional measurement sits on the same screen. **It doesn't stop at a verdict** — reading what is visible as attributes and checking it against written conditions happens in the same platform. Six stages, from image collection through keeping the model right, run inside one product.
 
 <img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi at a glance — three ways to analyze images, six stages, keeping the model right" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto; border-radius:10px;">
 
