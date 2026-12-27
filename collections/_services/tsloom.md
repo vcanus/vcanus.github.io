@@ -131,6 +131,8 @@ The language model can sit on your own servers. Skip it and **the decision conte
 
 You aren't picking from a fixed set of widgets — **you compose the widget itself from primitives.** Drop measurement points onto a process drawing and bind data to them.
 
+**Data binds straight to the workflow's output.** Nothing is moved or reshaped to get it onto a board.
+
 - Real-time charts over large time-series, analysis charts by type
 - Callout — compose widgets from primitives
 - Edit report forms, show tolerances, export
@@ -226,7 +228,7 @@ Whatever the process type, the same structure also carries **equipment health an
 | **VURT-X** | The diagnosis has to move the equipment |
 | **DeepVi** | The judgment is on images or video |
 
-All three products share one foundation, so connecting them takes no additional development. Taken together they form the **VCANUS Suite**.
+All three share **one sign-in, one set of permissions, one board.** Adding visual judgment to a time-series decision, or acting on it with the machine, takes no additional development. Taken together they form the **VCANUS Suite** — start with what you need and add the rest later without changing the setup.
 
 ---
 
