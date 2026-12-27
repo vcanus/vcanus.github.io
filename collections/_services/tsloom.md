@@ -37,6 +37,8 @@ hero:
 
 You can build every piece of that from scratch. But connecting nodes that already run in production is faster, simpler, and gets it right more often.
 
+**You don't buy a separate analytics tool and a separate dashboard tool.** Acquisition, decision, views and reports sit in one product, so adding a process means building in the same place.
+
 ![One canvas carries you from acquisition to inspection report](/assets/images/gen/services/tsloom-pipeline.svg)
 
 ---
