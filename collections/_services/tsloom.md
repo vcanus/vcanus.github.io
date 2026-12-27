@@ -61,10 +61,10 @@ Tools that assemble workflows from nodes have been around for years. But those t
 
 - **One product** — no separate BI tool, no separate reporting tool to buy. Acquisition, decisions, screens and records live in the same product, with no seams to wire together
 - **What you build goes live** — the workflow you validated on the canvas is the one that runs the line. There is no separate production copy
-- **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions land in about 1 ms beside the machine, and it stays complete on an air-gapped network
+- **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions are made beside the machine rather than via the cloud, and it stays complete on an air-gapped network
 - **Accuracy holds** — it finds the drift itself, retrains, measures against the version in use, and switches only when the new one is better
 
-TSLoom takes **700,000 points per second** on a single PC-class machine. Equipment data acquisition (EDA) runs 10,000 to 20,000 points/s per machine, so that is **dozens of machines' worth.** Move to higher-spec equipment and the receiving side stays as it is; for a line bigger than that, **add nodes.** Nothing is pinned to a single one.
+TSLoom takes **700,000 points per second** on a single PC-class machine — enough for **a dozen or so pieces of equipment.** Move to higher-spec equipment and the receiving side stays as it is, and **when you need more capacity, scale out across several machines.**
 
 When acquisition, real-time processing, screens and records are bought separately and wired together, **every seam needs a person and every seam fails.** Inside one product there are no seams.
 
@@ -155,7 +155,7 @@ Accuracy decays. Machines are changed, materials are changed, seasons turn. TSLo
 
 For a single machine or one line, **decisions, training, views and records all sit on one server.** When a decision has to be fast, **only the deciding moves out** to the equipment; grow further and both floor and centre grow.
 
-Where the deciding sits is what sets the latency — **about 1 ms beside the equipment, a few ms on a floor server, tens of ms over the cloud** depending on the network. Where the process has to be kept up with, how close you put it decides whether it can be adopted at all.
+Where the deciding sits is what sets the latency — **the data round trip is about 1 ms beside the equipment, a few ms on a floor server, tens of ms over the cloud** depending on the network (inference time is separate and varies by model). Where the process has to be kept up with, how close you put it decides whether it can be adopted at all.
 
 **Growing never means rebuilding the workflow.** The workflow, the views and the access rules are the same in all three. Install every component on your own servers and run with no outbound connection, or run it in the cloud.
 
