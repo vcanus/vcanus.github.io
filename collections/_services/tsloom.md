@@ -64,7 +64,7 @@ Tools that assemble workflows from nodes have been around for years. But those t
 - **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions land in about 1 ms beside the machine, and it stays complete on an air-gapped network
 - **Accuracy holds** — it finds the drift itself, retrains, measures against the version in use, and switches only when the new one is better
 
-Equipment data acquisition (EDA) is typically specced at 1,000–2,000 variables at 10 Hz, so one machine emits 10,000 to 20,000 points/s. TSLoom takes **700,000 points per second** on one server — **35 to 70 machines' worth.** Move to higher-spec equipment and the receiving side stays as it is; for a line bigger than that, **add servers.** Nothing is pinned to a single node.
+TSLoom takes **700,000 points per second** on a single PC-class machine. Equipment data acquisition (EDA) runs 10,000 to 20,000 points/s per machine, so that is **dozens of machines' worth.** Move to higher-spec equipment and the receiving side stays as it is; for a line bigger than that, **add nodes.** Nothing is pinned to a single one.
 
 When acquisition, real-time processing, screens and records are bought separately and wired together, **every seam needs a person and every seam fails.** Inside one product there are no seams.
 
