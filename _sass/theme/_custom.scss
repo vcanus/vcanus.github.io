@@ -78,6 +78,21 @@
   }
 }
 
+// 본문 캡처 사진 — 마크다운 이미지는 폭 지정이 없어 본문 폭(약 1,100px)을 다 채운다.
+// 도식(SVG)은 가로로 길어 전폭이 맞지만, 화면 캡처는 그 폭이면 과하게 커 보인다.
+// 인라인 style 로 폭을 정한 이미지(제품 페이지 일부)는 그 지정을 따르므로 건드리지 않는다.
+.content {
+  img:not([style])[src$=".jpg"],
+  img:not([style])[src$=".jpeg"],
+  img:not([style])[src$=".png"],
+  img:not([style])[src$=".webp"] {
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    margin: 1.5rem auto;
+  }
+}
+
 // 한글은 기본적으로 음절 단위로 줄이 바뀌어 「소프트웨/어를」처럼 낱말이 쪼개진다.
 // keep-all 로 어절 단위로 끊고, 끊을 곳이 없는 긴 영문·URL 만 낱자로 넘긴다.
 html[lang="ko"] {
