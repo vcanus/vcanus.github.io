@@ -63,7 +63,7 @@
   </g>
   <text x="815" y="180" font-size="11" fill="#1d4ed8">• 전송 데이터 표준 암호화</text>
   <text x="815" y="200" font-size="11" fill="#1d4ed8">• 테넌트 격리 · 역할별 화면 권한</text>
-  <text x="815" y="220" font-size="11" fill="#1d4ed8">• 노드 자격 생애주기 · 자동 갈아타기</text>
+  <text x="815" y="220" font-size="11" fill="#1d4ed8">• 접속 자격은 범위와 기간을 좁혀 운용</text>
   <text x="815" y="240" font-size="11" fill="#1d4ed8">• 온프레미스 격리 배포 옵션</text>
   <text x="815" y="260" font-size="11" fill="#1d4ed8">• 보안 팩 — 제어망 · 공장 IT 로그</text>
   <text x="815" y="280" font-size="11" fill="#1d4ed8">• 대응 계층 — 관찰 · 차단 · 격리</text>

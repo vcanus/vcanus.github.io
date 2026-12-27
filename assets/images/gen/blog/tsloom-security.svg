@@ -63,7 +63,7 @@
   </g>
   <text x="815" y="180" font-size="11" fill="#1d4ed8">• Standard encryption for data in transit</text>
   <text x="815" y="200" font-size="11" fill="#1d4ed8">• Tenant isolation · role-based page access</text>
-  <text x="815" y="220" font-size="11" fill="#1d4ed8">• Node credentials · auto-rotation</text>
+  <text x="815" y="220" font-size="11" fill="#1d4ed8">• Access credentials scoped and time-bound</text>
   <text x="815" y="240" font-size="11" fill="#1d4ed8">• Air-gapped on-premise deployment option</text>
   <text x="815" y="260" font-size="11" fill="#1d4ed8">• Security pack for OT and plant IT</text>
   <text x="815" y="280" font-size="11" fill="#1d4ed8">• Response: observe · block · isolate</text>

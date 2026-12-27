@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capturing sub-second nonlinear behavior takes process-data resolution — TSLoom technical note</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f6f6f4;
+  --surface-1: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --rule: #e2e2de;
+  --grid: #ececea;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --band-1: rgba(37, 125, 224, 0.14);
+  --event: rgba(244, 114, 48, 0.10);
+  --accent: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111;
+    --surface-1: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --rule: #2c2c2c;
+    --grid: #262626;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --band-1: rgba(51, 140, 237, 0.20);
+    --event: rgba(231, 102, 36, 0.16);
+    --accent: #338ced;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-0: #111111; --surface-1: #191919; --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --rule: #2c2c2c; --grid: #262626; --series-1: #338ced; --series-2: #e76624;
+  --band-1: rgba(51, 140, 237, 0.20); --event: rgba(231, 102, 36, 0.16); --accent: #338ced;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root {
+  background: var(--surface-0); color: var(--text-primary);
+  font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+.page { max-width: 880px; margin: 0 auto; padding: 48px 24px 72px; }
+header .kicker { font-size: 13px; letter-spacing: .04em; color: var(--text-secondary); margin: 0 0 8px; }
+h1 { font-size: 30px; line-height: 1.3; margin: 0 0 14px; letter-spacing: -0.01em; }
+.lede { font-size: 17px; color: var(--text-secondary); margin: 0 0 24px; }
+.disclose { font-size: 14px; border-left: 3px solid var(--accent); background: var(--surface-1); padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 0 0 24px; }
+h2 { font-size: 20px; margin: 48px 0 12px; padding-top: 20px; border-top: 1px solid var(--rule); }
+h3 { font-size: 16px; margin: 24px 0 8px; }
+p, li { max-width: 72ch; }
+.card { background: var(--surface-1); border: 1px solid var(--rule); border-radius: 12px; padding: 20px 22px; margin: 16px 0; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 8px 0 8px; }
+.tile { background: var(--surface-1); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 18px; }
+.tile .label { font-size: 13px; color: var(--text-secondary); }
+.tile .value { font-size: 28px; font-weight: 650; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.tile .sub { font-size: 13px; color: var(--text-secondary); }
+.chart-title { font-weight: 600; margin: 0 0 2px; }
+.chart-sub { font-size: 13px; color: var(--text-secondary); margin: 0 0 10px; }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--text-secondary); margin: 4px 0 6px; }
+.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.legend i.band { height: 10px; background: var(--band-1); }
+.legend i.dash { background: repeating-linear-gradient(90deg, var(--text-secondary) 0 4px, transparent 4px 7px); }
+svg text { fill: var(--text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
+svg .lbl { fill: var(--text-primary); font-weight: 600; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pair .ptitle { font-size: 13px; font-weight: 600; margin: 0 0 2px; }
+@media (max-width: 640px) { .pair { grid-template-columns: 1fr; } }
+.verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; margin-top: 10px; font-size: 14px; }
+.verdict div { border: 1px solid var(--rule); border-radius: 8px; padding: 8px 10px; }
+.verdict b { font-variant-numeric: tabular-nums; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--rule);
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,.12); opacity: 0; transition: opacity .08s; z-index: 10; }
+.tip b { font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+table.text td, table.text th { text-align: left; }
+th { color: var(--text-secondary); font-weight: 600; }
+details { margin-top: 10px; font-size: 14px; }
+summary { cursor: pointer; color: var(--text-secondary); }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; margin: 12px 0; }
+.flow .step { flex: 1 1 150px; background: var(--surface-1); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; font-size: 14px; }
+.flow .step b { display: block; margin-bottom: 4px; }
+.flow .arrow { align-self: center; color: var(--text-secondary); }
+.note { font-size: 13px; color: var(--text-secondary); }
+.tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--rule); color: var(--text-secondary); margin-left: 6px; vertical-align: 2px; }
+footer { margin-top: 56px; font-size: 13px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="page">
+
+<header>
+  <p class="kicker">TSLoom technical note · Virtual metrology (VM) · Synthetic-data study</p>
+  <h1>Capturing sub-second nonlinear behavior<br>takes process-data resolution</h1>
+  <p class="lede">PECVD film thickness is shaped by <b>phenomena that begin and end within about a second</b> — arcing, the overlap between gas and RF, pressure hunting.
+  When a system records one instantaneous value per second, such events are captured or missed depending on where the sample lands. In synthetic data modeled on a display-panel PECVD process, varying only the sampling interval,
+  the variance explained for film thickness (R²) was 0.76 at 0.1 s, 0.58 at 1 s, and 0.44 for 1 s records with dropped samples.</p>
+  <p class="disclose"><b>Every figure in this note comes from synthetic data.</b> A computational model of a display-panel PECVD process generated process data and film thickness for 1 000 glass substrates; these are not measurements from a real process.
+  The purpose is not to state the performance of any particular system but to show a <b>principle: the finer the data resolution, the more of the thickness variation process data can explain</b>. The assumptions behind the simulation are in section 3.</p>
+</header>
+
+<div class="tiles">
+  <div class="tile"><div class="label">0.1 s (EDA class)</div><div class="value">R² 0.76</div><div class="sub">Error = 49 % of thickness σ</div></div>
+  <div class="tile"><div class="label">0.25 s (tool controller class)</div><div class="value">R² 0.74</div><div class="sub">51 % of σ</div></div>
+  <div class="tile"><div class="label">1 s instantaneous (FDC class)</div><div class="value">R² 0.58</div><div class="sub">64 % of σ · error up 31 %</div></div>
+  <div class="tile"><div class="label">1 s · with dropped samples</div><div class="value">R² 0.44</div><div class="sub">75 % of σ · error up 52 %</div></div>
+</div>
+<p class="note">Figures are for mean film thickness over a 300-glass synthetic test set. Error (RMSE) is given relative to the test set's thickness standard deviation (σ ≈ 49 Å), where predicting the mean alone would be 100 %. "With dropped samples" means roughly 30 % of the 1 s samples are missing, so those intervals become 2 s.
+Because the simulation includes <b>variation that leaves no trace in the process data</b>, the ceiling on R² obtainable from process data is about 0.9.</p>
+
+<h2>1. Why resolution matters</h2>
+<p>Many FDC systems record one sensor value at a fixed period — typically one second — and compute step summary statistics from those same samples. If thickness varied smoothly with process conditions, 1 s samples would be enough. Real plasma processes, however, contain phenomena that start and finish between two samples.</p>
+<ul>
+  <li><b>Threshold behavior</b> — once reflected power passes a certain fraction, the discharge becomes unstable. A peak that ends within a second is recorded only when it coincides with a sample; otherwise it leaves no trace. The same event is logged as "occurred" or "did not occur" depending on sample timing.</li>
+  <li><b>Overlap time</b> — only the time during which gas and RF are both applied contributes to deposition. If the two signals shift relative to each other by less than a second, 1 s samples can record identical values for different transition shapes.</li>
+  <li><b>Oscillation shape</b> — when pressure oscillates at a period close to the sampling interval, the samples show a slower oscillation than the real one (aliasing). The amplitude may be recorded, but its cause can be misread.</li>
+  <li><b>Short steps and boundaries</b> — a step only a few seconds long holds few samples, so its length and integrated value shift with sample timing (see the schematic below).</li>
+</ul>
+
+<div class="card">
+  <p class="chart-title">Schematic — recording a short step with 1 s instantaneous samples</p>
+  <p class="chart-sub">An illustrative synthetic waveform. Step A lasts 3.3 s and is followed by step B. With 1 s instantaneous sampling, step A holds only three or four samples, so the error in its integrated value grows with sample timing.</p>
+  <svg id="concept" viewBox="0 0 820 220" width="100%" role="img" aria-label="Schematic of a short step's synthetic sensor waveform recorded at 0.1 s and at 1 s instantaneous sampling"></svg>
+  <div class="legend"><span><i style="background:var(--series-1)"></i>0.1 s samples</span><span><i style="background:var(--series-2)"></i>1 s instantaneous</span></div>
+</div>
+
+<h2>2. Case studies — the same event at 0.1 s and at 1 s</h2>
+<p>The three cases below are events from the simulated process. Waveforms computed at 0.01 s were then recorded as 0.1 s instantaneous samples (EDA class) and as 1 s instantaneous samples (FDC class). Because a 1 s record depends on sample timing (phase), the probability and range over 100 phases are given alongside. Thickness effects are computed with the same simulation model. Hover a chart to read values at each instant.</p>
+
+<div class="card">
+  <p class="chart-title">Case ① Arcing with a threshold — a short reflected-power peak</p>
+  <p class="chart-sub">In a 7 s deposition step, reflected power rose to 35 % of forward power for 0.35 s starting at 3.1 s. Above 25 % reflection the discharge extinguishes and re-forms, and deposition effectively stops while it does. The shaded band is the event window. Reflection peaks appear while the matching network re-tunes after a change in plasma impedance (0.1–1 s).</p>
+  <div class="legend"><span><i style="background:var(--series-1)"></i>0.1 s samples</span><span><i style="background:var(--series-2)"></i>1 s instantaneous</span><span><i class="dash"></i>Arc threshold</span></div>
+  <svg id="arc" viewBox="0 0 820 250" width="100%" role="img" aria-label="Reflected power ratio: the 0.1 s samples peak at 35 percent, above the 25 percent arc threshold, while the 1 s instantaneous samples at this phase peak at 2 percent and miss it"></svg>
+  <div class="verdict">
+    <div>0.1 s peak <b>35 %</b> → above threshold · identified as an arc</div>
+    <div>Chance of landing in a 1 s sample <b>35 %</b> → otherwise unrecorded</div>
+    <div>Thickness loss <b>about 27 Å</b> (≈ 0.5 σ)</div>
+  </div>
+</div>
+
+<div class="card">
+  <p class="chart-title">Case ② Gas–RF overlap time — a transition at the end of a step</p>
+  <p class="chart-sub">On both glasses RF drops to the next step's level at t = 0. On glass A the precursor gas is cut at the same instant; on glass B flow-control lag ramps it down over about 0.5 s either side. Glass B therefore receives less gas while RF is still high, and the gas delivered after RF falls contributes nothing to deposition. The lower level of the RF trace is an illustrative value that marks the transition.</p>
+  <div class="legend"><span><i style="background:var(--series-1)"></i>Glass A · precursor gas (sharp cut)</span><span><i style="background:var(--series-2)"></i>Glass B · precursor gas (gradual cut)</span><span><i class="dash"></i>RF forward power (same on both)</span></div>
+  <div class="pair">
+    <div><p class="ptitle">0.1 s samples</p><svg id="ovl_base" viewBox="0 0 400 240" width="100%" role="img" aria-label="At 0.1 s the two glasses' gas cut-off shapes are clearly distinguishable"></svg></div>
+    <div><p class="ptitle">1 s instantaneous (this phase)</p><svg id="ovl_fdc" viewBox="0 0 400 240" width="100%" role="img" aria-label="At 1 s instantaneous sampling in this phase both glasses record identical values"></svg></div>
+  </div>
+  <div class="verdict">
+    <div>0.1 s → cut-off shapes clearly distinguishable</div>
+    <div>1 s → maximum gap between the glasses runs <b>0–50 %</b> with phase (median 25 %); at this phase they are indistinguishable</div>
+    <div>Thickness difference <b>about 4.5 Å</b> (≈ 0.1 σ)</div>
+  </div>
+</div>
+
+<div class="card">
+  <p class="chart-title">Case ③ Pressure hunting — control-valve oscillation</p>
+  <p class="chart-sub">In a long deposition step, pressure oscillated for 12 s with a 1.8 s period and 2 % amplitude. The vertical axis is deviation from the pressure setpoint. The shaded band is the hunting window.</p>
+  <div class="legend"><span><i style="background:var(--series-1)"></i>0.1 s samples</span><span><i style="background:var(--series-2)"></i>1 s instantaneous</span></div>
+  <svg id="hunt" viewBox="0 0 820 250" width="100%" role="img" aria-label="Pressure deviation: the 0.1 s samples oscillate with a 1.8 second period while the 1 s instantaneous samples show the same amplitude at an apparent 2.25 second period"></svg>
+  <div class="verdict">
+    <div>0.1 s → period <b>1.8 s</b>, ±1.97 %</div>
+    <div>1 s → amplitude recorded as ±1.94–1.97 %, but the period appears as <b>2.25 s</b></div>
+    <div>Thickness loss <b>about 16 Å</b> (≈ 0.3 σ)</div>
+  </div>
+  <p class="note">At 2 s sampling the same hunting appears as a slow drift with a period near 18 s, and the recorded amplitude varies from ±1.2 % to ±2.0 % with phase. A 1 s record still shows that hunting is present, but it is hard to tell valve-control hunting from slow equipment change.</p>
+</div>
+
+<p>What the three cases share is this: <b>the 1 s record either misses the event or records it in a different shape, yet thickness changes by 0.1–0.5 σ</b>. For short events with a threshold, such as arcing, sample timing alone decides whether the 1 s record holds them at all. When two glasses in the same state are logged differently depending on sample timing, that difference remains as thickness variation the 1 s data cannot explain.</p>
+
+<h2>3. Study design — changing only resolution, in a synthetic process</h2>
+<p>Comparing data from different periods or different tools changes recipe, era and sample population along with resolution. So a single synthetic dataset was generated and then re-recorded at several intervals, changing <b>only the sampling interval</b>.</p>
+<div class="card">
+  <h3 style="margin-top:0">The simulated process</h3>
+  <ul>
+    <li><b>Configuration</b>: one display-panel PECVD run. 9 steps, 27 sensors (pressure, valve, electrode gap, RF, gas flow, temperature). Step setpoints and glass-to-glass variation are representative values drawn from ranges typical of production.</li>
+    <li><b>Waveforms</b>: computed internally at 0.01 s and processed at 0.05 s with sensor response applied. They include setpoints, glass-to-glass variation, slow equipment drift, measurement noise and step-transition transients.</li>
+    <li><b>Film thickness</b>: determined by gas, RF, pressure and temperature conditions in the deposition steps and by their durations, with a reduced deposition rate while the plasma is unstable. Added to this is variation that leaves no trace in the process data — incoming glass differences, measurement error, equipment state.</li>
+  </ul>
+  <h3>Short-lived nonlinear phenomena (occurring at random per glass)</h3>
+  <table class="text">
+    <tr><th>Phenomenon</th><th>Simulated magnitude</th><th>Effect on thickness</th></tr>
+    <tr><td>RF ignition delay</td><td>0.4–2.3 s in short deposition steps (median 0.75 s)</td><td>Deposition time reduced by the delay</td></tr>
+    <tr><td>Gas transition lag</td><td>0.3–2.5 s at step transitions, varying by glass</td><td>Changes the gas–RF overlap time</td></tr>
+    <tr><td>Reflected-power peak · arcing</td><td>1.5–3 times per deposition step on average, 0.1–0.6 s, 10–40 % reflection</td><td>Above 25 % the discharge stops (including 0.3 s recovery) and deposition effectively halts; below that, a small loss</td></tr>
+    <tr><td>Pressure hunting</td><td>25 % of glasses, period 1.5–4 s, amplitude 0.5–3 %</td><td>Deposition loss proportional to amplitude</td></tr>
+    <tr><td>Step-length delay</td><td>5 % of glasses, extended 0.5–2 s</td><td>Deposition time increased</td></tr>
+  </table>
+  <h3>Evaluation</h3>
+  <ul>
+    <li><b>Recording</b>: the value at each instant was recorded at 0.1 · 0.25 · 0.5 · 1 · 2 · 4 · 8 s intervals and organized per step. The first sample time (phase) was varied over up to four settings to obtain a mean and a range.</li>
+    <li><b>Dropped samples</b>: real FDC records lose samples to communication and collection delays. To reflect this, a separate 1 s record was built in which about 30 % of samples are missing (no consecutive drops, intervals of 1–2 s). The drop rate is an assumption.</li>
+    <li><b>Sample</b>: 1 000 glasses were generated in time order; the first 700 were used for training and the last 300 for testing. The test set was used once, for the final evaluation.</li>
+    <li><b>Comparison</b>: every interval was evaluated on the same 300-glass test set with the same prediction model.</li>
+    <li><b>Features</b>: two sets were compared.
+      <ul>
+        <li>"Summary statistics": the per-step mean, standard deviation, minimum, maximum, median and range an FDC system provides, used as they come.</li>
+        <li>"Physics-based features": per-step features built to match how thickness forms. Computed the same way at every interval.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<h2>4. Results</h2>
+<div class="card">
+  <p class="chart-title">Variance explained (R²) by sampling interval</p>
+  <p class="chart-sub">Lines are the mean over phases; the shaded band is the per-phase minimum–maximum range for physics-based features. Hollow points are the 1 s record with dropped samples. The horizontal axis is logarithmic, and the dashed line marks the ceiling explainable from process data (about 0.9).</p>
+  <div class="legend">
+    <span><i style="background:var(--series-1)"></i>Physics-based features</span>
+    <span><i style="background:var(--series-2)"></i>Summary statistics</span>
+    <span><i class="band"></i>Physics-based · range over phases</span>
+  </div>
+  <svg id="r2chart" viewBox="0 0 820 340" width="100%" role="img" aria-label="Line chart showing R-squared for physics-based features falling from 0.76 to 0.20 as the sampling interval coarsens"></svg>
+  <details>
+    <summary>Show as a table</summary>
+    <table id="r2table"></table>
+  </details>
+</div>
+
+<h3>Reading the result</h3>
+<ul>
+  <li><b>Explanatory power falls sharply at 1 s instantaneous sampling.</b> R² for physics-based features runs 0.76 at 0.1 s → 0.74 at 0.25 s → 0.70 at 0.5 s → 0.58 at 1 s → 0.48 at 2 s → 0.32 at 4 s → 0.20 at 8 s. 0.1 s and 0.25 s are close; the decline starts at 0.5 s, and by 1 s the error is 31 % higher than at 0.1 s. At 4 s and beyond, steps only a few seconds long hold one or two samples, so the steps themselves become hard to tell apart.</li>
+  <li><b>Dropped samples lower it further</b> (1 s: 0.58 → 0.44). Events at the missing instants cannot be recorded, and the number of samples per step also varies from glass to glass.</li>
+  <li><b>Using summary statistics as they come loses more</b> (0.48 at 1 s). Even with the same data, a step that builds features matching the process physics is what turns resolution into performance.</li>
+  <li>Small differences between adjacent intervals — 0.1 s versus 0.25 s, say — sit inside the uncertainty from the test-set size. The conclusion rests on the trend across all seven intervals and on the gap between the ends.</li>
+</ul>
+
+<div class="card">
+  <p class="chart-title">Share of high-error glasses — what mean metrics do not show</p>
+  <p class="chart-sub">Physics-based features. P95 is the 95th percentile of absolute error across test glasses; "error beyond σ" is the share of glasses whose error exceeds the thickness σ.</p>
+  <table id="tailtable"></table>
+  <p class="note">The difference shows up more clearly in the tail of the error distribution than in mean R². The share of glasses with error beyond σ is about 4 % at 0.1 s, about 12 % at 1 s instantaneous, and about 18 % once samples are dropped. These are the glasses that erode trust in VM results on the floor. Glasses that experienced pressure hunting had errors much like the rest, because a 1 s record still captures the hunting amplitude (case ③). The added error at 1 s appears to come from short events between samples and from integration error on short steps.</p>
+</div>
+
+<h2>5. A second advantage of high resolution — finer features</h2>
+<p>With higher resolution, a single step can be split into sub-windows that mean different things to the process, and features built for each. At 1 s such a window holds a single sample — or none at all once samples are dropped.</p>
+<div class="card">
+  <table>
+    <tr><th>Example: a 7 s deposition step</th><th>0.1 s</th><th>1 s instantaneous</th></tr>
+    <tr><td>Samples in the whole step</td><td>about 70</td><td>about 7 (around 5 with drops)</td></tr>
+    <tr><td>Samples in the first 1 s window</td><td>10</td><td>1 (0 with drops)</td></tr>
+    <tr><td>Samples in the last 1 s window</td><td>10</td><td>1 (0 with drops)</td></tr>
+  </table>
+  <p class="note">How much sub-window features help depends on the process, and helps most where the windows differ in how they affect thickness. In this simulation events were placed at random positions within a step, so sub-window features added nothing measurable (0.75 at 0.1 s against 0.76 for whole-step features). At 1 s they were slightly worse, each window holding only one or two samples (0.55 against 0.58).</p>
+</div>
+
+<h2>6. Applying this in TSLoom</h2>
+<p>An existing FDC system typically collects instantaneous values at about a 1 s period and manages the process around step summary values. In TSLoom the proposal is to connect to high-resolution sources such as the tool controller or EDA (Interface A), keep the raw traces, and build step alignment, physics-based feature generation and prediction on top of them as a single workflow.</p>
+<div class="flow">
+  <div class="step"><b>High-resolution collection</b>Tool controller · EDA<br>Sub-second raw traces</div>
+  <div class="arrow">→</div>
+  <div class="step"><b>Step alignment</b>Against recipe step boundaries<br>Per-glass windowing</div>
+  <div class="arrow">→</div>
+  <div class="step"><b>Feature generation</b>Grounded in process physics<br>Per step · per window</div>
+  <div class="arrow">→</div>
+  <div class="step"><b>VM model</b>Prediction · validation<br>Time-ordered validation</div>
+</div>
+
+<h3>Expected effect — defect detection <span class="tag">expected in principle · outside this study</span></h3>
+<p>The cases in section 2 bear directly on FDC anomaly detection as well. Arcs that cross the threshold go unrecorded about two times in three at 1 s, and pressure hunting appears as an oscillation at the wrong period. With high-resolution raw data the same events can be seen directly, and the glasses they occurred on can be singled out.</p>
+
+<h2>7. Assumptions and limits</h2>
+<ul>
+  <li><b>These results come from synthetic data.</b> The figures follow from the assumptions in section 3 and do not state the absolute performance of a real process. What this note offers is a <b>relative comparison, and the principle behind it</b>: how explanatory power changes when only resolution is lowered on the same process.</li>
+  <li>FDC records are assumed to be instantaneous values. In a system that records the mean over each collection window, short events are diluted rather than missed, so the pattern of difference changes.</li>
+  <li>The gap between 0.1 s and 1 s depends on how often these short nonlinear phenomena occur and how large they are. This simulation used representative values from typical ranges. Where such events are frequent the gap is larger; where they are rare it is smaller.</li>
+  <li>The ceiling on explanatory power is set by variation that leaves no trace in the process data — incoming glass, measurement error, equipment state. In this simulation that ceiling is about 0.9.</li>
+  <li>Physics-based features hold within one recipe. When the recipe changes the feature levels move with it, so training and operation should stay within the same recipe range.</li>
+</ul>
+
+<footer>TSLoom technical note · 2026-12 · Figures are from a synthetic-data study modeled on a display-panel PECVD process (1 000 glasses, 700 train · 300 test in time order), not measurements from a real process.</footer>
+</div>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+const CASES = {"arc": {"t_base": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 5.0, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9], "x_base": [2.0164, 1.2903, 1.2097, 0.8454, 1.3106, 1.1178, 0.5445, 1.3312, 1.8727, 0.9615, 1.0731, 1.7995, 0.8086, 1.7474, 0.8278, 1.333, 1.5412, 1.5351, 1.6077, 0.9349, 1.8529, 1.1729, 0.3447, 1.0153, 1.1679, 1.4056, 1.2137, 1.4374, 1.1454, 0.5862, 1.2759, 35.0, 35.0, 35.0, 35.0, 1.5356, 1.253, 1.4319, 0.9925, 1.3194, 0.6673, 1.4173, 1.381, 1.6151, 0.4905, 1.1882, 1.5411, 1.2056, 1.5427, 1.531, 1.2289, 1.2648, 1.1842, 0.8229, 1.3069, 0.8547, 1.8902, 1.2852, 0.3302, 1.1092, 1.0916, 1.298, 1.1933, 0.8818, 1.0007, 0.752, 1.1887, 1.397, 1.7335, 1.3473], "t_fdc": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0], "x_fdc": [2.0164, 1.0731, 1.8529, 1.2759, 0.6673, 1.2289, 1.0916], "threshold": 25.0, "max_base": 35.0, "max_fdc": 2.0164, "hit_prob_fdc": 0.35, "loss_A": 26.9}, "overlap": {"glasses": [{"lag_s": "sharp", "t_base": [-4.0, -3.9, -3.8, -3.7, -3.6, -3.5, -3.4, -3.3, -3.2, -3.1, -3.0, -2.9, -2.8, -2.7, -2.6, -2.5, -2.4, -2.3, -2.2, -2.1, -2.0, -1.9, -1.8, -1.7, -1.6, -1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, -0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9], "t_fdc": [-3.5, -2.5, -1.5, -0.5, 0.5, 1.5, 2.5, 3.5], "tail_A": 25.9, "gas_base": [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "gas_fdc": [100.0, 100.0, 100.0, 100.0, 0.0, 0.0, 0.0, 0.0]}, {"lag_s": "slow", "t_base": [-4.0, -3.9, -3.8, -3.7, -3.6, -3.5, -3.4, -3.3, -3.2, -3.1, -3.0, -2.9, -2.8, -2.7, -2.6, -2.5, -2.4, -2.3, -2.2, -2.1, -2.0, -1.9, -1.8, -1.7, -1.6, -1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, -0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9], "t_fdc": [-3.5, -2.5, -1.5, -0.5, 0.5, 1.5, 2.5, 3.5], "tail_A": 21.4, "gas_base": [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 90.0, 80.0, 70.0, 60.0, 50.0, 40.0, 30.0, 20.0, 10.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "gas_fdc": [100.0, 100.0, 100.0, 100.0, 0.0, 0.0, 0.0, 0.0]}], "t_rf_base": [-4.0, -3.9, -3.8, -3.7, -3.6, -3.5, -3.4, -3.3, -3.2, -3.1, -3.0, -2.9, -2.8, -2.7, -2.6, -2.5, -2.4, -2.3, -2.2, -2.1, -2.0, -1.9, -1.8, -1.7, -1.6, -1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, -0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9], "rf_base": [100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0], "t_rf_fdc": [-3.5, -2.5, -1.5, -0.5, 0.5, 1.5, 2.5, 3.5], "rf_fdc": [100.0, 100.0, 100.0, 100.0, 20.0, 20.0, 20.0, 20.0], "diff_A": -4.5, "fdc_max_gap_pct": [0.0, 25.0, 50.0]}, "hunt": {"t_base": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.0, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4.0, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 5.0, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 9.0, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 10.0, 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 11.0, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9, 12.0, 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 13.0, 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 14.0, 14.1, 14.2, 14.3, 14.4, 14.5, 14.6, 14.7, 14.8, 14.9, 15.0, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 16.0, 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8, 16.9, 17.0, 17.1, 17.2, 17.3, 17.4, 17.5, 17.6, 17.7, 17.8, 17.9, 18.0, 18.1, 18.2, 18.3, 18.4, 18.5, 18.6, 18.7, 18.8, 18.9, 19.0, 19.1, 19.2, 19.3, 19.4, 19.5, 19.6, 19.7, 19.8, 19.9], "x_base": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, -1.732, -1.97, -1.97, -1.732, -1.286, -0.684, 0.0, 0.684, 1.286, 1.732, 1.97, 1.97, 1.732, 1.286, 0.684, 0.0, -0.684, -1.286, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "t_fdc": [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0], "x_fdc": [0.0, 0.0, 0.0, 0.0, 0.0, -0.684, 1.286, -1.732, 1.97, -1.97, 1.732, -1.286, 0.684, 0.0, -0.684, 1.286, 0.0, 0.0, 0.0, 0.0], "swing_base_pct": 1.97, "swing_fdc_pct": 1.97, "swing_fdc_range_pct": [1.94, 1.97], "period_s": 1.8, "apparent_period_fdc_s": 2.25, "loss_A": 15.8}};
+const R = {"dt": [0.1, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0], "int": {"r2": [0.76, 0.74, 0.7, 0.58, 0.48, 0.32, 0.2], "lo": [0.75, 0.73, 0.7, 0.57, 0.46, 0.28, 0.18], "hi": [0.76, 0.74, 0.71, 0.6, 0.52, 0.36, 0.24], "rmse": [24.3, 25.2, 27.0, 31.8, 35.4, 40.5, 44.1], "drop": 0.44, "drop_lo": 0.39, "drop_hi": 0.48, "drop_rmse": 36.9}, "stat": {"r2": [0.73, 0.71, 0.62, 0.48, 0.38, 0.32, 0.3], "lo": [0.72, 0.7, 0.58, 0.43, 0.31, 0.27, 0.26], "hi": [0.74, 0.72, 0.65, 0.51, 0.41, 0.36, 0.34], "rmse": [25.8, 26.6, 30.2, 35.5, 38.8, 40.7, 41.2], "drop": 0.39, "drop_lo": 0.34, "drop_hi": 0.43, "drop_rmse": 38.6}, "tail": [{"label": "0.1 s", "r2": 0.7575, "p95": 45.6732, "big": 0.03556666666666667, "rh": 23.213966666666664, "rq": 24.678700000000003}, {"label": "0.25 s", "r2": 0.7382, "p95": 47.4998, "big": 0.040825, "rh": 24.1067, "rq": 25.6429}, {"label": "1 s instantaneous", "r2": 0.584225, "p95": 58.940475, "big": 0.123325, "rh": 30.777075, "rq": 32.15845}, {"label": "1 s · with dropped samples", "r2": 0.4387, "p95": 70.07102499999999, "big": 0.1775, "rh": 36.3366, "rq": 37.130475}]};
+const DT = R.dt;
+const S = {
+  int:  Object.assign({ name: "Physics-based", color: "var(--series-1)" }, R.int),
+  stat: Object.assign({ name: "Summary stats", color: "var(--series-2)" }, R.stat),
+};
+const CEIL = 0.92;
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const tip = document.getElementById("tip");
+function showTip(ev, html) { tip.innerHTML = html; tip.style.opacity = 1; tip.style.left = (ev.clientX + 14) + "px"; tip.style.top = (ev.clientY + 14) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+const f2 = v => v.toFixed(2);
+
+/* R² chart */
+(function () {
+  const svg = document.getElementById("r2chart");
+  const W = 820, H = 340, m = { l: 56, r: 120, t: 16, b: 46 };
+  const x = d => m.l + (Math.log2(d / DT[0]) / Math.log2(DT[DT.length - 1] / DT[0])) * (W - m.l - m.r);
+  const y = v => m.t + (1 - v) * (H - m.t - m.b);
+  for (let i = 0; i <= 5; i++) {
+    const vv = i * 0.2;
+    el("line", { x1: m.l, x2: W - m.r, y1: y(vv), y2: y(vv), stroke: i === 0 ? "var(--text-secondary)" : "var(--grid)", "stroke-opacity": i === 0 ? 0.5 : 1 }, svg);
+    el("text", { x: m.l - 10, y: y(vv) + 4, "text-anchor": "end" }, svg).textContent = vv.toFixed(1);
+  }
+  DT.forEach(d => { el("text", { x: x(d), y: H - m.b + 20, "text-anchor": "middle" }, svg).textContent = d + " s"; });
+  el("text", { x: (m.l + W - m.r) / 2, y: H - 6, "text-anchor": "middle" }, svg).textContent = "Sampling interval (coarser to the right)";
+  el("line", { x1: m.l, x2: W - m.r, y1: y(CEIL), y2: y(CEIL), stroke: "var(--text-secondary)", "stroke-dasharray": "2 4", "stroke-opacity": 0.7 }, svg);
+  el("text", { x: W - m.r + 8, y: y(CEIL) + 4 }, svg).textContent = "Explainable ceiling";
+  el("line", { x1: x(1), x2: x(1), y1: m.t, y2: H - m.b, stroke: "var(--text-secondary)", "stroke-dasharray": "3 4", "stroke-opacity": 0.6 }, svg);
+  el("text", { x: x(1) + 6, y: H - m.b - 8 }, svg).textContent = "Typical FDC interval";
+  const band = S.int.hi.map((v, i) => `${x(DT[i])},${y(v)}`).concat(S.int.lo.map((v, i) => `${x(DT[i])},${y(v)}`).reverse());
+  el("polygon", { points: band.join(" "), fill: "var(--band-1)" }, svg);
+  for (const key of ["stat", "int"]) {
+    const s = S[key];
+    el("polyline", { points: s.r2.map((v, i) => `${x(DT[i])},${y(v)}`).join(" "), fill: "none", stroke: s.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    s.r2.forEach((v, i) => el("circle", { cx: x(DT[i]), cy: y(v), r: 4.5, fill: s.color, stroke: "var(--surface-1)", "stroke-width": 2 }, svg));
+    el("circle", { cx: x(1), cy: y(s.drop), r: 4.5, fill: "var(--surface-1)", stroke: s.color, "stroke-width": 2 }, svg);
+    const last = s.r2.length - 1;
+    el("text", { x: x(DT[last]) + 12, y: y(s.r2[last]) + 4, class: "lbl" }, svg).textContent = s.name;
+  }
+  const i1 = DT.indexOf(1);
+  el("text", { x: x(DT[0]) + 4, y: y(S.int.r2[0]) - 12, class: "lbl" }, svg).textContent = f2(S.int.r2[0]);
+  el("text", { x: x(1) + 8, y: y(S.int.r2[i1]) - 10, class: "lbl" }, svg).textContent = f2(S.int.r2[i1]);
+  el("text", { x: x(1) - 8, y: y(S.int.drop) + 4, class: "lbl", "text-anchor": "end" }, svg).textContent = `With drops ${f2(S.int.drop)}`;
+  el("text", { x: x(8) - 10, y: y(S.int.r2[DT.length - 1]) + 4, class: "lbl", "text-anchor": "end" }, svg).textContent = f2(S.int.r2[DT.length - 1]);
+  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--text-secondary)", "stroke-opacity": 0, "stroke-width": 1 }, svg);
+  DT.forEach((d, i) => {
+    const hx0 = i === 0 ? m.l : (x(DT[i - 1]) + x(d)) / 2, hx1 = i === DT.length - 1 ? W - m.r : (x(d) + x(DT[i + 1])) / 2;
+    const hit = el("rect", { x: hx0, y: m.t, width: hx1 - hx0, height: H - m.t - m.b, fill: "transparent" }, svg);
+    hit.addEventListener("mousemove", ev => {
+      cross.setAttribute("x1", x(d)); cross.setAttribute("x2", x(d)); cross.setAttribute("stroke-opacity", 0.4);
+      const drop = d === 1 ? `<div>○ With dropped samples · physics-based <b>${f2(S.int.drop)}</b> · summary stats <b>${f2(S.stat.drop)}</b></div>` : "";
+      showTip(ev, `<div>Sampling interval <b>${d} s</b> (instantaneous)</div>
+        <div><span style="color:var(--series-1)">●</span> Physics-based R² <b>${f2(S.int.r2[i])}</b> (phase ${f2(S.int.lo[i])}–${f2(S.int.hi[i])}) · RMSE ${S.int.rmse[i].toFixed(1)} Å</div>
+        <div><span style="color:var(--series-2)">●</span> Summary stats R² <b>${f2(S.stat.r2[i])}</b> · RMSE ${S.stat.rmse[i].toFixed(1)} Å</div>` + drop);
+    });
+    hit.addEventListener("mouseleave", () => { cross.setAttribute("stroke-opacity", 0); hideTip(); });
+  });
+  const t = document.getElementById("r2table");
+  const row = (lab, a, lo, hi, rm, b, rb) => `<tr><td>${lab}</td><td>${f2(a)}</td><td>${lo}</td><td>${rm.toFixed(1)}</td><td>${f2(b)}</td><td>${rb.toFixed(1)}</td></tr>`;
+  t.innerHTML = "<tr><th>Sampling interval</th><th>Physics-based R²</th><th>Range over phases</th><th>RMSE (Å)</th><th>Summary-stats R²</th><th>Summary-stats RMSE (Å)</th></tr>" +
+    DT.map((d, i) => row(`${d} s`, S.int.r2[i], `${f2(S.int.lo[i])} – ${f2(S.int.hi[i])}`, 0, S.int.rmse[i], S.stat.r2[i], S.stat.rmse[i])).join("") +
+    row("1 s · with dropped samples", S.int.drop, `${f2(S.int.drop_lo)} – ${f2(S.int.drop_hi)}`, 0, S.int.drop_rmse, S.stat.drop, S.stat.drop_rmse);
+  const tt = document.getElementById("tailtable");
+  tt.innerHTML = "<tr><th>Record</th><th>R²</th><th>P95 (Å)</th><th>Error beyond σ</th></tr>" +
+    R.tail.map(r => `<tr><td>${r.label}</td><td>${f2(r.r2)}</td><td>${r.p95.toFixed(1)}</td><td>${(r.big * 100).toFixed(0)} %</td></tr>`).join("");
+})();
+
+/* Shared case chart — 0.1 s line + 1 s instantaneous points */
+function caseChart(svg, o) {
+  const W = o.W, H = o.H, m = o.m;
+  const x = t => m.l + (t - o.t0) / (o.t1 - o.t0) * (W - m.l - m.r);
+  const y = v => m.t + (o.y1 - v) / (o.y1 - o.y0) * (H - m.t - m.b);
+  if (o.shade) el("rect", { x: x(o.shade[0]), y: m.t, width: x(o.shade[1]) - x(o.shade[0]), height: H - m.t - m.b, fill: "var(--event)" }, svg);
+  o.yticks.forEach(v => {
+    el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: "var(--grid)" }, svg);
+    el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end" }, svg).textContent = o.yfmt(v);
+  });
+  o.xticks.forEach(t => { el("text", { x: x(t), y: H - m.b + 18, "text-anchor": "middle" }, svg).textContent = t + " s"; });
+  if (o.xlabel) el("text", { x: (m.l + W - m.r) / 2, y: H - 4, "text-anchor": "middle" }, svg).textContent = o.xlabel;
+  (o.hlines || []).forEach(h => {
+    el("line", { x1: m.l, x2: W - m.r, y1: y(h.v), y2: y(h.v), stroke: "var(--text-secondary)", "stroke-dasharray": "4 3" }, svg);
+    if (h.label) el("text", { x: W - m.r + 6, y: y(h.v) + 4 }, svg).textContent = h.label;
+  });
+  o.lines.forEach(L => {
+    const attrs = { fill: "none", stroke: L.color, "stroke-width": L.dots ? 1.5 : 2, "stroke-linejoin": "round", "stroke-linecap": "round" };
+    if (L.dash) attrs["stroke-dasharray"] = "4 3";
+    if (L.dots) attrs["stroke-opacity"] = 0.6;
+    el("polyline", Object.assign({ points: L.t.map((t, i) => `${x(t)},${y(L.x[i])}`).join(" ") }, attrs), svg);
+    if (L.dots) L.t.forEach((t, i) => el("circle", { cx: x(t), cy: y(L.x[i]), r: 4.5, fill: L.color, stroke: "var(--surface-1)", "stroke-width": 2 }, svg));
+  });
+  (o.notes || []).forEach(n => {
+    el("text", { x: x(n.t) + (n.dx || 0), y: y(n.v) + (n.dy || 0), class: "lbl", "text-anchor": n.anchor || "start" }, svg).textContent = n.text;
+  });
+  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--text-secondary)", "stroke-opacity": 0 }, svg);
+  const hit = el("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: H - m.t - m.b, fill: "transparent" }, svg);
+  hit.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    const t = o.t0 + (px - m.l) / (W - m.l - m.r) * (o.t1 - o.t0);
+    cross.setAttribute("x1", px); cross.setAttribute("x2", px); cross.setAttribute("stroke-opacity", 0.4);
+    const rows = o.lines.map(L => {
+      let k = 0; L.t.forEach((tt, i) => { if (Math.abs(tt - t) < Math.abs(L.t[k] - t)) k = i; });
+      return `<div><span style="color:${L.color}">●</span> ${L.name} <b>${o.tipfmt(L.x[k])}</b>${L.dots ? ` (${L.t[k]} s sample)` : ""}</div>`;
+    });
+    showTip(ev, `<div>${t.toFixed(2)} s</div>` + rows.join(""));
+  });
+  hit.addEventListener("mouseleave", () => { cross.setAttribute("stroke-opacity", 0); hideTip(); });
+}
+
+/* Case 1 — arcing */
+(function () {
+  const c = CASES.arc;
+  caseChart(document.getElementById("arc"), {
+    W: 820, H: 250, m: { l: 52, r: 110, t: 16, b: 40 }, t0: 0, t1: 7, y0: 0, y1: 40,
+    yticks: [0, 10, 20, 30, 40], yfmt: v => v + " %", xticks: [0, 1, 2, 3, 4, 5, 6, 7], xlabel: "Time after step start · y = reflected / forward power",
+    shade: [3.1, 3.45], hlines: [{ v: c.threshold, label: "Arc threshold" }],
+    lines: [
+      { name: "0.1 s samples", color: "var(--series-1)", t: c.t_base, x: c.x_base },
+      { name: "1 s instantaneous", color: "var(--series-2)", t: c.t_fdc, x: c.x_fdc, dots: true },
+    ],
+    notes: [
+      { t: 3.45, v: c.max_base, dx: 10, dy: 4, text: `Peak ${c.max_base.toFixed(0)} %` },
+      { t: 3.0, v: 2, dy: -14, anchor: "middle", text: "Occurs between 1 s samples · unrecorded" },
+    ],
+    tipfmt: v => v.toFixed(1) + " %",
+  });
+})();
+
+/* Case 2 — gas/RF overlap, two resolutions side by side */
+(function () {
+  const c = CASES.overlap, A = c.glasses[0], B = c.glasses[1];
+  const common = { W: 400, H: 240, m: { l: 44, r: 12, t: 14, b: 40 }, t0: -4, t1: 4, y0: 0, y1: 110,
+    yticks: [0, 50, 100], yfmt: v => v + " %", xticks: [-4, -2, 0, 2, 4], xlabel: "Time relative to RF transition · % of setpoint",
+    shade: [-0.5, 0.5], tipfmt: v => v.toFixed(1) + " %" };
+  caseChart(document.getElementById("ovl_base"), Object.assign({}, common, { lines: [
+    { name: "RF forward power", color: "var(--text-secondary)", dash: true, t: c.t_rf_base, x: c.rf_base },
+    { name: "Glass A gas", color: "var(--series-1)", t: A.t_base, x: A.gas_base },
+    { name: "Glass B gas", color: "var(--series-2)", t: B.t_base, x: B.gas_base },
+  ] }));
+  caseChart(document.getElementById("ovl_fdc"), Object.assign({}, common, { lines: [
+    { name: "RF forward power", color: "var(--text-secondary)", dash: true, t: c.t_rf_fdc, x: c.rf_fdc },
+    { name: "Glass B gas", color: "var(--series-2)", t: B.t_fdc, x: B.gas_fdc, dots: true },
+    { name: "Glass A gas", color: "var(--series-1)", t: A.t_fdc, x: A.gas_fdc, dots: true },
+  ], notes: [{ t: 2.4, v: 62, anchor: "middle", text: "Both record the same" }] }));
+})();
+
+/* Case 3 — pressure hunting */
+(function () {
+  const c = CASES.hunt, pct = xs => xs;
+  caseChart(document.getElementById("hunt"), {
+    W: 820, H: 250, m: { l: 52, r: 110, t: 16, b: 40 }, t0: 0, t1: 20, y0: -2.5, y1: 2.5,
+    yticks: [-2, -1, 0, 1, 2], yfmt: v => (v > 0 ? "+" : "") + v + " %", xticks: [0, 4, 8, 12, 16, 20], xlabel: "Time around hunting · y = deviation from pressure setpoint",
+    shade: [4, 16],
+    lines: [
+      { name: "0.1 s samples", color: "var(--series-1)", t: c.t_base, x: pct(c.x_base) },
+      { name: "1 s instantaneous", color: "var(--series-2)", t: c.t_fdc, x: pct(c.x_fdc), dots: true },
+    ],
+    notes: [{ t: 16, v: 2.1, dx: 8, text: `True period ${c.period_s} s` }, { t: 16, v: -2.2, dx: 8, text: `Apparent period at 1 s: ${c.apparent_period_fdc_s} s` }],
+    tipfmt: v => (v > 0 ? "+" : "") + v.toFixed(2) + " %",
+  });
+})();
+
+/* Schematic (synthetic waveform) — short step A at 1 s instantaneous */
+(function () {
+  const svg = document.getElementById("concept");
+  const W = 820, H = 220, m = { l: 20, r: 20, t: 26, b: 30 };
+  const T = 12, BND = 3.3, DT0 = 0.1, N = 10;
+  const f = t => t < 0.6 ? 0.1 : t < BND ? 0.1 + 0.9 * Math.min(1, (t - 0.6) / 0.8) + (t > 1.4 ? 0.15 * Math.exp(-(t - 1.4) * 3) * Math.cos((t - 1.4) * 8) : 0)
+    : 0.35 + 0.05 * Math.sin(t * 3);
+  const x = t => m.l + t / T * (W - m.l - m.r);
+  const y = v => m.t + (1.3 - v) / 1.35 * (H - m.t - m.b);
+  const ts = []; for (let k = 0; k <= T / DT0 + 1e-9; k++) ts.push(k * DT0);
+  const snaps = (n, off) => ts.filter((t, k) => k >= off && (k - off) % n === 0);
+  el("rect", { x: x(0), y: m.t - 14, width: x(BND) - x(0), height: H - m.t - m.b + 14, fill: "var(--band-1)" }, svg);
+  el("text", { x: x(BND / 2), y: m.t - 2, "text-anchor": "middle" }, svg).textContent = "Step A (3.3 s)";
+  el("text", { x: x((BND + T) / 2), y: m.t - 2, "text-anchor": "middle" }, svg).textContent = "Step B";
+  el("line", { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), stroke: "var(--grid)" }, svg);
+  el("polyline", { points: ts.map(t => `${x(t)},${y(f(t))}`).join(" "), fill: "none", stroke: "var(--series-1)", "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+  const show = snaps(N, 5);
+  el("polyline", { points: show.map(t => `${x(t)},${y(f(t))}`).join(" "), fill: "none", stroke: "var(--series-2)", "stroke-width": 1.5, "stroke-opacity": 0.6 }, svg);
+  show.forEach(t => el("circle", { cx: x(t), cy: y(f(t)), r: 5, fill: "var(--series-2)", stroke: "var(--surface-1)", "stroke-width": 2 }, svg));
+  const ref = (() => { let a = 0; for (let t = 0; t < BND; t += 0.0005) a += f(t) * 0.0005; return a; })();
+  const errA = (n, off) => (snaps(n, off).filter(t => t < BND).reduce((a, t) => a + f(t) * n * DT0, 0) / ref - 1) * 100;
+  const rng = n => { const r = []; for (let off = 0; off < n; off++) r.push(errA(n, off)); return [Math.min(...r), Math.max(...r)]; };
+  const [a0, a1] = rng(1), [b0, b1] = rng(N);
+  const fmt = v => (v > 0 ? "+" : "") + v.toFixed(0);
+  el("text", { x: W - m.r, y: H - 8, "text-anchor": "end" }, svg).textContent =
+    `Step A integration error by sample timing — 0.1 s: ${Math.abs(a1 - a0) < 1 ? "about " + fmt(a0) : fmt(a0) + "…" + fmt(a1)} % · 1 s instantaneous: ${fmt(b0)}…${fmt(b1)} %`;
+})();
+</script>
+</body>
+</html>

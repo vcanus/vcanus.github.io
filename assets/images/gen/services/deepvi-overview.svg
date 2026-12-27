@@ -1,73 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <defs>
-    <linearGradient id="ovGrad" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#1e40af"/><stop offset="1" stop-color="#3b82f6"/>
-    </linearGradient>
-    <marker id="ovArr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L9,3 z" fill="#1e40af"/>
-    </marker>
-    <marker id="ovArrLoop" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
-      <path d="M0,0 L0,6 L9,3 z" fill="#16a34a"/>
-    </marker>
-  </defs>
-  <rect width="1100" height="380" fill="#f8fafc"/>
-  <text x="550" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">DeepVi — End-to-End AI Vision Pipeline</text>
-  <text x="550" y="65" text-anchor="middle" font-size="13" fill="#475569">From data collection to model improvement in one platform · No-Code · On-Premise / Cloud</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" width="100%" role="img"
+     aria-label="DeepVi analyzes images three ways — reference image, learned model and vision-language model — runs six stages from storage through review as a loop, and scores the model on reviewed results to retrain automatically">
+  <rect width="1100" height="470" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+ .lbl{font-size:13px;fill:#5b6678;letter-spacing:.3px}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .bx{font-size:14px;font-weight:600;fill:#10151f}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .nd{font-size:11px;fill:#1d4ed8;font-weight:600}
+ .num{font-size:13px;font-weight:700;fill:#1d4ed8}
+</style>
+<defs>
+ <marker id="ar" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+  <path d="M0 0 L9 3.5 L0 7 z" fill="#9aa4b4"/>
+ </marker>
+ <marker id="arb" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+  <path d="M0 0 L9 3.5 L0 7 z" fill="#1d4ed8"/>
+ </marker>
+</defs>
+<g class="t">
 
-  <g>
-    <rect x="40" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="117" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">①  Storage</text>
-    <text x="117" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Data Management</text>
-    <text x="117" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Bulk image upload</text>
-    <text x="117" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Permanent storage</text>
-    <text x="117" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">Folders · thumbnails</text>
+ <text x="20" y="28" class="cap">Three ways to analyze an image</text>
+ <text x="272" y="28" class="lbl">Reference image, learned model, or vision-language model — pick what fits and combine</text>
 
-    <rect x="210" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="287" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">②  Dataset</text>
-    <text x="287" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Labeling</text>
-    <text x="287" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Classification</text>
-    <text x="287" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Detection · Segmentation</text>
-    <text x="287" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">Unified labeling</text>
+ <g>
+  <rect x="20" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="38" y="70" class="num">1</text>
+  <text x="58" y="70" class="bx">Reference image — the standard</text>
+  <text x="38" y="94" class="sm">Measurement · alignment · anomaly detection</text>
+  <text x="38" y="113" class="sm">Calibration · distance · angle · radius · code reading</text>
+  <text x="38" y="135" class="nd">A good part is the standard</text>
 
-    <rect x="380" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="457" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">③  Training</text>
-    <text x="457" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Workflow Training</text>
-    <text x="457" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Built-in workflow</text>
-    <text x="457" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Fast · Standard models</text>
-    <text x="457" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">mAP · Loss monitoring</text>
+  <rect x="380" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="398" y="70" class="num">2</text>
+  <text x="418" y="70" class="bx">Learned model — trained on site</text>
+  <text x="398" y="94" class="sm">Classification · detection · segmentation</text>
+  <text x="398" y="113" class="sm">Training setup ready · pick a model family</text>
+  <text x="398" y="135" class="nd">Taught on your own data</text>
 
-    <rect x="550" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="627" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">④  Align · Inspection</text>
-    <text x="627" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Precision Inspection</text>
-    <text x="627" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Shift·rotation correction</text>
-    <text x="627" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Measurement · code reading</text>
-    <text x="627" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">Tolerance-based OK/NG</text>
+  <rect x="740" y="44" width="340" height="104" rx="8" fill="#ffffff" stroke="#d9dfe8"/>
+  <text x="758" y="70" class="num">3</text>
+  <text x="778" y="70" class="bx">Vision-language — written conditions</text>
+  <text x="758" y="94" class="sm">Reads what is visible as per-part attributes</text>
+  <text x="758" y="113" class="sm">Must be present · must be absent · how it looks</text>
+  <text x="758" y="135" class="nd">Used without being taught</text>
+ </g>
 
-    <rect x="720" y="110" width="155" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="797" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">⑤  Inference</text>
-    <text x="797" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Real-Time Inference</text>
-    <text x="797" y="183" text-anchor="middle" font-size="10" fill="#ffffff">Camera · file input</text>
-    <text x="797" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Auto result saving</text>
-    <text x="797" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">History lookup</text>
+ <line x1="20" y1="176" x2="1080" y2="176" stroke="#e8ecf2"/>
 
-    <rect x="890" y="110" width="170" height="120" rx="10" fill="url(#ovGrad)"/>
-    <text x="975" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">⑥  Review</text>
-    <text x="975" y="158" text-anchor="middle" font-size="11" fill="#dbeafe">Model Improvement</text>
-    <text x="975" y="183" text-anchor="middle" font-size="10" fill="#ffffff">FP review · re-label</text>
-    <text x="975" y="198" text-anchor="middle" font-size="10" fill="#ffffff">Feed back to dataset</text>
-    <text x="975" y="218" text-anchor="middle" font-size="10" fill="#bfdbfe">Retraining loop</text>
-  </g>
+ <text x="20" y="210" class="cap">Six stages</text>
+ <text x="106" y="210" class="lbl">Inside one product — what you correct in review feeds the next training run</text>
 
-  <line x1="197" y1="170" x2="207" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="367" y1="170" x2="377" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="537" y1="170" x2="547" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="707" y1="170" x2="717" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
-  <line x1="877" y1="170" x2="887" y2="170" stroke="#1e40af" stroke-width="2" marker-end="url(#ovArr)"/>
+ <g>
+  <rect x="20" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="100" y="254" text-anchor="middle" class="bx">Storage</text>
+  <text x="100" y="274" text-anchor="middle" class="sm">Bulk upload</text>
 
-  <path d="M 975 230 Q 975 290 760 290 Q 287 290 287 240" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#ovArrLoop)"/>
-  <rect x="500" y="275" width="220" height="28" rx="14" fill="#16a34a"/>
-  <text x="610" y="294" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Continuous Improvement Loop</text>
+  <rect x="200" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="280" y="254" text-anchor="middle" class="bx">Dataset</text>
+  <text x="280" y="274" text-anchor="middle" class="sm">Labeling · AI-assisted</text>
 
-  <rect x="40" y="330" width="1020" height="32" rx="16" fill="#0f172a"/>
-  <text x="550" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">No-Code  ·  End-to-End  ·  On-Premise / Cloud  ·  Same pipeline across industries — just change class names &amp; data</text>
+  <rect x="380" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="460" y="254" text-anchor="middle" class="bx">Training</text>
+  <text x="460" y="274" text-anchor="middle" class="sm">Metrics · loss curves</text>
+
+  <rect x="560" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="640" y="254" text-anchor="middle" class="bx">Align · Inspect</text>
+  <text x="640" y="274" text-anchor="middle" class="sm">Recipe setup</text>
+
+  <rect x="740" y="228" width="160" height="62" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="820" y="254" text-anchor="middle" class="bx">Inference</text>
+  <text x="820" y="274" text-anchor="middle" class="sm">Stream · files</text>
+
+  <rect x="920" y="228" width="160" height="62" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="1000" y="254" text-anchor="middle" class="bx">Review</text>
+  <text x="1000" y="274" text-anchor="middle" class="sm">Examine · relabel</text>
+
+  <path d="M182 259 H196" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M362 259 H376" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M542 259 H556" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M722 259 H736" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M902 259 H916" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+
+  <path d="M1000 292 V318 H280 V291" stroke="#1d4ed8" stroke-width="1.6" fill="none"
+        stroke-dasharray="5 4" marker-end="url(#arb)"/>
+  <text x="640" y="313" text-anchor="middle" class="nd">Corrections feed the next training</text>
+ </g>
+
+ <line x1="20" y1="348" x2="1080" y2="348" stroke="#e8ecf2"/>
+
+ <text x="20" y="382" class="cap">Keeping it right</text>
+ <text x="155" y="382" class="lbl">Scored continuously in production</text>
+
+ <g>
+  <rect x="20" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="118" y="420" text-anchor="middle" class="bx">Scoring</text>
+  <text x="118" y="438" text-anchor="middle" class="sm">Recall · precision per class</text>
+
+  <rect x="236" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="334" y="420" text-anchor="middle" class="bx">Auto retrain</text>
+  <text x="334" y="438" text-anchor="middle" class="sm">When it stays below</text>
+
+  <rect x="452" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="550" y="420" text-anchor="middle" class="bx">Compare</text>
+  <text x="550" y="438" text-anchor="middle" class="sm">On the same images</text>
+
+  <rect x="668" y="398" width="196" height="50" rx="8" fill="#f1f3f7" stroke="#d9dfe8"/>
+  <text x="766" y="420" text-anchor="middle" class="bx">Promote</text>
+  <text x="766" y="438" text-anchor="middle" class="sm">Only if better</text>
+
+  <rect x="884" y="398" width="196" height="50" rx="8" fill="#ffffff" stroke="#1d4ed8"/>
+  <text x="982" y="420" text-anchor="middle" class="bx">Rollback watch</text>
+  <text x="982" y="438" text-anchor="middle" class="sm">Revert if it drops</text>
+
+  <path d="M218 423 H232" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M434 423 H448" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M650 423 H664" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M866 423 H880" stroke="#9aa4b4" stroke-width="1.6" marker-end="url(#ar)"/>
+ </g>
+
+</g>
 </svg>
