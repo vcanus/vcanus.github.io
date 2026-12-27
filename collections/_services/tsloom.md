@@ -1,6 +1,6 @@
 ---
 title: "TSLoom"
-description: "An industrial workflow platform — built by connecting field-proven nodes"
+description: "An industrial workflow platform, built to run — assembled from field-proven nodes"
 date: 2023-12-15
 weight: 1
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/tsloom-hero.webp"
 hero:
   enabled: true
   heading: "TSLoom"
-  sub_heading: "Acquisition to decision to keeping the models right — an industrial workflow platform built by connecting field-proven nodes"
+  sub_heading: "Acquisition to decision to keeping the models right — assembled from field-proven nodes, and run on the line"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -215,7 +215,7 @@ What a decision applies to differs by process — a lot of wafers, a single part
 
 Whatever the process type, the same structure also carries **equipment health and prognostics**, **unified equipment and process data**, and **security monitoring**.
 
-**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one server. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and when process control (APC) changes a condition on the strength of a prediction, that fact is kept in history that cannot be erased — the measurement, once it arrives, sits beside the prediction so it can be checked afterward. Records that matter carry an electronic signature, and where real metrology is used alongside, a calibration register is kept.
+**Semiconductor and display** — equipment data acquisition (EDA) typically runs at ten to twenty thousand points per second; TSLoom ingests 700k on one PC-class machine. Lot splits and merges are kept as genealogy for walking a problem back, judgment happens on substrate coordinates and prints as a report, and when process control (APC) changes a condition on the strength of a prediction, that fact is kept in history that cannot be erased — the measurement, once it arrives, sits beside the prediction so it can be checked afterward. Records that matter carry an electronic signature, and where real metrology is used alongside, a calibration register is kept.
 
 ---
 
