@@ -59,9 +59,9 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 
 Tools that assemble workflows from nodes have been around for years. But those tools **hand you a model** and stop there; attaching it to the equipment, building the screens and keeping the records is still your job. What sets TSLoom apart is that **what you build becomes the operation.**
 
-- **One product** — no separate BI tool, no separate reporting tool to buy. Acquisition, decisions, screens and records live in the same product, with no seams to wire together
+- **It all comes in one product** — no separate BI tool, no separate reporting tool to buy. Acquisition, decisions, screens and records live in the same product, with nothing to wire together
 - **What you build goes live** — the workflow you validated on the canvas is the one that runs the line. There is no separate production copy
-- **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions are made beside the machine rather than via the cloud, and it stays complete on an air-gapped network
+- **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions are made fast beside the machine rather than via the cloud, and it stays complete on an air-gapped network
 - **Accuracy holds** — it finds the drift itself, retrains, measures against the version in use, and switches only when the new one is better
 
 TSLoom takes **700,000 points per second** on a single PC-class machine — enough for **a dozen or so pieces of equipment.** Move to higher-spec equipment and the receiving side stays as it is, and **when you need more capacity, scale out across several machines.**
