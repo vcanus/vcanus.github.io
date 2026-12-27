@@ -60,9 +60,9 @@ Where it breaks differs by plant — a smaller manufacturer has nobody to own it
 Tools that assemble workflows from nodes have been around for years. But those tools **hand you a model** and stop there; attaching it to the equipment, building the screens and keeping the records is still your job. What sets TSLoom apart is that **what you build becomes the operation.**
 
 - **One product** — no separate BI tool, no separate reporting tool to buy. Acquisition, decisions, screens and records live in the same product, with no seams to wire together
-- **No transplant** — the workflow you validated on the canvas is the one that runs the line. You don't rebuild it for production
-- **Room for a higher spec** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions land in about 1 ms beside the machine, and it stays complete on an air-gapped network
-- **The same in six months** — it finds drifting accuracy itself, retrains, measures against the version in use, and switches only when the new one is better
+- **What you build is what runs** — the workflow you validated on the canvas is the one that runs the line. There is no separate production copy
+- **It takes a higher spec too** — vibration and acoustics come in at kHz as they are, and the variables the equipment emits are not averaged or summarized away. Decisions land in about 1 ms beside the machine, and it stays complete on an air-gapped network
+- **Accuracy holds** — it finds the drift itself, retrains, measures against the version in use, and switches only when the new one is better
 
 Whatever your plant puts out today, one machine takes all of it. Equipment data acquisition (EDA) is typically specced at 1,000–2,000 variables at 10 Hz — 10,000 to 20,000 points/s. TSLoom takes **700,000 points per second** on one machine: **35 to 70 times the headroom.** Move to higher-spec equipment and the receiving side stays as it is.
 
