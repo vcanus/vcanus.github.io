@@ -88,7 +88,7 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 
 ![The TSLoom workflow canvas](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
-*An anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
+*One example — an anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
 
 ### 2. Connectivity and data
 
