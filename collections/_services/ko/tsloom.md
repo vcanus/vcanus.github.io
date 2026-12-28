@@ -85,9 +85,9 @@ TSLoom 은 PC 급 한 대로 **초당 70만 점**을 받아 **설비 십여 대 
 - AI 작성 도우미가 워크플로우 초안 생성 — **선택 기능**(언어 모델 필요)
 - 필요한 노드는 웹 편집기에서 직접 작성 · 시험
 
-![TSLoom 워크플로우 캔버스](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
+![설비 상태 분석 워크플로우를 구성한 TSLoom 캔버스](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
-*공개 베어링 자료(CWRU)로 구성한 이상 감지 워크플로우 예시. 노드 11개, 연결 10개.*
+*합성 데이터로 만든 예시 화면입니다.*
 
 ### 2. 연결 · 데이터 — 설비에서 받고, 기존 시스템과 주고받습니다
 

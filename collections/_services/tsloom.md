@@ -86,9 +86,9 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 - AI drafts the workflow for you — **optional** (needs a language model)
 - Missing a node? Write and test one in the browser editor
 
-![The TSLoom workflow canvas](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
+![A TSLoom canvas holding an equipment condition analysis workflow](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
-*One example — an anomaly detection workflow built on public bearing data (CWRU). 11 nodes, 10 links.*
+*One example, built on synthetic data.*
 
 ### 2. Connectivity and data
 
