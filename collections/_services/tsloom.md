@@ -88,8 +88,6 @@ You lay out the path from acquisition to decision as nodes on a canvas. Those no
 
 ![A TSLoom canvas holding an equipment condition analysis workflow](/assets/images/gen/services/tsloom-workflow-canvas.jpg)
 
-*One example, built on synthetic data.*
-
 ### 2. Connectivity and data
 
 **It reads from the equipment and talks to the systems you already run.**
