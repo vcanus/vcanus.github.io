@@ -1,7 +1,7 @@
 ---
 lang: ja
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS 製造セル運用プラットフォーム"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "コード不要。ペンダント不要。思いどおりに制御。"
+  sub_heading: "製造セル運用プラットフォーム"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,7 +34,7 @@ hero:
         style: "primary"
 ---
 
-## VCANUS Universal Robot Transformation - X
+## VCANUS 製造セル運用プラットフォーム
 
 VURT-Xは、産業用ロボットおよび協働ロボットの仮想シミュレーションと、リアルタイムの直接制御のために設計されたユニバーサルロボット変換プラットフォームです。手作業によるティーチング工程を置き換え、従来のロボットコードを不要にすることで、直感的なシーケンス管理とGUIによる直接操作を通じて、迅速な導入、高い柔軟性、自動化の簡素化を実現します。
 VURT-Xは、KUKA、Stäubli、FANUC、ABB、Rainbow Roboticsなど複数メーカーのロボットを単一の共通インターフェースで管理できる統合プラットフォームを提供し、メーカーごとのプログラミングを不要にします。さらに、Beckhoff PLC機能を統合しており、自動化システムに不可欠なI/O信号制御（ランプ、スイッチ、ボタンなど）をシームレスに行えます。

@@ -1,7 +1,7 @@
 ---
 lang: ko
 title: "VURT-X"
-description: "VCANUS 범용 로봇 트랜스포메이션 X"
+description: "VCANUS 제조 셀 운영 플랫폼"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "코드 없이. 티치 펜던트 없이. 오직 제어만."
+  sub_heading: "제조 셀 운영 플랫폼"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,7 +34,7 @@ hero:
         style: "primary"
 ---
 
-## VCANUS 범용 로봇 트랜스포메이션 - X
+## VCANUS 제조 셀 운영 플랫폼
 
 VURT-X는 산업용 및 협동 로봇의 가상 시뮬레이션과 직접 실시간 제어를 위한 범용 로봇 트랜스포메이션 플랫폼입니다. 수동 티칭 프로세스를 대체하고 기존 로봇 코드를 제거하여 직관적인 시퀀스 관리와 GUI 기반 직접 운용을 통해 더 빠른 배포, 더 높은 유연성, 단순화된 자동화를 실현합니다.
 VURT-X는 KUKA, Stäubli, FANUC, ABB, Rainbow Robotics 등 다양한 로봇 브랜드를 단일 공통 인터페이스로 관리하는 통합 플랫폼을 제공하여 브랜드별 프로그래밍의 필요성을 없앱니다. 또한 VURT-X는 Beckhoff PLC 기능을 통합하여 자동화 시스템에 필수적인 I/O 신호 제어(예: 램프, 스위치, 버튼)를 원활하게 지원합니다.

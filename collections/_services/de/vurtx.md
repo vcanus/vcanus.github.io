@@ -1,7 +1,7 @@
 ---
 lang: de
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS Plattform für den Fertigungszellenbetrieb"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Kein Code. Keine Handbediengeräte. Einfach steuern."
+  sub_heading: "Plattform für den Fertigungszellenbetrieb"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,7 +34,7 @@ hero:
         style: "primary"
 ---
 
-## VCANUS Universal Robot Transformation - X
+## VCANUS Plattform für den Fertigungszellenbetrieb
 
 VURT-X ist eine universelle Plattform zur Robotertransformation für die virtuelle Simulation und direkte Echtzeitsteuerung von Industrie- und kollaborativen Robotern. Indem VURT-X manuelle Teach-in-Prozesse ersetzt und klassischen Robotercode überflüssig macht, ermöglicht die Plattform eine schnellere Inbetriebnahme, mehr Flexibilität und eine vereinfachte Automatisierung durch intuitive Sequenzverwaltung und direkte Bedienung über eine grafische Oberfläche.
 VURT-X bietet eine einheitliche Plattform, um Roboter verschiedener Hersteller – etwa KUKA, Stäubli, FANUC, ABB und Rainbow Robotics – über eine gemeinsame Oberfläche zu verwalten; herstellerspezifische Programmierung entfällt. Darüber hinaus integriert VURT-X SPS-Funktionen von Beckhoff und ermöglicht so die nahtlose Steuerung von E/A-Signalen (z. B. Leuchten, Schalter, Taster), die für Automatisierungssysteme unverzichtbar sind.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 title: "VURT-X"
-description: "VCANUS 通用机器人转换平台 X"
+description: "VCANUS 制造单元运营平台"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "无需编码。无需示教器。直接控制。"
+  sub_heading: "制造单元运营平台"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,7 +34,7 @@ hero:
         style: "primary"
 ---
 
-## VCANUS Universal Robot Transformation - X
+## VCANUS 制造单元运营平台
 
 VURT-X 是一款通用机器人转换平台，专为工业机器人与协作机器人的虚拟仿真及实时直接控制而设计。VURT-X 取代人工示教流程、摒弃传统机器人代码，通过直观的流程管理与基于 GUI 的直接操作，实现更快的部署、更高的灵活性与更简便的自动化。
 VURT-X 提供统一平台，通过单一通用界面管理 KUKA、Stäubli、FANUC、ABB、Rainbow Robotics 等多个品牌的机器人，无需针对各品牌单独编程。此外，VURT-X 集成了 Beckhoff PLC 功能，可无缝控制自动化系统所必需的 I/O 信号（如指示灯、开关、按钮）。

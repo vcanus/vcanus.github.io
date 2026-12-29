@@ -1,6 +1,6 @@
 ---
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS Manufacturing Cell Operation Platform"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "No Code. No Pendants. Just Control."
+  sub_heading: "Manufacturing Cell Operation Platform"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         style: "primary"
 ---
 
-## VCANUS Universal Robot Transformation - X
+## VCANUS Manufacturing Cell Operation Platform
 
 VURT-X is a universal robot transformation platform designed for virtual simulation and direct real-time control of industrial and collaborative robots. By replacing manual teaching processes and eliminating traditional robot code, VURT-X enables faster deployment, greater flexibility, and simplified automation through intuitive sequence management and direct GUI-based operation.
 VURT-X provides a unified platform to manage multiple robot brands—such as KUKA, Stäubli, FANUC, ABB, and Rainbow Robotics—through a single, common interface, removing the need for brand-specific programming. Additionally, VURT-X integrates Beckhoff PLC functionality, enabling seamless I/O signal control (e.g., lamps, switches, buttons) essential for automation systems.
