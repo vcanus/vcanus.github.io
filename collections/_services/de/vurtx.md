@@ -54,10 +54,7 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 
 VURT-X **ersetzt die Maschinensteuerung nicht**. Einzelbewegungen, Echtzeitinterpolation, Verriegelungen und Sicherheit bleiben dort, wo sie sind.
 
-| Ebene | Zuständigkeit |
-|---|---|
-| **VURT-X** | Ablauf · Bedingungen · Verzweigung · Messung · Aufzeichnung · 3D-Prüfung |
-| **Maschinensteuerung** | Einzelbewegung · Echtzeitinterpolation · Verriegelung · Sicherheit |
+<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Wo VURT-X in der Steuerungsebene steht" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 Ein Gerät mit eigener Steuerung wird angesprochen, indem deren Einzelbewegungen als ein Sequenzschritt aufgerufen werden. Ein Gerät ohne eigene Steuerung wird von VURT-X direkt gesteuert. Beide Wege stehen in derselben Zelle nebeneinander.
 

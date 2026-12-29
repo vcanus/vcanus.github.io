@@ -54,10 +54,7 @@ hero:
 
 VURT-X **并不取代设备控制器**。控制器负责的单位动作与实时插补、互锁与安全保持原样。
 
-| 层级 | 职责 |
-|---|---|
-| **VURT-X** | 顺序 · 条件 · 分支 · 测量 · 记录 · 3D 验证 |
-| **设备控制器** | 单位动作 · 实时插补 · 互锁 · 安全 |
+<img src="/assets/images/gen/zh/services/vurtx-control-layers.svg" alt="VURT-X 在控制层级中的位置" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 配备控制器的设备，其单位动作可作为序列中的一个步骤被调用。没有控制器的设备则由 VURT-X 直接控制。两种方式在同一个单元中并存。
 

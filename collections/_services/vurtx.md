@@ -53,10 +53,7 @@ Machining, measurement and handling fit into a single cycle.
 
 VURT-X **does not replace the machine controller**. Unit motion, real-time interpolation, interlocks and safety stay exactly where they are.
 
-| Layer | Responsibility |
-|---|---|
-| **VURT-X** | Sequence · conditions · branching · measurement · records · 3D verification |
-| **Machine controller** | Unit motion · real-time interpolation · interlocks · safety |
+<img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="Where VURT-X sits in the control stack" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 A device that has its own controller is driven by calling that controller's unit motions as a single sequence step. A device without one is controlled directly by VURT-X. Both appear side by side inside the same cell.
 

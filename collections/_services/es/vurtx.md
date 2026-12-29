@@ -54,10 +54,7 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 
 VURT-X **no sustituye al controlador de la máquina**. El movimiento unitario, la interpolación en tiempo real, los enclavamientos y la seguridad permanecen donde están.
 
-| Nivel | Responsabilidad |
-|---|---|
-| **VURT-X** | Secuencia · condiciones · bifurcación · medición · registro · verificación 3D |
-| **Controlador de la máquina** | Movimiento unitario · interpolación en tiempo real · enclavamientos · seguridad |
+<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Dónde se sitúa VURT-X en el control" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 Un dispositivo con controlador propio se gobierna llamando a los movimientos unitarios de ese controlador como un paso de la secuencia. Un dispositivo sin controlador lo gobierna VURT-X directamente. Ambas formas conviven dentro de la misma celda.
 

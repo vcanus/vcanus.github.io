@@ -54,10 +54,7 @@ hero:
 
 VURT-X는 **장비 제어기를 대신하지 않습니다**. 제어기가 맡은 단위 동작과 실시간 보간, 인터록과 안전은 그대로 둡니다.
 
-| 층 | 맡는 일 |
-|---|---|
-| **VURT-X** | 순서 · 조건 · 분기 · 측정 · 기록 · 3D 검증 |
-| **장비 제어기** | 단위 동작 · 실시간 보간 · 인터록 · 안전 |
+<img src="/assets/images/gen/ko/services/vurtx-control-layers.svg" alt="제어 층에서 VURT-X 의 자리" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 제어기를 갖춘 장치는 그 제어기의 단위 동작을 시퀀스 한 스텝으로 부릅니다. 제어기가 따로 없는 장치는 VURT-X가 직접 제어합니다. 한 셀 안에서 두 방식이 함께 쓰입니다.
 
