@@ -33,78 +33,74 @@ hero:
         outline: false
         style: "primary"
 ---
+## VURT-X — Plattform für den Fertigungszellenbetrieb
 
-## VCANUS Plattform für den Fertigungszellenbetrieb
+**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **zusammengestellt und anschließend am selben Ort betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
 
-VURT-X ist eine universelle Plattform zur Robotertransformation für die virtuelle Simulation und direkte Echtzeitsteuerung von Industrie- und kollaborativen Robotern. Indem VURT-X manuelle Teach-in-Prozesse ersetzt und klassischen Robotercode überflüssig macht, ermöglicht die Plattform eine schnellere Inbetriebnahme, mehr Flexibilität und eine vereinfachte Automatisierung durch intuitive Sequenzverwaltung und direkte Bedienung über eine grafische Oberfläche.
-VURT-X bietet eine einheitliche Plattform, um Roboter verschiedener Hersteller – etwa KUKA, Stäubli, FANUC, ABB und Rainbow Robotics – über eine gemeinsame Oberfläche zu verwalten; herstellerspezifische Programmierung entfällt. Darüber hinaus integriert VURT-X SPS-Funktionen von Beckhoff und ermöglicht so die nahtlose Steuerung von E/A-Signalen (z. B. Leuchten, Schalter, Taster), die für Automatisierungssysteme unverzichtbar sind.
-Für Hersteller mit heterogenen Roboterflotten verkürzt VURT-X die Einrichtungszeit, reduziert die Komplexität der Programmierung und steigert die Betriebseffizienz – Inbetriebnahme und Verwaltung von Robotern werden systematischer und kostengünstiger.
+Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 
-## Warum braucht es eine universelle Robotertransformation?
+**Die sechs Kernfunktionen von VURT-X**
 
-Die klassische Roboterprogrammierung stützt sich auf Handbediengeräte (Teach Pendants) und manuelle Programmierung – zeitaufwendig, fehleranfällig und unflexibel. Dieser Ansatz verzögert nicht nur die Inbetriebnahme, sondern erhöht auch den Wartungsaufwand, insbesondere bei mehreren Robotern.
-VURT-X löst diese Herausforderungen, indem es:
-- manuelles Teach-in durch direkte Steuerung über eine grafische Oberfläche ersetzt.
-- klassischen Robotercode durch automatisierte Sequenzverwaltung überflüssig macht.
-- virtuelle Simulation zur Bahnverifikation und Kollisionserkennung ermöglicht.
-- Echtzeitüberwachung und 3D-Visualisierung für präzisen Betrieb und Diagnose bereitstellt.
-Indem VURT-X fragmentierte, herstellerabhängige Abläufe durch eine einheitliche und skalierbare Lösung ersetzt, beschleunigt es die Inbetriebnahme, senkt den Engineering-Aufwand und steigert die Produktivität.
+- **Sofortige Bahnausführung** — Bahnen werden so ausgeführt, wie sie gesendet wurden, ohne zuvor Code zu erzeugen und zu übertragen
+- **Digitaler Zwilling in Echtzeit** — die aktuelle Bewegung des Geräts in der Anlage wird unmittelbar in 3D dargestellt
+- **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
+- **Kombinierte Bearbeitung und Messung** — Bearbeitungs- und Messschritte im selben Zyklus
+- **Herstellerunabhängiger Betrieb der gesamten Zelle** — unabhängig vom Hersteller bleibt die Art, eine Zelle aufzubauen und zu betreiben, dieselbe
+- **Durchgängige Prozesskette** — Bahnen kommen aus der Bahnerzeugung herein, Messwerte gehen in den Prüfbericht hinaus
 
-## Was Sie mit VURT-X erreichen
+---
 
-Mit VURT-X können Anwender:
-- Bewegungsbahnen in einer virtuellen Umgebung simulieren und verifizieren sowie Kollisionen erkennen.
-- Roboter ohne Handbediengerät direkt über eine intuitive grafische Oberfläche bedienen.
-- Bewegungen von Robotern und externen Systemen für koordinierte, hochpräzise Aufgaben synchronisieren.
-- den Roboterstatus in Echtzeit mit 3D-Visualisierung überwachen.
-- Sequenzen erstellen, simulieren und ausführen – einschließlich Punkt-zu-Punkt-Bewegungen und benutzerdefinierter Aufgaben (z. B. Pick-and-Place, Prüfung, Verpackung, Etikettierung).
-- eine integrierte SPS für anspruchsvolle Automatisierungslogik programmieren und nutzen.
+## Wo VURT-X in der Steuerungsebene steht
 
-<img src="/assets/images/gen/services/vurt-x.png" alt="Funktionsweise" width="900"/>
+VURT-X **ersetzt die Maschinensteuerung nicht**. Einzelbewegungen, Echtzeitinterpolation, Verriegelungen und Sicherheit bleiben dort, wo sie sind.
 
-## Hauptfunktionen
+| Ebene | Zuständigkeit |
+|---|---|
+| **VURT-X** | Ablauf · Bedingungen · Verzweigung · Messung · Aufzeichnung · 3D-Prüfung |
+| **Maschinensteuerung** | Einzelbewegung · Echtzeitinterpolation · Verriegelung · Sicherheit |
 
-### Roboterkompatibilität
-- Industrieroboter: KUKA, Stäubli, FANUC, ABB usw.
-- Kollaborative Roboter: Rainbow Robotics, Doosan Robotics, Neuromeka
+Ein Gerät mit eigener Steuerung wird angesprochen, indem deren Einzelbewegungen als ein Sequenzschritt aufgerufen werden. Ein Gerät ohne eigene Steuerung wird von VURT-X direkt gesteuert. Beide Wege stehen in derselben Zelle nebeneinander.
 
-### Virtuelle Simulation
-- Verwaltung benutzerdefinierter 3D-Modelle (Werkzeuge, Ziele, Hindernisse).
-- Prüfung der Bewegungsausführbarkeit und Kollisionserkennung.
-- Simulation und Validierung von Sequenzen.
+---
 
-### Direkte Bedienung
-- Betriebsarten Hand/Automatik.
-- Tippbetrieb, Eilgang, Linear- und Achsbewegung.
-- Steuerung von Punkt-zu-Punkt- und Gelenkwinkelbewegungen.
+## Geräte, aus denen eine Zelle besteht
 
-### Echtzeitsteuerung und synchronisierte Bewegung
-- Datenaustausch mit externen Systemen (EtherCAT, TCP/IP, Beckhoff ADS).
-- Zykluszeit: 4–10 ms (abhängig von Roboter und Protokoll).
-- Geschwindigkeits- und Positionssynchronisation zur Koordination mehrerer Achsen.
+- **Knickarmroboter** — Bahn- und Achsbewegung, Aufruf von Steuerungsprogrammen
+- **Transportroboter** — Materialtransport, Be- und Entladen
+- **3D-Messgeräte und Lasergeräte** — Anfahren von Messposen zur Formerfassung
+- **Achsen und Bewegungsgeräte** — Positions- und Geschwindigkeitsregelung
+- **Maschinenkameras** — Ausrichtung und Prüfung
+- **Endeffektoren und Zusatzgeräte** — Werkzeuge, Greifer, Signalein- und -ausgänge
+- **Allgemeine Anbindung** — Geräte, die in keine der genannten Kategorien fallen
 
-### Echtzeitüberwachung und 3D-Visualisierung
-- Live-Überwachung des Roboterstatus (Gelenkwinkel, Positionen usw.).
-- Verfolgung von SPS-Werten in Echtzeit.
+Wechselt ein Gerät, **bleiben der Bildschirm und die Bedienschritte in der Anlage gleich**. Was sich zwischen Fabrikaten unterscheidet — Achsbezeichnungen, Vorzeichen, Bewegungsgrenzen —, nimmt das Produkt auf.
 
-### Sequenzsteuerung und Aufgabenverwaltung
-- Sequenzsteuerung (Start, Stopp, Pause, Reset).
-- Erstellung, Registrierung und Verwaltung von Aufgaben (Punkt-zu-Punkt-Bewegung, benutzerdefinierte Aufgaben mit PC- oder SPS-Anbindung).
-- Einrichtung von Verriegelungen für eine sichere Aufgabenausführung.
+---
 
-### Hohe Erweiterbarkeit 
-- Automatische Bahn-/Sequenzgenerierung durch Integration von CAM-Software.
-- Kompatibilität mit Messgeräten (3D-Vision, ToF-Kameras, Stereokameras usw.).
+## Anwendungsfelder
 
-### SPS-Programmierung und -Nutzung
-- Unterstützte Sprachen: LD (Ladder Diagram), FBD (Function Block Diagram), ST (Structured Text), SFC (Sequential Function Chart), C/C++.
-- Lesen/Schreiben von SPS-Parametern für eine nahtlose Integration der Automatisierungslogik.
+- **Bearbeitung und Nachbearbeitung** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
+- **Messung und Prüfung** — Anfahren von Messposen zur Formerfassung
+- **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transport
+- **Hohe Variantenvielfalt, kleine Losgrößen** — Fertigung, in der das Teil häufig wechselt und Bahnen oft neu entstehen
 
-### Fehlermanagement
-- Fehlerkompensation (Einrichtfehler: Koordinatenkompensation; Positionsfehler: tabellenbasierte 3D-Kompensation).
-- Verwaltung von Fehlertabellen (Registrierung, Aktualisierung).
+---
 
-### Zentrale Steuerung von Robotersystemen (Enterprise Edition)
-- Integration von Robotern verschiedener Hersteller über eine gemeinsame Schnittstelle und eine benutzerfreundliche grafische Oberfläche.
-- Sequenzsteuerung mehrerer Roboter in Echtzeit – einzelne Handbediengeräte sind nicht mehr erforderlich.
-- Integrierte Überwachung der gesamten Fertigung mit 3D-Visualisierung.
+## Für den Maschinenbau
+
+Für jede neue Maschine muss die Betriebssoftware nicht von Grund auf neu entstehen.
+
+- **Der Platz ist bereits vorhanden** — Roboter, Transport, Messtechnik, Bewegung, Signale und allgemeine Anbindung haben im Produkt jeweils ihren eigenen Platz, und je Kategorie ist festgelegt, welche Befehle ausgetauscht werden.
+- **Hinzu kommt die Anbindung** — eine neue Maschine aufzunehmen bedeutet, eine Anbindung für sie zu schreiben, nach dem Vorbild einer vorhandenen Maschine derselben Kategorie.
+- **Der Rest folgt** — Bildschirme, Sequenzerstellung, Simulation, Betrieb und Historie werden unverändert genutzt.
+
+Der Aufwand sammelt sich an einer Stelle: in der Steuerungsanbindung.
+
+---
+
+## Anschluss nach vorn und nach hinten
+
+- **Aus der Bahnerzeugung** — aus der Geometrie erzeugte Bearbeitungs- und Messbahnen werden so ausgeführt, wie sie ankommen.
+- **In Betrieb und Qualität** — Messwerte und Ausführungshistorie der Zelle gehen in den Anlagenbetrieb und in Prüfberichte über.
+
+Die Kette hält, ohne dass Software einzeln gekauft und verbunden werden muss.

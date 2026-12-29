@@ -33,79 +33,74 @@ hero:
         outline: false
         style: "primary"
 ---
+## VURT-X — Plataforma de operación de celdas de fabricación
 
-## VCANUS Plataforma de operación de celdas de fabricación
+**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **compone y después se opera en el mismo lugar**. En vez de ir de un programa a otro según el dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde la misma pantalla.
 
-VURT-X es una plataforma universal de transformación robótica diseñada para la simulación virtual y el control directo en tiempo real de robots industriales y colaborativos. Al sustituir los procesos de enseñanza manual y eliminar el código de robot tradicional, VURT-X permite una implementación más rápida, mayor flexibilidad y una automatización simplificada mediante una gestión intuitiva de secuencias y la operación directa a través de una GUI.
-VURT-X ofrece una plataforma unificada para gestionar múltiples marcas de robots, como KUKA, Stäubli, FANUC, ABB y Rainbow Robotics, a través de una única interfaz común, lo que elimina la necesidad de programación específica para cada marca. Además, VURT-X integra la funcionalidad de PLC de Beckhoff, lo que permite controlar sin complicaciones las señales de E/S (p. ej., lámparas, interruptores, botones) esenciales para los sistemas de automatización.
-Para los fabricantes que gestionan flotas de robots diversas, VURT-X reduce el tiempo de puesta en marcha, minimiza la complejidad de la programación y mejora la eficiencia operativa, lo que hace que la implementación y la gestión de robots sean más sistemáticas y rentables.
+El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 
-## ¿Por qué se necesita una transformación robótica universal?
+**Las seis funciones principales de VURT-X**
 
-La programación tradicional de robots depende de consolas de programación (teach pendants) y de la codificación manual, lo cual consume mucho tiempo, es propenso a errores y es poco flexible. Este enfoque no solo retrasa la implementación, sino que también aumenta el esfuerzo de mantenimiento, especialmente cuando se gestionan varios robots.
-VURT-X resuelve estos desafíos al:
-- Eliminar la enseñanza manual mediante el control directo a través de una GUI.
-- Sustituir el código de robot tradicional con una gestión automatizada de secuencias.
-- Permitir la simulación virtual para verificar trayectorias y detectar colisiones.
-- Proporcionar monitoreo en tiempo real y visualización 3D para una operación y un diagnóstico precisos.
-Al reemplazar flujos de trabajo fragmentados y dependientes de cada marca con una solución unificada y escalable, VURT-X acelera la implementación, reduce la carga de ingeniería y mejora la productividad.
+- **Ejecución inmediata de trayectorias** — las trayectorias se ejecutan tal como se envían, sin generar ni cargar código antes
+- **Gemelo digital en tiempo real** — el movimiento actual del equipo en planta se dibuja en 3D tal como ocurre
+- **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
+- **Proceso combinado de mecanizado y medición** — pasos de mecanizado y de medición dentro del mismo ciclo
+- **Operación de toda la celda, independiente del fabricante** — aunque cambie el fabricante, la forma de componer y operar la celda se mantiene
+- **Cadena de proceso de extremo a extremo** — las trayectorias entran desde la generación de trayectorias y los valores medidos salen hacia los informes de inspección
 
-## Qué puede hacer con VURT-X
+---
 
-Con VURT-X, los usuarios pueden:
-- Simular y verificar trayectorias de movimiento y detectar colisiones en un entorno virtual.
-- Operar robots directamente mediante una GUI intuitiva, sin consolas de programación.
-- Sincronizar los movimientos del robot y de sistemas externos para tareas coordinadas de alta precisión.
-- Monitorear el estado del robot en tiempo real con visualización 3D.
-- Crear, simular y ejecutar secuencias, incluidos movimientos punto a punto y tareas personalizadas (p. ej., pick-and-place, inspección, empaque, etiquetado).
-- Programar y utilizar un PLC integrado para lógica de automatización avanzada.
+## Dónde se sitúa VURT-X en el control
 
-<img src="/assets/images/gen/services/vurt-x.png" alt="Cómo funciona" width="900"/>
+VURT-X **no sustituye al controlador de la máquina**. El movimiento unitario, la interpolación en tiempo real, los enclavamientos y la seguridad permanecen donde están.
 
-## Funciones principales
+| Nivel | Responsabilidad |
+|---|---|
+| **VURT-X** | Secuencia · condiciones · bifurcación · medición · registro · verificación 3D |
+| **Controlador de la máquina** | Movimiento unitario · interpolación en tiempo real · enclavamientos · seguridad |
 
-### Compatibilidad con robots
-- Robots industriales: KUKA, Stäubli, FANUC, ABB, etc.
-- Robots colaborativos: Rainbow Robotics, Doosan Robotics, Neuromeka
+Un dispositivo con controlador propio se gobierna llamando a los movimientos unitarios de ese controlador como un paso de la secuencia. Un dispositivo sin controlador lo gobierna VURT-X directamente. Ambas formas conviven dentro de la misma celda.
 
-### Simulación virtual
-- Gestión de modelos 3D definidos por el usuario (herramientas, objetivos, obstáculos).
-- Verificación de la factibilidad del movimiento y detección de colisiones.
-- Simulación y validación de secuencias.
+---
 
-### Operación directa
-- Modos de operación manual/automático.
-- Movimiento jog, avance rápido, movimiento lineal y articular.
-- Control de movimiento punto a punto y por ángulos articulares.
+## Dispositivos que forman una celda
 
-### Control en tiempo real y movimiento sincronizado
-- Intercambio de datos con sistemas externos (EtherCAT, TCP/IP, Beckhoff ADS).
-- Tiempo de ciclo: 4–10 ms (varía según el robot y el protocolo).
-- Sincronización de velocidad y posición para la coordinación multieje.
+- **Robots de varios ejes** — movimiento cartesiano y articular, llamada a programas del controlador
+- **Robots de transporte** — traslado de material, carga y descarga
+- **Equipos de medición 3D y láser** — desplazamiento a poses de medición para capturar la forma
+- **Ejes y dispositivos de movimiento** — control de posición y velocidad
+- **Cámaras de equipo** — alineación y comprobación
+- **Efectores finales y dispositivos auxiliares** — herramientas, pinzas, entradas y salidas de señal
+- **Integración genérica** — dispositivos que no encajan en las categorías anteriores
 
-### Monitoreo en tiempo real y visualización 3D
-- Monitoreo en vivo del estado del robot (ángulos articulares, posiciones, etc.).
-- Seguimiento en tiempo real de valores del PLC.
+Aunque cambie el dispositivo, **la pantalla y la forma de operar que ve la planta siguen siendo las mismas**. Lo que difiere entre fabricantes — nombres de ejes, signos, límites de movimiento — lo absorbe el producto.
 
-### Control de secuencias y gestión de tareas
-- Control de secuencias (iniciar, detener, pausar, restablecer).
-- Creación, registro y gestión de tareas (movimiento punto a punto, tareas personalizadas vinculadas a PC o PLC).
-- Configuración de interbloqueos para una ejecución segura de tareas.
+---
 
-### Alta extensibilidad 
-- Generación automática de trayectorias/secuencias mediante la integración con software CAM.
-- Compatibilidad con dispositivos de medición (visión 3D, cámaras ToF, cámaras estéreo, etc.).
+## Campos de aplicación
 
-### Programación y uso del PLC
-- Lenguajes compatibles: LD (Ladder Diagram), FBD (Function Block Diagram), ST (Structured Text), SFC (Sequential Function Chart), C/C++.
-- Lectura/escritura de parámetros del PLC para una integración fluida de la lógica de automatización.
+- **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos que siguen una trayectoria
+- **Medición e inspección** — desplazamiento a poses de medición para capturar la forma
+- **Logística y manipulación** — recoger y colocar, embalaje, etiquetado, traslado
+- **Alta variedad y lotes pequeños** — producción en la que la pieza cambia a menudo y las trayectorias se rehacen con frecuencia
 
-### Gestión de errores
-- Compensación de errores (error de instalación: compensación de coordenadas; error de posición: compensación basada en tablas 3D).
-- Gestión de tablas de errores (registro, actualización).
+---
 
-### Control centralizado de sistemas robóticos (Enterprise Edition)
-- Integración de robots de múltiples marcas mediante una interfaz común y una GUI fácil de usar.
-- Control de secuencias en tiempo real para múltiples robots, sin necesidad de consolas individuales.
-- Monitoreo integrado de toda la planta con visualización 3D.
+## Para quien fabrica máquinas
 
+No hace falta escribir desde cero el software de operación para cada máquina nueva.
+
+- **El sitio ya existe** — robots, transporte, medición, movimiento, señales e integración genérica tienen cada uno su lugar dentro del producto, y cada categoría tiene definidos los comandos que intercambia.
+- **Lo que se añade es la capa de integración** — incorporar una máquina significa escribir una capa de integración para ella, tomando como modelo una máquina existente de la misma categoría.
+- **El resto viene dado** — pantallas, escritura de secuencias, simulación, operación e historial se usan tal cual.
+
+El esfuerzo se concentra en un solo punto: la integración de control.
+
+---
+
+## Conectado antes y después
+
+- **Desde la generación de trayectorias** — las trayectorias de mecanizado y medición creadas a partir de la geometría se ejecutan tal como llegan.
+- **Hacia la operación y la calidad** — los valores medidos y el historial de ejecución de la celda pasan a la operación de los equipos y a los informes de inspección.
+
+La cadena se sostiene sin comprar software por separado y tener que enlazarlo.
