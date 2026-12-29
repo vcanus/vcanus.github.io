@@ -44,7 +44,7 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 - **Sofortige Bahnausführung** — Bahnen werden so ausgeführt, wie sie gesendet wurden, ohne zuvor Code zu erzeugen und zu übertragen
 - **Digitaler Zwilling in Echtzeit** — die aktuelle Bewegung des Geräts in der Anlage wird unmittelbar in 3D dargestellt
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
-- **Kombinierte Bearbeitung und Messung** — Bearbeitungs- und Messschritte im selben Zyklus
+- **Kombinierter Prozess in einem Zyklus** — Bearbeitungs-, Mess- und Handhabungsschritte im selben Zyklus
 - **Herstellerunabhängiger Betrieb der gesamten Zelle** — unabhängig vom Hersteller bleibt die Art, eine Zelle aufzubauen und zu betreiben, dieselbe
 - **Durchgängige Prozesskette** — Bahnen kommen aus ViaLoom herein, Messwerte gehen in den TSLoom-Prüfbericht hinaus
 

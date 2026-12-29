@@ -43,7 +43,7 @@ Machining, measurement and handling fit into a single cycle.
 - **Instant Path Execution** — paths are executed as sent, with no code generated and uploaded first
 - **Live Digital Twin** — the current motion of the device on the floor is drawn in 3D as it happens
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
-- **Combined Machining & Measurement** — machining steps and measurement steps in the same cycle
+- **Combined Process in One Cycle** — machining, measurement and handling steps within the same cycle
 - **Vendor-Agnostic Whole-Cell Operation** — the way a cell is built and operated stays the same across makes
 - **End-to-End Process Chain** — paths come in from ViaLoom, measured values go out to TSLoom inspection reports
 

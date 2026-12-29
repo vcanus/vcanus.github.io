@@ -44,7 +44,7 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 - **Ejecución inmediata de trayectorias** — las trayectorias se ejecutan tal como se envían, sin generar ni cargar código antes
 - **Gemelo digital en tiempo real** — el movimiento actual del equipo en planta se dibuja en 3D tal como ocurre
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
-- **Proceso combinado de mecanizado y medición** — pasos de mecanizado y de medición dentro del mismo ciclo
+- **Proceso combinado en un ciclo** — pasos de mecanizado, medición y manipulación dentro del mismo ciclo
 - **Operación de toda la celda, independiente del fabricante** — aunque cambie el fabricante, la forma de componer y operar la celda se mantiene
 - **Cadena de proceso de extremo a extremo** — las trayectorias entran desde ViaLoom y los valores medidos salen hacia los informes de inspección de TSLoom
 
