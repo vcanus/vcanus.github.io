@@ -43,9 +43,9 @@ Machining, measurement and handling fit into a single cycle.
 - **Instant Path Execution** — paths are executed as sent, with no code generated and uploaded first
 - **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
-- **Combined Process in One Cycle** — machining, measurement and handling steps within the same cycle
-- **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, and the way they are composed stays the same across makes
+- **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, so machining, measurement and handling sit within the same cycle, and the way they are composed stays the same across makes
 - **Concurrent Branches with Join** — a section splits into branches that run on their own devices, and the sequence moves on once every branch has finished
+- **Calibrated Robot Accuracy** (option) — the origin and the reference plane are set when the cell is built, and the mechanical calibration values that differ from robot to robot are carried into the path calculation. Please ask us about the scope that applies to your cell
 
 ---
 

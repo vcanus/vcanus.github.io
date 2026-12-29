@@ -44,9 +44,9 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 - **Ejecución inmediata de trayectorias** — las trayectorias se ejecutan tal como se envían, sin generar ni cargar código antes
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y las lecturas de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
-- **Proceso combinado en un ciclo** — pasos de mecanizado, medición y manipulación dentro del mismo ciclo
-- **Acciones unitarias componibles** — las acciones unitarias que ofrece cada máquina se componen en una secuencia de orden y condiciones, y la forma de componerlas se mantiene aunque cambie el fabricante
+- **Acciones unitarias componibles** — las acciones unitarias que ofrece cada máquina se componen en una secuencia de orden y condiciones, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de componerlas se mantiene aunque cambie el fabricante
 - **Ramas simultáneas con unión** — un tramo se divide en ramas que se ejecutan a la vez en sus propios dispositivos, y la secuencia continúa cuando todas han terminado
+- **Precisión de robot calibrada** (opción) — al montar la celda se fijan el origen y el plano de referencia, y los valores de corrección mecánica, distintos en cada robot, entran en el cálculo de la trayectoria. Consúltenos sobre el alcance que se aplica a su celda
 
 ---
 

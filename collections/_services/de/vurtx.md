@@ -44,9 +44,9 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 - **Sofortige Bahnausführung** — Bahnen werden so ausgeführt, wie sie gesendet wurden, ohne zuvor Code zu erzeugen und zu übertragen
 - **Digitaler Zwilling in Echtzeit** — nicht nur Roboter: Zustand und Messwerte von Geräten, Sensoren und Kameras zeigen die Anlage in Echtzeit
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
-- **Kombinierter Prozess in einem Zyklus** — Bearbeitungs-, Mess- und Handhabungsschritte im selben Zyklus
-- **Zusammensetzbare Einzelbewegungen** — die Einzelbewegungen, die jede Maschine bereitstellt, werden nach Reihenfolge und Bedingungen zu einer Sequenz zusammengesetzt; die Art des Zusammensetzens bleibt herstellerunabhängig dieselbe
+- **Zusammensetzbare Einzelbewegungen** — die Einzelbewegungen, die jede Maschine bereitstellt, werden nach Reihenfolge und Bedingungen zu einer Sequenz zusammengesetzt, sodass Bearbeiten, Messen und Handhaben im selben Zyklus liegen; die Art des Zusammensetzens bleibt herstellerunabhängig dieselbe
 - **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige, die gleichzeitig auf ihren eigenen Geräten ablaufen; erst wenn alle Zweige fertig sind, geht es weiter
+- **Kalibrierte Robotergenauigkeit** (Option) — beim Aufbau der Zelle werden Ursprung und Bezugsebene eingemessen, und die von Roboter zu Roboter unterschiedlichen mechanischen Korrekturwerte fließen in die Bahnberechnung ein. Zum Umfang im konkreten Fall sprechen Sie uns bitte an
 
 ---
 
