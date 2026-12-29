@@ -45,7 +45,7 @@ Machining, measurement and handling fit into a single cycle.
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
 - **Combined Machining & Measurement** — machining steps and measurement steps in the same cycle
 - **Vendor-Agnostic Whole-Cell Operation** — the way a cell is built and operated stays the same across makes
-- **End-to-End Process Chain** — paths come in from path generation, measured values go out to inspection reports
+- **End-to-End Process Chain** — paths come in from ViaLoom, measured values go out to TSLoom inspection reports
 
 ---
 
@@ -96,7 +96,7 @@ The effort concentrates in one place: the control integration.
 
 ## Connected before and after
 
-- **From path generation** — machining and measurement paths built from geometry are executed as received.
-- **To operation and quality** — measured values and execution history are passed on to equipment operation and inspection reports.
+- **[ViaLoom](/services/vialoom/)** — machining and measurement paths built from geometry are executed as received.
+- **[TSLoom](/services/tsloom/)** — measured values and execution history are passed on to equipment operation and inspection reports.
 
 The chain holds together without buying separate software and wiring it up.

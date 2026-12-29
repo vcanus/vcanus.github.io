@@ -44,7 +44,7 @@ VCANUS se especializa en procesamiento de datos en tiempo real, analítica impul
 
 ### 3. Sistemas inteligentes de control y patronado
 - **Control sincronizado de alta velocidad**: control sincronizado multieje de alta velocidad, incluido el control 3D OTF (On-The-Fly), para tareas de precisión en tiempo real.
-- **Generación inteligente de trayectorias**: generación automática de trayectorias óptimas para robots, láseres y sistemas automatizados, validadas con gemelos digitales. (VRCAM)
+- **Generación inteligente de trayectorias**: generación automática de trayectorias óptimas para robots, láseres y sistemas automatizados, validadas con gemelos digitales. (ViaLoom)
 - **Sistemas de patronado láser**: patronado 2D/3D y remoción de material / patronado de circuitos para la manufactura de FPD y semiconductores y procesos de maquinado.
 - **Sistemas adaptativos**: control adaptativo en tiempo real y autooptimización híbrida PID + IA para una operación estable y eficiente. (VURT-X)
 
@@ -62,7 +62,7 @@ VCANUS se especializa en procesamiento de datos en tiempo real, analítica impul
 | TSLoom | Análisis de datos de series temporales en tiempo real | Monitoreo, mantenimiento predictivo, control de calidad |
 | DeepVi | Analítica de visión basada en IA | Detección y clasificación de defectos, inspección de precisión (medición, lectura de códigos) |
 | VURT-X | Sistemas de control adaptativo y retroalimentación | Robótica, optimización de procesos |
-| VRCAM | Escaneo 3D y planificación de trayectorias | Automatización, tareas de precisión |
+| ViaLoom | Escaneo 3D y planificación de trayectorias | Automatización, tareas de precisión |
 
 
 ## Más allá de la manufactura

@@ -36,7 +36,7 @@ hero:
 
 **Smart Vision. Precise Control. Seamless Automation.**
 
-VCANUS delivers end-to-end Intelligent Manufacturing Solutions by integrating TSLoom, VURT-X, VRCAM, Edge AI, and 3D Measurement technologies. Our expertise spans machine vision, robotic automation, and AI-driven process optimization, enabling manufacturers to achieve real-time monitoring, predictive control, and autonomous production.
+VCANUS delivers end-to-end Intelligent Manufacturing Solutions by integrating TSLoom, VURT-X, ViaLoom, Edge AI, and 3D Measurement technologies. Our expertise spans machine vision, robotic automation, and AI-driven process optimization, enabling manufacturers to achieve real-time monitoring, predictive control, and autonomous production.
 With proven experience in roll-to-roll coating, display defect classification, machine alignment, metal 3D printing, and laser-based material processing, we empower industries to enhance quality, reduce waste, and optimize efficiency through intelligent automation.
 
 ## Why VCANUS Intelligent Manufacturing?
@@ -99,10 +99,10 @@ Utilize 1D/2D displacement sensors for inline inspection and 3D profiling:
 | Real-Time Dimensional Inspection | 3D Profiling with Linear Actuators |
 
 ### 3. Advanced Robotic Applications
-Innovate with VRCAM and VURT-X for precision material processing:
+Innovate with ViaLoom and VURT-X for precision material processing:
 
 **Laser-Based Material Removal System**
-- 3D Scanning & Path Planning: Use VRCAM to map part surfaces and generate optimal tool paths.
+- 3D Scanning & Path Planning: Use ViaLoom to map part surfaces and generate optimal tool paths.
 - Adaptive Material Removal: Control robot-mounted lasers with VURT-X real-time control to remove material with micron-level precision.
 
 **Laser Sintering-Based Patterning System**
@@ -131,7 +131,7 @@ Perform laser marking and processing with a scanner while the workpiece moves co
 |---|---|
 | Machine Vision | Real-time monitoring, defect classification, and adaptive process control. |
 | Distance Displacement Sensors | High-speed inline inspection, 3D profiling, and automated quality control. |
-| Robotic Automation | Precision material processing, VRCAM path planning, and VURT-X real-time control. |
+| Robotic Automation | Precision material processing, ViaLoom path planning, and VURT-X real-time control. |
 | On-The-Fly Laser Processing | Non-stop continuous processing, 3D path generation, and surface-following real-time focus control. |
 | Edge AI & 3D Measurement | Predictive analytics, statistical process control, and closed-loop quality management. |
 
@@ -163,7 +163,7 @@ Perform laser marking and processing with a scanner while the workpiece moves co
 
 ### Laser-Based Material Removal
 - Challenge: Manual material removal was inconsistent and time-consuming.
-- Solution: Deployed robot-mounted laser scanners + VRCAM path planning + VURT-X real-time control.
+- Solution: Deployed robot-mounted laser scanners + ViaLoom path planning + VURT-X real-time control.
 - Result: Reduced cycle time by 20% and improved surface finish quality by 15%.
 
 ## Why Choose VCANUS?

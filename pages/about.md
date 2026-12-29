@@ -43,7 +43,7 @@ VCANUS specializes in real-time data processing, AI-driven analytics, and adapti
 
 ### 3. Intelligent Control & Patterning Systems
 - **High-speed synchronized control**: Multi-axis high-speed synchronized control, including 3D OTF (On-The-Fly) control, for real-time precision tasks.
-- **Intelligent path generation**: Automatic optimal-path generation for robots, lasers, and automated systems, validated with digital twins. (VRCAM)
+- **Intelligent path generation**: Automatic optimal-path generation for robots, lasers, and automated systems, validated with digital twins. (ViaLoom)
 - **Laser patterning systems**: 2D/3D patterning and material removal / circuit patterning for FPD and semiconductor manufacturing and machining processes.
 - **Adaptive systems**: Real-time adaptive control and hybrid PID + AI self-optimization for stable, efficient operation. (VURT-X)
 
@@ -61,7 +61,7 @@ VCANUS specializes in real-time data processing, AI-driven analytics, and adapti
 | TSLoom | Real-time time-series data analysis | Monitoring, predictive maintenance, quality control |
 | DeepVi | AI-based vision analytics | Defect detection & classification, precision inspection (measurement, code reading) |
 | VURT-X | Adaptive control & feedback systems | Robotics, process optimization |
-| VRCAM | 3D scanning & path planning | Automation, precision tasks |
+| ViaLoom | 3D scanning & path planning | Automation, precision tasks |
 
 
 ## Beyond Manufacturing

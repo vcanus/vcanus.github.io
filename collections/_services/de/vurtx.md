@@ -46,7 +46,7 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
 - **Kombinierte Bearbeitung und Messung** — Bearbeitungs- und Messschritte im selben Zyklus
 - **Herstellerunabhängiger Betrieb der gesamten Zelle** — unabhängig vom Hersteller bleibt die Art, eine Zelle aufzubauen und zu betreiben, dieselbe
-- **Durchgängige Prozesskette** — Bahnen kommen aus der Bahnerzeugung herein, Messwerte gehen in den Prüfbericht hinaus
+- **Durchgängige Prozesskette** — Bahnen kommen aus ViaLoom herein, Messwerte gehen in den TSLoom-Prüfbericht hinaus
 
 ---
 
@@ -97,7 +97,7 @@ Der Aufwand sammelt sich an einer Stelle: in der Steuerungsanbindung.
 
 ## Anschluss nach vorn und nach hinten
 
-- **Aus der Bahnerzeugung** — aus der Geometrie erzeugte Bearbeitungs- und Messbahnen werden so ausgeführt, wie sie ankommen.
-- **In Betrieb und Qualität** — Messwerte und Ausführungshistorie der Zelle gehen in den Anlagenbetrieb und in Prüfberichte über.
+- **[ViaLoom](/services/vialoom/)** — aus der Geometrie erzeugte Bearbeitungs- und Messbahnen werden so ausgeführt, wie sie ankommen.
+- **[TSLoom](/services/tsloom/)** — Messwerte und Ausführungshistorie der Zelle gehen in den Anlagenbetrieb und in Prüfberichte über.
 
 Die Kette hält, ohne dass Software einzeln gekauft und verbunden werden muss.

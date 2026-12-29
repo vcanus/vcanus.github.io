@@ -46,7 +46,7 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
 - **Proceso combinado de mecanizado y medición** — pasos de mecanizado y de medición dentro del mismo ciclo
 - **Operación de toda la celda, independiente del fabricante** — aunque cambie el fabricante, la forma de componer y operar la celda se mantiene
-- **Cadena de proceso de extremo a extremo** — las trayectorias entran desde la generación de trayectorias y los valores medidos salen hacia los informes de inspección
+- **Cadena de proceso de extremo a extremo** — las trayectorias entran desde ViaLoom y los valores medidos salen hacia los informes de inspección de TSLoom
 
 ---
 
@@ -97,7 +97,7 @@ El esfuerzo se concentra en un solo punto: la integración de control.
 
 ## Conectado antes y después
 
-- **Desde la generación de trayectorias** — las trayectorias de mecanizado y medición creadas a partir de la geometría se ejecutan tal como llegan.
-- **Hacia la operación y la calidad** — los valores medidos y el historial de ejecución de la celda pasan a la operación de los equipos y a los informes de inspección.
+- **[ViaLoom](/services/vialoom/)** — las trayectorias de mecanizado y medición creadas a partir de la geometría se ejecutan tal como llegan.
+- **[TSLoom](/services/tsloom/)** — los valores medidos y el historial de ejecución de la celda pasan a la operación de los equipos y a los informes de inspección.
 
 La cadena se sostiene sin comprar software por separado y tener que enlazarlo.

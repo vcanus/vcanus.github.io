@@ -1,24 +1,24 @@
 ---
 lang: ko
-title: "VRCAM"
-description: "스마트 제조를 위한 범용 로봇 CAM"
+title: "ViaLoom"
+description: "스마트 제조를 위한 로봇 CAM"
 date: 2019-10-03
 weight: 4
 header_transparent: false
 fa_icon: false
-icon: "assets/images/icons/vrcam-icon.svg"
-thumbnail: "/assets/images/gen/services/vrcam-thumb.webp"
-image: "/assets/images/gen/services/vrcam-hero.webp"
+icon: "assets/images/icons/vialoom-icon.svg"
+thumbnail: "/assets/images/gen/services/vialoom-thumb.webp"
+image: "/assets/images/gen/services/vialoom-hero.webp"
 
 hero:
   enabled: true
-  heading: "VRCAM"
+  heading: "ViaLoom"
   sub_heading: "정밀도를 재정의하다. 지능으로 제조하다."
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
   background_image_blend_mode: false
-  background_image: "/assets/images/gen/services/vrcam-hero.webp"
+  background_image: "/assets/images/gen/services/vialoom-hero.webp"
   fullscreen_mobile: false
   fullscreen_desktop: false
   height: 660px
@@ -34,19 +34,19 @@ hero:
         style: "primary"
 ---
 
-## VCANUS 스마트 제조를 위한 범용 로봇 CAM
+## VCANUS 스마트 제조를 위한 로봇 CAM
 
-VRCAM은 적층 제조, 용접, 코팅, 디스펜싱, 기계 가공 등 로봇 기반 애플리케이션에 특화된 컴퓨터 지원 제조(CAM) 솔루션입니다. 부품 설계를 최적화하고, 공정을 시뮬레이션하며, 고정밀 툴패스를 생성하여 생산의 품질, 효율성, 유연성을 보장합니다. 지능형 자동화, 실시간 시뮬레이션, VURT-X와의 긴밀한 통합을 결합함으로써 VRCAM은 설계부터 생산까지 리드타임 단축, 오류 최소화, 생산성 향상을 실현합니다.
+ViaLoom은 적층 제조, 용접, 코팅, 디스펜싱, 기계 가공 등 로봇 기반 애플리케이션에 특화된 컴퓨터 지원 제조(CAM) 솔루션입니다. 부품 설계를 최적화하고, 공정을 시뮬레이션하며, 고정밀 툴패스를 생성하여 생산의 품질, 효율성, 유연성을 보장합니다. 지능형 자동화, 실시간 시뮬레이션, VURT-X와의 긴밀한 통합을 결합함으로써 ViaLoom은 설계부터 생산까지 리드타임 단축, 오류 최소화, 생산성 향상을 실현합니다.
 
-## VRCAM을 선택하는 이유
+## ViaLoom을 선택하는 이유
 
-VRCAM으로 사용자는 다음을 할 수 있습니다:
+ViaLoom으로 사용자는 다음을 할 수 있습니다:
 - 로봇 기반 제조를 위한 설계를 최적화하여 가공성, 재료 효율성, 공정 안정성을 향상시킵니다.
 - 정확도, 표면 품질, 사이클 타임을 향상시키는 맞춤형 툴패스를 생성합니다.
 - 제조 공정을 시뮬레이션하여 생산 전에 잠재적 문제를 식별하고 해결합니다.
 - 설계에서 생산까지 워크플로우를 자동화하여 셋업 시간과 수작업을 줄입니다.
 
-기존 CAM 도구와 달리 VRCAM은 로봇 기반 제조에 특화 설계되어 탁월한 정밀도, 적응성, 효율성을 제공하며, VURT-X와 원활하게 통합되어 엔드투엔드 자동화를 실현합니다.
+기존 CAM 도구와 달리 ViaLoom은 로봇 기반 제조에 특화 설계되어 탁월한 정밀도, 적응성, 효율성을 제공하며, VURT-X와 원활하게 통합되어 엔드투엔드 자동화를 실현합니다.
 
 ## 주요 기능
 

@@ -1,24 +1,24 @@
 ---
 lang: es
-title: "VRCAM"
-description: "CAM universal para robots orientado a la manufactura inteligente"
+title: "ViaLoom"
+description: "CAM para robots orientado a la manufactura inteligente"
 date: 2019-10-03
 weight: 4
 header_transparent: false
 fa_icon: false
-icon: "assets/images/icons/vrcam-icon.svg"
-thumbnail: "/assets/images/gen/services/vrcam-thumb.webp"
-image: "/assets/images/gen/services/vrcam-hero.webp"
+icon: "assets/images/icons/vialoom-icon.svg"
+thumbnail: "/assets/images/gen/services/vialoom-thumb.webp"
+image: "/assets/images/gen/services/vialoom-hero.webp"
 
 hero:
   enabled: true
-  heading: "VRCAM"
+  heading: "ViaLoom"
   sub_heading: "La precisión, redefinida. Manufactura con inteligencia."
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
   background_image_blend_mode: false
-  background_image: "/assets/images/gen/services/vrcam-hero.webp"
+  background_image: "/assets/images/gen/services/vialoom-hero.webp"
   fullscreen_mobile: false
   fullscreen_desktop: false
   height: 660px
@@ -34,19 +34,19 @@ hero:
         style: "primary"
 ---
 
-## CAM universal para robots de VCANUS orientado a la manufactura inteligente
+## CAM para robots de VCANUS orientado a la manufactura inteligente
 
-VRCAM es una solución de manufactura asistida por computadora (CAM) diseñada para aplicaciones basadas en robots, como manufactura aditiva, soldadura, recubrimiento, dosificación y mecanizado. Optimiza el diseño de las piezas, simula los procesos y genera trayectorias de herramienta de alta precisión para garantizar calidad, eficiencia y flexibilidad en la producción. Al combinar automatización inteligente, simulación en tiempo real y una integración profunda con VURT-X, VRCAM permite a los fabricantes reducir los tiempos de entrega, minimizar errores y mejorar la productividad desde el diseño hasta la producción.
+ViaLoom es una solución de manufactura asistida por computadora (CAM) diseñada para aplicaciones basadas en robots, como manufactura aditiva, soldadura, recubrimiento, dosificación y mecanizado. Optimiza el diseño de las piezas, simula los procesos y genera trayectorias de herramienta de alta precisión para garantizar calidad, eficiencia y flexibilidad en la producción. Al combinar automatización inteligente, simulación en tiempo real y una integración profunda con VURT-X, ViaLoom permite a los fabricantes reducir los tiempos de entrega, minimizar errores y mejorar la productividad desde el diseño hasta la producción.
 
-## ¿Por qué VRCAM?
+## ¿Por qué ViaLoom?
 
-VRCAM permite a los usuarios:
+ViaLoom permite a los usuarios:
 - Optimizar los diseños para la manufactura basada en robots, mejorando la maquinabilidad, la eficiencia en el uso de material y la estabilidad del proceso.
 - Generar trayectorias de herramienta a la medida que mejoran la precisión, la calidad superficial y el tiempo de ciclo.
 - Simular los procesos de manufactura para identificar y resolver posibles problemas antes de la producción.
 - Automatizar los flujos de trabajo desde el diseño hasta la producción, reduciendo el tiempo de preparación y el esfuerzo manual.
 
-A diferencia de las herramientas CAM convencionales, VRCAM está creado específicamente para la manufactura basada en robots y ofrece mayor precisión, adaptabilidad y eficiencia, todo ello con una integración fluida con VURT-X para una automatización End-to-End.
+A diferencia de las herramientas CAM convencionales, ViaLoom está creado específicamente para la manufactura basada en robots y ofrece mayor precisión, adaptabilidad y eficiencia, todo ello con una integración fluida con VURT-X para una automatización End-to-End.
 
 ## Funciones principales
 
