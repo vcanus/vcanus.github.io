@@ -40,7 +40,7 @@ Machining, measurement and handling fit into a single cycle.
 
 **Six core capabilities**
 
-- **Instant Path Execution** — paths are executed as sent, with no code generated and uploaded first
+- **Path Building & Instant Execution** — bring in a path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first
 - **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
 - **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, so machining, measurement and handling sit within the same cycle, and the way they are composed stays the same across makes

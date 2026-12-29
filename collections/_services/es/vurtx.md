@@ -41,7 +41,7 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 
 **Las seis funciones principales de VURT-X**
 
-- **Ejecución inmediata de trayectorias** — las trayectorias se ejecutan tal como se envían, sin generar ni cargar código antes
+- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y las lecturas de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
 - **Acciones unitarias componibles** — las acciones unitarias que ofrece cada máquina se componen en una secuencia de orden y condiciones, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de componerlas se mantiene aunque cambie el fabricante
