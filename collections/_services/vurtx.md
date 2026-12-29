@@ -44,8 +44,8 @@ Machining, measurement and handling fit into a single cycle.
 - **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
 - **Combined Process in One Cycle** — machining, measurement and handling steps within the same cycle
-- **Vendor-Agnostic Whole-Cell Operation** — the way a cell is built and operated stays the same across makes
-- **End-to-End Process Chain** — paths come in from ViaLoom, measured values go out to TSLoom inspection reports
+- **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, and the way they are composed stays the same across makes
+- **Concurrent Branches with Join** — a section splits into branches that run on their own devices, and the sequence moves on once every branch has finished
 
 ---
 

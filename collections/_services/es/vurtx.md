@@ -45,8 +45,8 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y las lecturas de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
 - **Proceso combinado en un ciclo** — pasos de mecanizado, medición y manipulación dentro del mismo ciclo
-- **Operación de toda la celda, independiente del fabricante** — aunque cambie el fabricante, la forma de componer y operar la celda se mantiene
-- **Cadena de proceso de extremo a extremo** — las trayectorias entran desde ViaLoom y los valores medidos salen hacia los informes de inspección de TSLoom
+- **Acciones unitarias componibles** — las acciones unitarias que ofrece cada máquina se componen en una secuencia de orden y condiciones, y la forma de componerlas se mantiene aunque cambie el fabricante
+- **Ramas simultáneas con unión** — un tramo se divide en ramas que se ejecutan a la vez en sus propios dispositivos, y la secuencia continúa cuando todas han terminado
 
 ---
 

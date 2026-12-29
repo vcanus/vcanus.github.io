@@ -45,8 +45,8 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 - **Digitaler Zwilling in Echtzeit** — nicht nur Roboter: Zustand und Messwerte von Geräten, Sensoren und Kameras zeigen die Anlage in Echtzeit
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
 - **Kombinierter Prozess in einem Zyklus** — Bearbeitungs-, Mess- und Handhabungsschritte im selben Zyklus
-- **Herstellerunabhängiger Betrieb der gesamten Zelle** — unabhängig vom Hersteller bleibt die Art, eine Zelle aufzubauen und zu betreiben, dieselbe
-- **Durchgängige Prozesskette** — Bahnen kommen aus ViaLoom herein, Messwerte gehen in den TSLoom-Prüfbericht hinaus
+- **Zusammensetzbare Einzelbewegungen** — die Einzelbewegungen, die jede Maschine bereitstellt, werden nach Reihenfolge und Bedingungen zu einer Sequenz zusammengesetzt; die Art des Zusammensetzens bleibt herstellerunabhängig dieselbe
+- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige, die gleichzeitig auf ihren eigenen Geräten ablaufen; erst wenn alle Zweige fertig sind, geht es weiter
 
 ---
 
