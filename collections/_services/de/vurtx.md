@@ -42,7 +42,7 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 **Die sechs Kernfunktionen von VURT-X**
 
 - **Sofortige Bahnausführung** — Bahnen werden so ausgeführt, wie sie gesendet wurden, ohne zuvor Code zu erzeugen und zu übertragen
-- **Digitaler Zwilling in Echtzeit** — die aktuelle Bewegung des Geräts in der Anlage wird unmittelbar in 3D dargestellt
+- **Digitaler Zwilling in Echtzeit** — nicht nur Roboter: Zustand und Messwerte von Geräten, Sensoren und Kameras zeigen die Anlage in Echtzeit
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
 - **Kombinierter Prozess in einem Zyklus** — Bearbeitungs-, Mess- und Handhabungsschritte im selben Zyklus
 - **Herstellerunabhängiger Betrieb der gesamten Zelle** — unabhängig vom Hersteller bleibt die Art, eine Zelle aufzubauen und zu betreiben, dieselbe

@@ -41,7 +41,7 @@ Machining, measurement and handling fit into a single cycle.
 **Six core capabilities**
 
 - **Instant Path Execution** — paths are executed as sent, with no code generated and uploaded first
-- **Live Digital Twin** — the current motion of the device on the floor is drawn in 3D as it happens
+- **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
 - **Combined Process in One Cycle** — machining, measurement and handling steps within the same cycle
 - **Vendor-Agnostic Whole-Cell Operation** — the way a cell is built and operated stays the same across makes

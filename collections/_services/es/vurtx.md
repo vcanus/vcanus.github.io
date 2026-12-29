@@ -42,7 +42,7 @@ El mecanizado, la medición y la manipulación caben en un mismo ciclo.
 **Las seis funciones principales de VURT-X**
 
 - **Ejecución inmediata de trayectorias** — las trayectorias se ejecutan tal como se envían, sin generar ni cargar código antes
-- **Gemelo digital en tiempo real** — el movimiento actual del equipo en planta se dibuja en 3D tal como ocurre
+- **Gemelo digital en tiempo real** — no solo los robots: el estado y las lecturas de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
 - **Proceso combinado en un ciclo** — pasos de mecanizado, medición y manipulación dentro del mismo ciclo
 - **Operación de toda la celda, independiente del fabricante** — aunque cambie el fabricante, la forma de componer y operar la celda se mantiene
