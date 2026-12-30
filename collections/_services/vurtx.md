@@ -38,6 +38,8 @@ hero:
 
 Machining, measurement and handling fit into a single cycle.
 
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## The work that keeps repeating

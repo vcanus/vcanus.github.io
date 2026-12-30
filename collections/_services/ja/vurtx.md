@@ -39,6 +39,8 @@ hero:
 
 加工・測定・搬送が一つのサイクルに収まります。
 
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X の画面 — ロボット 11 台のセルの 3D ビューとシーケンス。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 現場で繰り返される作業

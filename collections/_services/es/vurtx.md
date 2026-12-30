@@ -39,6 +39,8 @@ hero:
 
 Mecanizado, medición y manipulación caben en un solo ciclo.
 
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Lo que se repite en planta

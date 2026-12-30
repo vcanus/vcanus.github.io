@@ -39,6 +39,8 @@ hero:
 
 Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Was sich in der Fertigung wiederholt

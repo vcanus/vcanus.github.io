@@ -39,6 +39,8 @@ hero:
 
 加工、测量与搬运收纳于一个循环之内。
 
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X 画面 — 11 台机器人单元的 3D 视图与序列。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 现场反复出现的工作
