@@ -74,11 +74,13 @@ hero:
 
 VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을 계산해 로봇 제어기로 보냅니다. 코드를 만들어 올리는 과정이 없습니다. 제어기가 맡은 단위 동작의 실시간 보간과 인터록, 안전은 그대로 둡니다.
 
-<img src="/assets/images/gen/ko/services/vurtx-control-layers.svg" alt="장치 종류별로 VURT-X 가 맡는 방식" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X 컨트롤 패널 — 관절 각도와 XYZ 좌표를 입력해 자세를 지정합니다." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 **연속 경로 모션** — 여러 이동을 하나의 경로로 묶어, 점과 점 사이에서 멈추지 않고 이어 갑니다. 경로를 일정하게 따라가야 하는 구간에 씁니다. 지원 범위는 로봇 기종에 따라 다릅니다.
 
 자체 프로그램을 가진 가공기와 측정기는 그 프로그램을 시퀀스 한 스텝으로 호출하고, 제어기가 없는 클램프 · 지그는 VURT-X가 직접 제어합니다. 한 셀 안에서 세 방식이 함께 쓰입니다.
+
+<img src="/assets/images/gen/ko/services/vurtx-control-layers.svg" alt="모듈과 장비에 따라 VURT-X 가 맡는 방식" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 ---
 
@@ -93,6 +95,8 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 - **동시 작업과 합류** — 한 구간을 여러 갈래로 나누어 갈래마다 담당 장비를 지정하고, 모든 갈래가 끝난 뒤 다음으로 넘어갑니다.
 
 라인을 정지시키지 않고 이동 중인 대상을 추종하며 측정하고 가공하는 기술을 갖추고 있습니다.
+
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="하나의 시퀀스에 들어간 불량 제거 · 측정 · 디버링 세 구간." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -114,6 +118,8 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 
 장치가 바뀌어도 **현장에서 확인하는 화면과 조작 방식은 같습니다**. 축 이름과 부호, 동작 한계처럼 기종마다 다른 부분은 제품이 흡수합니다. 목록에 없는 종류는 범용 연동으로 연결합니다.
 
+<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="같은 셀에서 제조사가 다른 로봇 네 대가 함께 움직입니다." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 적용 분야
@@ -124,6 +130,8 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 - **다품종 소량** — 품종이 자주 바뀌어 경로를 자주 새로 생성하는 생산
 
 경로도 요구사항도 자주 바뀌는 현장에서 효과가 큽니다.
+
+<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="주물 둘레 디버링(파랑)과 곡면 연마(주황) 경로." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -145,6 +153,8 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 - **장비 한 대부터** — 로봇 한 대만 등록해도 경로를 구성하고 실행합니다. 장치를 추가하면 같은 화면에서 셀로 묶입니다.
 
 장치 선정과 배치, 3D 모델 등록, 초기 시퀀스 구성까지 함께합니다. 도입 범위와 라이선스는 셀 구성에 따라 상담에서 정합니다.
+
+<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="가공기 2대와 로봇 1대로 이루어진 작은 셀." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 

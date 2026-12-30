@@ -74,11 +74,13 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
-<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X je nach Geräteart übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X Bedienfeld — die Pose wird über Gelenkwinkel oder XYZ-Koordinaten gesetzt." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 **Durchgehende Bahnbewegung** — mehrere Bewegungen lassen sich zu einer Bahn bündeln und ohne Halt zwischen den Punkten fahren. Gebraucht wird das auf Abschnitten, die einer Bahn gleichmäßig folgen müssen. Der unterstützte Umfang hängt vom Robotermodell ab.
 
 Eine Bearbeitungs- oder Messmaschine mit eigenem Programm lässt dieses als einen Sequenzschritt rufen, und Spanner und Vorrichtungen ohne Steuerung fahren direkt über VURT-X. Alle drei kommen in einer Zelle zusammen vor.
+
+<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X bei Modulen und bei Maschinen übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 ---
 
@@ -93,6 +95,8 @@ Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbun
 - **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in mehrere Zweige, jedem Zweig werden eigene Geräte zugewiesen, und erst wenn jeder Zweig fertig ist, geht es weiter.
 
 Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messen oder zu bearbeiten, ohne die Linie anzuhalten.
+
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Eine Sequenz mit drei Abschnitten — Ausschleusen, Messen und Entgraten." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -114,6 +118,8 @@ Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messe
 
 Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigung dieselben**. Achsnamen und Vorzeichen, Bewegungsgrenzen und was sonst je Typ abweicht, nimmt das Produkt auf. Eine Art, die nicht aufgeführt ist, wird über die allgemeine Anbindung verbunden.
 
+<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="Vier Roboter verschiedener Hersteller bewegen sich in einer Zelle gemeinsam." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Anwendungsfelder
@@ -124,6 +130,8 @@ Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigu
 - **Hohe Variantenzahl, kleine Losgrößen** — Fertigung, in der das Teil oft wechselt und Bahnen oft neu erzeugt werden
 
 Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
+
+<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="Bahnen für das Entgraten einer Gusskante (blau) und das Polieren einer Freiform (orange)." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -145,6 +153,8 @@ Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine 
 - **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
 Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
+
+<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="Eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
