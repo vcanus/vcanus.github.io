@@ -41,7 +41,7 @@ Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
 
 **Die sechs Kernfunktionen von VURT-X**
 
-- **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Bahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen
+- **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen
 - **Digitaler Zwilling in Echtzeit** — nicht nur Roboter: Zustand und Messwerte von Geräten, Sensoren und Kameras zeigen die Anlage in Echtzeit
 - **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
 - **Zusammensetzbare Einzelbewegungen** — die Einzelbewegungen, die jede Maschine bereitstellt, werden nach Reihenfolge und Bedingungen zu einer Sequenz zusammengesetzt, sodass Bearbeiten, Messen und Handhaben im selben Zyklus liegen; die Art des Zusammensetzens bleibt herstellerunabhängig dieselbe
@@ -97,7 +97,7 @@ Der Aufwand sammelt sich an einer Stelle: in der Steuerungsanbindung.
 
 ## Anschluss nach vorn und nach hinten
 
-- **[ViaLoom](/services/vialoom/)** — aus der Geometrie erzeugte Bearbeitungs- und Messbahnen werden so ausgeführt, wie sie ankommen.
+- **[ViaLoom](/services/vialoom/)** — eine aus der Geometrie erzeugte Messbahn wird übernommen und zu Sequenzschritten.
 - **[TSLoom](/services/tsloom/)** — Messwerte und Ausführungshistorie der Zelle gehen in den Anlagenbetrieb und in Prüfberichte über.
 
 Die Kette hält, ohne dass Software einzeln gekauft und verbunden werden muss.

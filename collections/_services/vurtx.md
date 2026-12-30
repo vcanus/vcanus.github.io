@@ -40,7 +40,7 @@ Machining, measurement and handling fit into a single cycle.
 
 **Six core capabilities**
 
-- **Path Building & Instant Execution** — bring in a path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first
+- **Path Building & Instant Execution** — bring in a measurement path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first
 - **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — object registration, scene composition, sequence authoring, simulation and control in one program
 - **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, so machining, measurement and handling sit within the same cycle, and the way they are composed stays the same across makes
@@ -96,7 +96,7 @@ The effort concentrates in one place: the control integration.
 
 ## Connected before and after
 
-- **[ViaLoom](/services/vialoom/)** — machining and measurement paths built from geometry are executed as received.
+- **[ViaLoom](/services/vialoom/)** — a measurement path built from the geometry is brought in and turned into sequence steps.
 - **[TSLoom](/services/tsloom/)** — measured values and execution history are passed on to equipment operation and inspection reports.
 
 The chain holds together without buying separate software and wiring it up.
