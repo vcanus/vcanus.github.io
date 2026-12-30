@@ -1,7 +1,7 @@
 ---
 lang: zh
 title: "VURT-X"
-description: "VCANUS 制造单元运营平台"
+description: "VCANUS 制造单元集成控制平台"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "制造单元运营平台"
+  sub_heading: "制造单元集成控制平台"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — 制造单元运营平台
+## VURT-X — 制造单元集成控制平台
 
 **VURT-X** 将机器人、测量机、运动装置与控制器汇聚于同一画面，**构成一个单元并在同一画面中运行**。无需在各装置的独立程序之间切换，在 3D 画面中构成单元、编写序列、通过仿真验证后，即可从同一画面执行。
 

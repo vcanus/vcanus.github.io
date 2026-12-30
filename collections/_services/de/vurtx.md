@@ -1,7 +1,7 @@
 ---
 lang: de
 title: "VURT-X"
-description: "VCANUS Plattform für den Fertigungszellenbetrieb"
+description: "VCANUS Plattform zur integrierten Steuerung von Fertigungszellen"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Plattform für den Fertigungszellenbetrieb"
+  sub_heading: "Plattform zur integrierten Steuerung von Fertigungszellen"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Plattform für den Fertigungszellenbetrieb
+## VURT-X — Plattform zur integrierten Steuerung von Fertigungszellen
 
 **VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **aufgebaut und an derselben Stelle betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
 

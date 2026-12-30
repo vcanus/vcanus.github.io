@@ -1,7 +1,7 @@
 ---
 lang: ko
 title: "VURT-X"
-description: "VCANUS 제조 셀 운영 플랫폼"
+description: "VCANUS 제조 셀 통합 제어 플랫폼"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "제조 셀 운영 플랫폼"
+  sub_heading: "제조 셀 통합 제어 플랫폼"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — 제조 셀 운영 플랫폼
+## VURT-X — 제조 셀 통합 제어 플랫폼
 
 **VURT-X**는 로봇과 측정기, 모션 장치와 제어기를 한 화면에 모아 **셀 하나를 구성하고 같은 화면에서 운영하는** 플랫폼입니다. 장치마다 따로 쓰던 프로그램을 옮겨 다니지 않고, 3D 화면에서 셀을 구성하고 시퀀스를 작성해 시뮬레이션으로 검증한 뒤 같은 화면에서 실행합니다.
 

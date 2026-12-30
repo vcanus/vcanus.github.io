@@ -1,7 +1,7 @@
 ---
 lang: ja
 title: "VURT-X"
-description: "VCANUS 製造セル運用プラットフォーム"
+description: "VCANUS 製造セル統合制御プラットフォーム"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "製造セル運用プラットフォーム"
+  sub_heading: "製造セル統合制御プラットフォーム"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — 製造セル運用プラットフォーム
+## VURT-X — 製造セル統合制御プラットフォーム
 
 **VURT-X** は、ロボット・測定機・モーション装置・制御機器を一つの画面に集め、**セルを構成し、そのまま同じ画面で運用する**プラットフォームです。装置ごとに別のプログラムを行き来することなく、3D 画面でセルを構成し、シーケンスを作成し、シミュレーションで検証したうえで同じ画面から実行します。
 

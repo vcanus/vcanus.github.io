@@ -1,7 +1,7 @@
 ---
 lang: es
 title: "VURT-X"
-description: "VCANUS Plataforma de operación de celdas de fabricación"
+description: "VCANUS Plataforma de control integrado de celdas de fabricación"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Plataforma de operación de celdas de fabricación"
+  sub_heading: "Plataforma de control integrado de celdas de fabricación"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Plataforma de operación de celdas de fabricación
+## VURT-X — Plataforma de control integrado de celdas de fabricación
 
 **VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **monta y se opera en el mismo sitio**. En lugar de ir de un programa a otro para cada dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde esa misma pantalla.
 

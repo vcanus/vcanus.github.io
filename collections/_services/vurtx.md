@@ -1,6 +1,6 @@
 ---
 title: "VURT-X"
-description: "VCANUS Manufacturing Cell Operation Platform"
+description: "VCANUS Integrated Manufacturing Cell Control Platform"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Manufacturing Cell Operation Platform"
+  sub_heading: "Integrated Manufacturing Cell Control Platform"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -32,7 +32,7 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Manufacturing Cell Operation Platform
+## VURT-X — Integrated Manufacturing Cell Control Platform
 
 **VURT-X** brings robots, metrology devices, motion stages and controllers together on one screen, so that a cell is **assembled and then operated in the same place**. Instead of moving between a separate program for each device, you build the cell in 3D, write the sequence, verify it in simulation and run it from the same screen.
 
