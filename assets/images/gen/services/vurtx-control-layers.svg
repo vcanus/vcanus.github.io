@@ -14,17 +14,17 @@
 <text x="330" y="246" font-size="14" fill="#334155">Interlocks · safety</text>
 <text x="1028" y="238" text-anchor="end" font-size="12.5" fill="#94a3b8">Unchanged</text>
 <rect x="40.0" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
-<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Robots and motion devices</text>
+<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Robot and motion modules</text>
 <text x="60.0" y="346" font-size="12.5" fill="#334155">VURT-X computes the pose and path</text>
 <text x="60.0" y="367" font-size="12.5" fill="#334155">and sends it to the robot controller.</text>
 <text x="60.0" y="388" font-size="12.5" fill="#334155">Moves can be grouped into one path</text>
 <text x="60.0" y="409" font-size="12.5" fill="#334155">and run without stops.</text>
 <rect x="385.3333333333333" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
-<text x="405.3333333333333" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Devices with their own programs</text>
+<text x="405.3333333333333" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Machines with their own programs</text>
 <text x="405.3333333333333" y="346" font-size="12.5" fill="#334155">A machining or metrology program</text>
 <text x="405.3333333333333" y="367" font-size="12.5" fill="#334155">is called as a single sequence step.</text>
 <rect x="730.6666666666666" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
-<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Devices without a controller</text>
+<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Modules without a controller</text>
 <text x="750.6666666666666" y="346" font-size="12.5" fill="#334155">Clamps and fixtures that move on a</text>
 <text x="750.6666666666666" y="367" font-size="12.5" fill="#334155">signal are driven by VURT-X itself.</text>
 <text x="550" y="456" text-anchor="middle" font-size="12.5" fill="#94a3b8">All three are used inside one cell.  Robot makes in service — Stäubli · KUKA · Doosan · FANUC</text>

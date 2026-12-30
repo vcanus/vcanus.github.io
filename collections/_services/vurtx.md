@@ -1,6 +1,6 @@
 ---
 title: "VURT-X"
-description: "VCANUS Manufacturing Cell Operation Platform"
+description: "VCANUS Integrated Manufacturing Cell Control Platform"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Manufacturing Cell Operation Platform"
+  sub_heading: "Integrated Manufacturing Cell Control Platform"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -32,13 +32,15 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Manufacturing Cell Operation Platform
+## VURT-X — Integrated Manufacturing Cell Control Platform
 
-**VURT-X** brings robots, metrology devices, motion stages and controllers together on one screen, so that a cell is **assembled and then operated in the same place**. Instead of moving between a separate program for each device, you build the cell in 3D, write the sequence, verify it in simulation and run it from the same screen.
+**VURT-X** controls robots, metrology devices and motion stages directly, from a 3D screen. **One robot is enough to start** — build the path, run it, and follow the pose and state on screen. As devices are added they join one cell on the same screen, with order and conditions managed together.
+
+You no longer move between a separate program for each device. Write the sequence, verify it in simulation and run it from the same screen.
 
 Machining, measurement and handling fit into a single cycle.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -71,11 +73,13 @@ When the part changes the path is generated again; when a new machine is develop
 
 VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
 
-<img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="What VURT-X takes on, by kind of device" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X control panel — a pose is set by joint angles or XYZ coordinates." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Continuous-path motion** — several moves can be grouped into one path and run without stopping between points. It is used on stretches that have to follow a path evenly. What is supported varies by robot model.
 
 A machining or metrology machine with its own program has that program called as a single sequence step, and clamps and fixtures without a controller are driven by VURT-X itself. All three are used inside one cell.
+
+<img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="What VURT-X takes on, for modules and for machines" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 ---
 
@@ -91,18 +95,27 @@ The unit actions each machine offers are composed by order and condition. Rotati
 
 We hold the technology to follow a moving target and measure or machine it without stopping the line.
 
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="One sequence holding three stretches — reject removal, measurement and deburring." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
-## Devices that make up a cell
+## Modules and machines
 
-- **Articulated robots** — follow a path into machining, measurement and handling poses
-- **Mobile robots** — carry parts into and out of the cell
-- **3D metrology devices and scanners** — hold a measurement pose and send the readings on
-- **Laser and machining equipment** — the controller's own program is called as a single sequence step
-- **Stages and rotary axes** — change the pose of the part
-- **Cameras and sensors** — used alongside for alignment and status checks
+**Modules** — VURT-X sends poses and signals to these directly. Gathered together, they make one machine.
 
-When a device changes, **the screen and the operating steps the floor sees stay the same**. What differs between makes — axis naming, sign conventions, motion limits — is absorbed by the product. A kind of device that is not on the list is connected through generic integration.
+- **Articulated robots** — follow a path through machining, measurement and handling poses
+- **Stages and rotary axes** — change the pose of the workpiece
+- **Grippers and tools** — pick the workpiece up and put it down
+- **Clamps and jigs** — hold and release on a signal
+- **Cameras and sensors** — used alongside for alignment and status
+
+**Machines** — these have a controller and a program of their own, called as one step in the sequence.
+
+- **Laser and machining equipment** — the controller's program is called
+- **3D metrology devices and scanners** — take the measuring pose and send the values
+- **Transport robots** — move the workpiece in and out of the cell
+
+Whatever the device, **the screen and the way it is operated stay the same on the floor**. Axis names and signs, motion limits and whatever else differs by model are absorbed by the product. A kind not on the list is connected through the general-purpose interface.
 
 ---
 
@@ -110,30 +123,34 @@ When a device changes, **the screen and the operating steps the floor sees stay 
 
 - **Machining and finishing** — deburring, polishing, coating and other path-following work
 - **Measurement and inspection** — carrying a 3D scanner and moving into measurement poses
+- **Large-part measurement** — a mobile robot carries a measuring head alongside objects too large to move, such as blades or wings, and measures them section by section
 - **Logistics and handling** — pick and place, packing, labeling, transfer
 - **High-mix low-volume** — production where the part changes often and paths are generated anew often
 
 The gain is largest where both the paths and the requirements keep changing.
 
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Applications — measuring a large part, deburring and polishing paths, a small cell of two machine tools and one robot, and four robots from different makers." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## For machine builders
 
-A cell is assembled quickly, and when something changes it is revised quickly.
+From modules to a machine, from machines to a cell. Stopping at one machine is a complete answer.
 
-- **Modules are gathered into a cell** — pick the kinds of device and how many, assemble them into one cell, write the sequence and verify it right away.
-- **Changes are answered quickly** — when a requirement changes, the sequence is revised and the next run reflects it.
-- **Operating software is not written again** — screens, sequence authoring, simulation and operation are already in place.
+- **Modules make a machine, machines make a cell** — gather modules such as the robot arm, the axes, the gripper and the sensors into one machine, then gather machines into a cell. Each machine's sequence is verified on its own.
+- **Stopping at a single machine is fine** — register the modules and the jog screen, the sequence editor and the 3D view are there. The same holds when you build and deliver just one machine.
+- **No operating software to write again** — screens, sequence editing, simulation and operation are already in place. Writing one from scratch for each machine goes away.
+- **Respond to changes quickly** — when a customer requirement changes, edit the sequence and the next run reflects it. Changes after delivery work the same way.
 
 ---
 
 ## How it is deployed
 
 - **Opened in a browser** — nothing is installed on the floor PC. With the address alone the same screen is available from the office.
-- **Run on a server inside the plant** — the product runs on a server inside the plant. Devices can each be assigned an owner, and roles come in four levels.
-- **Starting from a single cell** — one robot and one metrology device already make a cell. Add a device and it appears alongside.
+- **Runs inside the plant** — the product runs inside the plant. Measurements and records do not leave it. Devices can each be assigned an owner, and roles come in four levels.
+- **Starting from a single machine** — register one robot and you can already build a path and run it. Add devices and they join one cell on the same screen.
 
-We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.
+We work alongside you through device selection and layout, 3D model registration and the first sequence. For measurement cells we build the cell itself as well. Once operation begins, sequences are edited on site whatever the type of cell. Scope and licensing are settled in consultation, according to how the cell is built.
 
 ---
 

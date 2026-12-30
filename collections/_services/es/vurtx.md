@@ -1,7 +1,7 @@
 ---
 lang: es
 title: "VURT-X"
-description: "VCANUS Plataforma de operación de celdas de fabricación"
+description: "VCANUS Plataforma de control integrado de celdas de fabricación"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Plataforma de operación de celdas de fabricación"
+  sub_heading: "Plataforma de control integrado de celdas de fabricación"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,13 +33,15 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Plataforma de operación de celdas de fabricación
+## VURT-X — Plataforma de control integrado de celdas de fabricación
 
-**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **monta y se opera en el mismo sitio**. En lugar de ir de un programa a otro para cada dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde esa misma pantalla.
+**VURT-X** controla robots, equipos de medición y ejes de movimiento directamente desde una pantalla 3D. **Basta con un solo robot** — construya la trayectoria, ejecútela y siga la pose y el estado en pantalla. A medida que se añaden dispositivos, forman una celda en la misma pantalla, con el orden y las condiciones gestionados en conjunto.
+
+Ya no hace falta ir de un programa a otro para cada dispositivo. Escriba la secuencia, verifíquela en simulación y ejecútela desde esa misma pantalla.
 
 Mecanizado, medición y manipulación caben en un solo ciclo.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -72,11 +74,13 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
-<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X según el tipo de dispositivo" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="Panel de control de VURT-X — la pose se fija con ángulos de articulación o coordenadas XYZ." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Movimiento de trayectoria continua** — varios movimientos pueden agruparse en una sola trayectoria y recorrerse sin detenerse entre puntos. Se usa en tramos que deben seguir una trayectoria de forma pareja. El alcance soportado varía según el modelo de robot.
 
 Una máquina de mecanizado o medición con programa propio lo invoca como un solo paso de la secuencia, y los amarres y utillajes sin controlador los acciona VURT-X. Los tres conviven dentro de una misma celda.
+
+<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X en módulos y en máquinas" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 ---
 
@@ -92,18 +96,27 @@ Las acciones unitarias que ofrece cada máquina se combinan por orden y condici�
 
 Contamos con la tecnología para seguir un objeto en movimiento y medirlo o mecanizarlo sin detener la línea.
 
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Una secuencia con tres tramos: retirada de rechazos, medición y desbarbado." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
-## Dispositivos que forman una celda
+## Módulos y máquinas
 
-- **Robots articulados** — recorren una trayectoria hasta poses de mecanizado, medición y manipulación
-- **Robots de transporte** — llevan las piezas dentro y fuera de la celda
-- **Equipos de medición 3D y escáneres** — mantienen una pose de medición y envían los valores
-- **Láser y equipos de mecanizado** — el programa propio del controlador se llama como un paso de la secuencia
-- **Mesas y ejes giratorios** — cambian la postura de la pieza
-- **Cámaras y sensores** — acompañan en la alineación y la comprobación de estado
+**Módulos** — VURT-X les envía poses y señales directamente. Reunidos, forman una máquina.
 
-Cuando cambia un dispositivo, **la pantalla y los pasos que ve la planta siguen siendo los mismos**. Lo que difiere entre fabricantes — nombres de eje, signos, límites de movimiento — lo absorbe el producto. Un tipo de dispositivo que no esté en la lista se conecta mediante la integración genérica.
+- **Robots articulados** — recorren una trayectoria en poses de mecanizado, medición y manipulación
+- **Mesas y ejes rotativos** — cambian la pose de la pieza
+- **Pinzas y herramientas** — toman la pieza y la depositan
+- **Bridas y utillajes** — sujetan y sueltan mediante una señal
+- **Cámaras y sensores** — se usan junto a ellos para alineación y estado
+
+**Máquinas** — tienen controlador y programa propios, y se invocan como un paso de la secuencia.
+
+- **Equipos láser y de mecanizado** — se invoca el programa del controlador
+- **Equipos de medición 3D y escáneres** — adoptan la pose de medición y envían los valores
+- **Robots de transporte** — llevan la pieza dentro y fuera de la celda
+
+Cambie el dispositivo que cambie, **la pantalla y el modo de operar siguen siendo los mismos en planta**. Nombres y signos de ejes, límites de movimiento y cuanto difiera según el modelo lo absorbe el producto. Un tipo que no esté en la lista se conecta mediante la integración de uso general.
 
 ---
 
@@ -111,30 +124,34 @@ Cuando cambia un dispositivo, **la pantalla y los pasos que ve la planta siguen 
 
 - **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos guiados por trayectoria
 - **Medición e inspección** — llevar un escáner 3D y desplazarse a poses de medición
+- **Medición de piezas grandes** — un robot móvil lleva el cabezal de medición junto a objetos difíciles de mover, como palas o alas, y los mide por tramos
 - **Logística y manipulación** — pick and place, embalaje, etiquetado, transporte
 - **Alta variedad y bajo volumen** — producción donde la pieza cambia a menudo y las trayectorias se generan de nuevo con frecuencia
 
 El beneficio es mayor donde tanto las trayectorias como los requisitos cambian con frecuencia.
 
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Campos de aplicación — medición de una pieza grande, trayectorias de desbarbado y pulido, una celda pequeña de dos máquinas y un robot, cuatro robots de fabricantes distintos." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Para quien fabrica máquinas
 
-Una celda se monta rápido y, si algo cambia, se corrige rápido.
+De los módulos a la máquina, y de las máquinas a la celda. Quedarse en una sola máquina es una solución completa.
 
-- **Los módulos se reúnen en una celda** — se eligen el tipo de dispositivo y la cantidad, se montan en una celda, se escribe la secuencia y se verifica al momento.
-- **Los cambios se atienden rápido** — cuando cambia un requisito, se corrige la secuencia y la siguiente ejecución lo recoge.
-- **El software de operación no se vuelve a escribir** — pantallas, creación de secuencias, simulación y operación ya están disponibles.
+- **Los módulos forman una máquina, y las máquinas una celda** — reúna módulos como el brazo robótico, los ejes, la pinza y los sensores en una máquina, y luego las máquinas en una celda. La secuencia se verifica al instante máquina por máquina.
+- **Quedarse en una sola máquina está bien** — registre los módulos y dispondrá de la pantalla de mando, el editor de secuencias y la vista 3D. Lo mismo vale si fabrica y entrega una única máquina.
+- **Sin volver a desarrollar el software de operación** — pantallas, edición de secuencias, simulación y operación ya están. Desaparece el desarrollo desde cero para cada máquina.
+- **Responda rápido a los cambios** — si cambia un requisito del cliente, edite la secuencia y la siguiente ejecución lo recoge. Los cambios tras la entrega funcionan igual.
 
 ---
 
 ## Cómo se implanta
 
 - **Se abre en el navegador** — en el PC de planta no se instala nada. Con solo la dirección, la misma pantalla está disponible desde la oficina.
-- **Se ejecuta en un servidor de la fábrica** — el producto corre en un servidor dentro de la fábrica. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
-- **Se empieza por una celda** — un robot y un equipo de medición ya forman una celda. Al añadir un dispositivo, aparece junto a los demás.
+- **Se ejecuta dentro de la fábrica** — el producto corre dentro de la fábrica. Las mediciones y los registros no salen de ella. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
+- **Se empieza por una sola máquina** — basta con registrar un robot para construir una trayectoria y ejecutarla. Al añadir dispositivos, forman una celda en la misma pantalla.
 
-Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
+Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. En las celdas de medición también montamos la celda. Una vez iniciada la operación, las secuencias se modifican in situ sea cual sea el tipo de celda. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
 
 ---
 

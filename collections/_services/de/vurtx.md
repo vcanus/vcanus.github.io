@@ -1,7 +1,7 @@
 ---
 lang: de
 title: "VURT-X"
-description: "VCANUS Plattform für den Fertigungszellenbetrieb"
+description: "VCANUS Plattform zur integrierten Steuerung von Fertigungszellen"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Plattform für den Fertigungszellenbetrieb"
+  sub_heading: "Plattform zur integrierten Steuerung von Fertigungszellen"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,13 +33,15 @@ hero:
         outline: false
         style: "primary"
 ---
-## VURT-X — Plattform für den Fertigungszellenbetrieb
+## VURT-X — Plattform zur integrierten Steuerung von Fertigungszellen
 
-**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **aufgebaut und an derselben Stelle betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
+**VURT-X** steuert Roboter, Messgeräte und Bewegungsachsen unmittelbar aus einem 3D-Bildschirm. **Ein einzelner Roboter genügt** — Bahn aufbauen, ausführen, Pose und Zustand am Bildschirm verfolgen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle, deren Reihenfolge und Bedingungen gemeinsam verwaltet werden.
+
+Sie wechseln nicht mehr zwischen einem eigenen Programm je Gerät. Sequenz schreiben, in der Simulation prüfen und vom selben Bildschirm ausführen.
 
 Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -72,11 +74,13 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
-<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X je nach Geräteart übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X Bedienfeld — die Pose wird über Gelenkwinkel oder XYZ-Koordinaten gesetzt." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Durchgehende Bahnbewegung** — mehrere Bewegungen lassen sich zu einer Bahn bündeln und ohne Halt zwischen den Punkten fahren. Gebraucht wird das auf Abschnitten, die einer Bahn gleichmäßig folgen müssen. Der unterstützte Umfang hängt vom Robotermodell ab.
 
 Eine Bearbeitungs- oder Messmaschine mit eigenem Programm lässt dieses als einen Sequenzschritt rufen, und Spanner und Vorrichtungen ohne Steuerung fahren direkt über VURT-X. Alle drei kommen in einer Zelle zusammen vor.
+
+<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X bei Modulen und bei Maschinen übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 ---
 
@@ -92,18 +96,27 @@ Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbun
 
 Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messen oder zu bearbeiten, ohne die Linie anzuhalten.
 
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Eine Sequenz mit drei Abschnitten — Ausschleusen, Messen und Entgraten." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
-## Geräte, aus denen eine Zelle besteht
+## Module und Maschinen
 
-- **Knickarmroboter** — fahren einer Bahn folgend in Bearbeitungs-, Mess- und Handhabungsstellungen
-- **Transportroboter** — bringen Teile in die Zelle und aus ihr heraus
-- **3D-Messgeräte und Scanner** — halten eine Messstellung und senden die Messwerte weiter
-- **Laser- und Bearbeitungsanlagen** — das eigene Programm der Steuerung wird als ein Sequenzschritt aufgerufen
-- **Tische und Rundachsen** — ändern die Lage des Teils
-- **Kameras und Sensoren** — kommen für Ausrichtung und Zustandsprüfung hinzu
+**Module** — VURT-X sendet Posen und Signale unmittelbar an sie. Zusammengeführt ergeben sie eine Maschine.
 
-Wechselt ein Gerät, **bleiben Bildschirm und Bedienschritte für die Fertigung dieselben**. Was sich zwischen Fabrikaten unterscheidet — Achsbenennung, Vorzeichen, Bewegungsgrenzen — nimmt das Produkt auf. Eine Geräteart, die nicht auf der Liste steht, wird über die generische Anbindung angeschlossen.
+- **Knickarmroboter** — folgen einer Bahn durch Bearbeitungs-, Mess- und Handhabungsposen
+- **Achsen und Drehtische** — verändern die Lage des Werkstücks
+- **Greifer und Werkzeuge** — nehmen das Werkstück auf und legen es ab
+- **Spanner und Vorrichtungen** — halten und lösen auf ein Signal
+- **Kameras und Sensoren** — begleitend für Ausrichtung und Zustand
+
+**Maschinen** — sie haben eine eigene Steuerung und ein eigenes Programm, das als ein Schritt der Sequenz aufgerufen wird.
+
+- **Laser- und Bearbeitungsanlagen** — das Programm der Steuerung wird aufgerufen
+- **3D-Messgeräte und Scanner** — nehmen die Messpose ein und senden die Werte
+- **Transportroboter** — bringen das Werkstück in die Zelle und aus ihr heraus
+
+Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigung dieselben**. Achsnamen und Vorzeichen, Bewegungsgrenzen und was sonst je Typ abweicht, nimmt das Produkt auf. Eine Art, die nicht aufgeführt ist, wird über die allgemeine Anbindung verbunden.
 
 ---
 
@@ -111,30 +124,34 @@ Wechselt ein Gerät, **bleiben Bildschirm und Bedienschritte für die Fertigung 
 
 - **Bearbeiten und Nachbearbeiten** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
 - **Messen und Prüfen** — mit einem 3D-Scanner in Messstellungen fahren
+- **Messen großer Bauteile** — ein mobiler Roboter bringt den Messkopf zu Objekten, die sich kaum bewegen lassen, etwa Blättern oder Flügeln, und misst sie abschnittsweise
 - **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transportieren
 - **Hohe Variantenzahl, kleine Losgrößen** — Fertigung, in der das Teil oft wechselt und Bahnen oft neu erzeugt werden
 
 Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
 
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Anwendungsfelder — Messen eines großen Bauteils, Entgrat- und Polierbahnen, eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter, vier Roboter verschiedener Hersteller." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Für den Maschinenbau
 
-Eine Zelle wird schnell aufgebaut, und ändert sich etwas, wird sie schnell angepasst.
+Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine zu bleiben ist eine vollwertige Lösung.
 
-- **Module werden zu einer Zelle zusammengeführt** — Geräteart und Stückzahl wählen, zu einer Zelle zusammenstellen, die Sequenz schreiben und sofort prüfen.
-- **Änderungen werden schnell beantwortet** — ändert sich eine Anforderung, wird die Sequenz angepasst und der nächste Lauf übernimmt sie.
-- **Betriebssoftware wird nicht neu geschrieben** — Bildschirme, Sequenzerstellung, Simulation und Betrieb sind bereits vorhanden.
+- **Module ergeben eine Maschine, Maschinen ergeben eine Zelle** — Module wie Roboterarm, Achsen, Greifer und Sensoren werden zu einer Maschine zusammengeführt, Maschinen dann zu einer Zelle. Die Sequenz wird je Maschine sofort geprüft.
+- **Bei einer einzelnen Maschine zu bleiben ist in Ordnung** — Module eintragen, und Bedienbild, Sequenzeditor und 3D-Ansicht stehen bereit. Das gilt auch, wenn Sie nur eine einzelne Maschine bauen und liefern.
+- **Keine Bediensoftware mehr neu entwickeln** — Oberfläche, Sequenzerstellung, Simulation und Betrieb sind vorhanden. Die Entwicklung von Grund auf je Maschine entfällt.
+- **Schnell auf Änderungen reagieren** — ändert sich eine Kundenanforderung, passen Sie die Sequenz an, und der nächste Durchlauf übernimmt sie. Änderungen nach der Lieferung ebenso.
 
 ---
 
 ## Wie eingeführt wird
 
 - **Im Browser geöffnet** — auf dem Fertigungs-PC wird nichts installiert. Mit der Adresse allein steht derselbe Bildschirm auch im Büro zur Verfügung.
-- **Auf einem Server im Werk** — das Produkt läuft auf einem Server im Werk. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
-- **Beginnend mit einer Zelle** — ein Roboter und ein Messgerät ergeben bereits eine Zelle. Kommt ein Gerät hinzu, erscheint es daneben.
+- **Läuft im Werk** — das Produkt läuft im Werk. Messwerte und Aufzeichnungen verlassen es nicht. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
+- **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
-Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
+Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Messzellen bauen wir auch selbst auf. Nach Betriebsbeginn werden Sequenzen unabhängig vom Zellentyp vor Ort angepasst. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
 
 ---
 
