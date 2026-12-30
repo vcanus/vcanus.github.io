@@ -124,16 +124,13 @@ Cambie el dispositivo que cambie, **la pantalla y el modo de operar siguen siend
 
 - **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos guiados por trayectoria
 - **Medición e inspección** — llevar un escáner 3D y desplazarse a poses de medición
+- **Medición de piezas grandes** — un robot móvil lleva el cabezal de medición junto a objetos difíciles de mover, como palas o alas, y los mide por tramos
 - **Logística y manipulación** — pick and place, embalaje, etiquetado, transporte
 - **Alta variedad y bajo volumen** — producción donde la pieza cambia a menudo y las trayectorias se generan de nuevo con frecuencia
 
 El beneficio es mayor donde tanto las trayectorias como los requisitos cambian con frecuencia.
 
-<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Campos de aplicación — trayectorias de desbarbado y pulido, medición, una celda pequeña de dos máquinas y un robot, cuatro robots de fabricantes distintos." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
-
-**Las piezas grandes que cuesta mover se quedan donde están.** En objetos largos y pesados como palas o alas, un cabezal de medición va sobre un robot móvil que se desplaza junto a la pieza y la mide por tramos. Las posiciones de parada y las poses de medición se comprueban en 3D.
-
-<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="Un robot móvil con cabezal de medición mide una pala eólica por tramos, en la vista 3D" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Campos de aplicación — medición de una pieza grande, trayectorias de desbarbado y pulido, una celda pequeña de dos máquinas y un robot, cuatro robots de fabricantes distintos." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 

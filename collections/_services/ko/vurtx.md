@@ -124,16 +124,13 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 
 - **가공 · 후처리** — 디버링 · 연마 · 도포처럼 경로를 따라가는 작업
 - **측정 · 검사** — 3D 스캐너를 장착하고 측정 자세로 이동하는 작업
+- **대형 부품 측정** — 블레이드나 날개처럼 옮기기 어려운 대상 옆으로 이동 로봇이 측정기를 싣고 가 구간을 나눠 측정하는 작업
 - **물류 · 핸들링** — 픽앤플레이스 · 포장 · 라벨링 · 운반
 - **다품종 소량** — 품종이 자주 바뀌어 경로를 자주 새로 생성하는 생산
 
 경로도 요구사항도 자주 바뀌는 현장에서 효과가 큽니다.
 
-<img src="/assets/images/gen/services/vurtx-applications.webp" alt="적용 분야 — 디버링 · 연마 경로, 측정, 가공기 2대와 로봇 1대의 작은 셀, 제조사가 다른 로봇 네 대." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
-
-**옮기기 어려운 대형 부품은 측정기가 찾아갑니다.** 블레이드나 날개처럼 길고 무거운 대상은 옮기는 대신, 이동 로봇에 측정기를 실어 대상 옆으로 이동하며 구간을 나눠 측정합니다. 정차 위치와 측정 자세를 3D에서 확인합니다.
-
-<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="풍력 블레이드 옆에서 측정기를 실은 이동 로봇이 구간을 나눠 측정하는 3D 화면" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="적용 분야 — 대형 부품 측정, 디버링 · 연마 경로, 가공기 2대와 로봇 1대의 작은 셀, 제조사가 다른 로봇 네 대." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 

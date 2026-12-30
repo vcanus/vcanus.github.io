@@ -124,16 +124,13 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 
 - **加工・後処理** — バリ取り・研磨・塗布のように経路をたどる作業
 - **測定・検査** — 3D スキャナを搭載し、測定姿勢へ移動する作業
+- **大型部品の測定** — ブレードや翼のように運びにくい対象の横へ、移動ロボットが測定器を載せて向かい、区間ごとに測定する作業
 - **物流・ハンドリング** — ピックアンドプレース・梱包・ラベリング・搬送
 - **多品種少量** — 品種が頻繁に変わり、経路を何度も生成し直す生産
 
 経路も要求仕様も頻繁に変わる現場で効果が大きくなります。
 
-<img src="/assets/images/gen/services/vurtx-applications.webp" alt="適用分野 — バリ取り・研磨の経路、測定、加工機 2 台とロボット 1 台の小さなセル、メーカーの異なるロボット 4 台。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
-
-**運びにくい大型部品には測定器が出向きます。** ブレードや翼のように長くて重い対象は、動かす代わりに移動ロボットに測定器を載せ、対象の横を移動しながら区間ごとに測定します。停止位置と測定姿勢は 3D で確認します。
-
-<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="風力ブレードの横で、測定器を載せた移動ロボットが区間ごとに測定する 3D 画面" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="適用分野 — 大型部品の測定、バリ取り・研磨の経路、加工機 2 台とロボット 1 台の小さなセル、メーカーの異なるロボット 4 台。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 

@@ -124,16 +124,13 @@ Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigu
 
 - **Bearbeiten und Nachbearbeiten** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
 - **Messen und Prüfen** — mit einem 3D-Scanner in Messstellungen fahren
+- **Messen großer Bauteile** — ein mobiler Roboter bringt den Messkopf zu Objekten, die sich kaum bewegen lassen, etwa Blättern oder Flügeln, und misst sie abschnittsweise
 - **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transportieren
 - **Hohe Variantenzahl, kleine Losgrößen** — Fertigung, in der das Teil oft wechselt und Bahnen oft neu erzeugt werden
 
 Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
 
-<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Anwendungsfelder — Entgrat- und Polierbahnen, Messen, eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter, vier Roboter verschiedener Hersteller." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
-
-**Große Bauteile, die sich schwer bewegen lassen, bleiben liegen.** Bei langen, schweren Objekten wie Blättern oder Flügeln fährt ein Messkopf auf einem mobilen Roboter am Bauteil entlang und misst es abschnittsweise. Halteposition und Messpose werden in 3D geprüft.
-
-<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="Ein mobiler Roboter mit Messkopf misst ein Rotorblatt abschnittsweise — 3D-Ansicht" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Anwendungsfelder — Messen eines großen Bauteils, Entgrat- und Polierbahnen, eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter, vier Roboter verschiedener Hersteller." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
