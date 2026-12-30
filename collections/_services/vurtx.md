@@ -63,6 +63,8 @@ When the part changes the path is generated again; when a new machine is develop
 - **Concurrent Branches with Join** — a section splits into branches that run on their own devices, and the sequence moves on once every branch has finished
 - **Calibrated Robot Accuracy** (option) — the origin and the reference plane are set when the cell is built, and the mechanical calibration values that differ from robot to robot are carried into the path calculation. Please ask us about the scope that applies to your cell
 
+<img src="/assets/images/gen/services/vurtx-workspace-flow.svg" alt="From registration to operation, inside one program — build the cell, write the sequence, verify in simulation, operate." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
 ---
 
 ## Where VURT-X sits in the control stack
@@ -78,6 +80,8 @@ A device that has its own controller is driven by calling that controller's unit
 ## Unit actions composed into one cycle
 
 The unit actions each machine offers are composed by order and condition. Rotating, picking, clamping, opening a door, calling a machining program, moving into a measurement pose and scanning all sit **inside one sequence**. The way they are composed stays the same across makes.
+
+<img src="/assets/images/gen/services/vurtx-unit-actions.svg" alt="Unit actions composed into one cycle — how each machine's unit actions meet one sequence." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 - **One cycle for a combined process** — machining, measurement and handling steps go in together. Work of different kinds is not built separately.
 - **I/O works the same way** — a clamp, chuck or fixture driven over PLC signals goes in as a single signal-write step; the sequence waits for the confirming signal before moving on, with a wait limit set alongside it.

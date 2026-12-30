@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 436" role="img" aria-label="Einzelbewegungen zu einem Zyklus verbunden" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>Einzelbewegungen zu einem Zyklus verbunden</title><rect width="1100" height="436" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Einzelbewegungen zu einem Zyklus verbunden</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#475569">Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbunden</text>
+<rect x="40" y="80" width="1020" height="74" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="64" y="108" font-size="14" font-weight="700" fill="#0b1f3b">VURT-X  —  eine Sequenz führt Reihenfolge, Bedingungen und Verzweigung</text>
+<text x="64" y="135" font-size="12" fill="#475569">Drehen  →  Greifen  →  Spannen  →  Tür öffnen  →  Bearbeitungsprogramm  →  Tür schließen  →  Ablegen  →  Messstellung  →  Scannen  →  Ergebnis senden</text>
+<path d="M 135.6 160 L 135.6 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 131.6 177 L 135.6 183 L 139.6 177 Z" fill="#1f6feb"/>
+<rect x="40.0" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="135.6" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">Bearbeitungsanlage</text>
+<rect x="40.0" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="48.0" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="256" text-anchor="middle" font-size="12" fill="#0f172a">Tür öffnen</text>
+<rect x="48.0" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="290" text-anchor="middle" font-size="12" fill="#0f172a">Programm aufrufen</text>
+<rect x="48.0" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="324" text-anchor="middle" font-size="12" fill="#0f172a">Tür schließen</text>
+<path d="M 342.79999999999995 160 L 342.79999999999995 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 338.79999999999995 177 L 342.79999999999995 183 L 346.79999999999995 177 Z" fill="#1f6feb"/>
+<rect x="247.2" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="342.79999999999995" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">Knickarmroboter</text>
+<rect x="247.2" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="255.2" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="256" text-anchor="middle" font-size="12" fill="#0f172a">Greifen</text>
+<rect x="255.2" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="290" text-anchor="middle" font-size="12" fill="#0f172a">Bahn fahren</text>
+<rect x="255.2" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="324" text-anchor="middle" font-size="12" fill="#0f172a">Ablegen</text>
+<path d="M 550.0 160 L 550.0 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 546.0 177 L 550.0 183 L 554.0 177 Z" fill="#1f6feb"/>
+<rect x="454.4" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">3D-Messgerät · Kamera</text>
+<rect x="454.4" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="462.4" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="256" text-anchor="middle" font-size="12" fill="#0f172a">Messstellung</text>
+<rect x="462.4" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="290" text-anchor="middle" font-size="12" fill="#0f172a">Scannen · Aufnahme</text>
+<rect x="462.4" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="324" text-anchor="middle" font-size="12" fill="#0f172a">Ergebnis senden</text>
+<path d="M 757.1999999999999 160 L 757.1999999999999 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 753.1999999999999 177 L 757.1999999999999 183 L 761.1999999999999 177 Z" fill="#1f6feb"/>
+<rect x="661.5999999999999" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="757.1999999999999" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">Tisch</text>
+<rect x="661.5999999999999" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="669.5999999999999" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="256" text-anchor="middle" font-size="12" fill="#0f172a">Drehen</text>
+<rect x="669.5999999999999" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="290" text-anchor="middle" font-size="12" fill="#0f172a">Referenz</text>
+<rect x="669.5999999999999" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="324" text-anchor="middle" font-size="12" fill="#0f172a">Stopp</text>
+<path d="M 964.4 160 L 964.4 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 960.4 177 L 964.4 183 L 968.4 177 Z" fill="#1f6feb"/>
+<rect x="868.8" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="964.4" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">Spanner · Vorrichtung</text>
+<rect x="868.8" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="876.8" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="256" text-anchor="middle" font-size="12" fill="#0f172a">Signal schreiben</text>
+<rect x="876.8" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="290" text-anchor="middle" font-size="12" fill="#0f172a">Rückmeldung</text>
+<rect x="876.8" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="324" text-anchor="middle" font-size="12" fill="#0f172a">Impulsausgabe</text>
+<rect x="40" y="356" width="1020" height="46" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550" y="384" text-anchor="middle" font-size="12.5" fill="#94a3b8">Maschinensteuerung  —  Einzelbewegung · Echtzeitinterpolation · Verriegelung · Sicherheit bleiben, wo sie sind.</text>
+</svg>

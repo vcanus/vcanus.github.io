@@ -64,6 +64,8 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 - **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige auf eigenen Geräten, und erst wenn jeder Zweig fertig ist, geht es weiter
 - **Kalibrierte Robotergenauigkeit** (Option) — Nullpunkt und Bezugsebene werden beim Aufbau der Zelle gesetzt, und die von Roboter zu Roboter verschiedenen mechanischen Kalibrierwerte gehen in die Bahnberechnung ein. Zum Umfang für Ihre Zelle sprechen Sie uns bitte an
 
+<img src="/assets/images/gen/de/services/vurtx-workspace-flow.svg" alt="Von der Anlage bis zum Betrieb, in einem Programm — Zelle aufbauen, Sequenz schreiben, in Simulation prüfen, betreiben." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
 ---
 
 ## Wo VURT-X in der Steuerungsebene steht
@@ -79,6 +81,8 @@ Ein Gerät mit eigener Steuerung wird gefahren, indem deren Einzelbewegungen als
 ## Einzelbewegungen zu einem Zyklus verbunden
 
 Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbunden. Drehen, Greifen, Spannen, Tür öffnen, ein Bearbeitungsprogramm aufrufen, in Messstellung fahren und scannen liegen **in einer Sequenz**. Die Art des Kombinierens bleibt über Fabrikate hinweg gleich.
+
+<img src="/assets/images/gen/de/services/vurtx-unit-actions.svg" alt="Einzelbewegungen zu einem Zyklus verbunden — wie die Einzelbewegungen jeder Maschine in eine Sequenz kommen." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 - **Ein Zyklus für einen kombinierten Prozess** — Schritte für Bearbeiten, Messen und Handhaben gehen gemeinsam hinein. Arbeiten verschiedener Art werden nicht getrennt aufgebaut.
 - **E/A-Aktionen ebenso** — eine über SPS-Signale geführte Spannvorrichtung, ein Futter oder eine Vorrichtung geht als ein Schritt „Signal schreiben" hinein; die Sequenz wartet auf das Rückmeldesignal und setzt erst dann fort, mit einer Wartegrenze daneben.

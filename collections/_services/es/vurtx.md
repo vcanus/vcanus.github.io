@@ -64,6 +64,8 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 - **Ramas simultáneas con reunión** — un tramo se divide en ramas que corren en sus propios dispositivos, y la secuencia avanza cuando todas han terminado
 - **Precisión de robot calibrada** (opción) — el origen y el plano de referencia se fijan al montar la celda, y los valores de calibración mecánica, distintos en cada robot, entran en el cálculo de la trayectoria. Consúltenos el alcance que aplica a su celda
 
+<img src="/assets/images/gen/es/services/vurtx-workspace-flow.svg" alt="Del registro a la operación, en un mismo programa — montar la celda, escribir la secuencia, verificar en simulación, operar." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
 ---
 
 ## Dónde se sitúa VURT-X en el control
@@ -79,6 +81,8 @@ Un dispositivo con controlador propio se gobierna llamando a sus movimientos uni
 ## Acciones unitarias combinadas en un ciclo
 
 Las acciones unitarias que ofrece cada máquina se combinan por orden y condición. Girar, tomar la pieza, amarrar, abrir la puerta, llamar a un programa de mecanizado, ir a la pose de medición y escanear quedan **dentro de una sola secuencia**. La forma de combinarlas no cambia entre fabricantes.
+
+<img src="/assets/images/gen/es/services/vurtx-unit-actions.svg" alt="Acciones unitarias combinadas en un ciclo — cómo las acciones unitarias de cada máquina entran en una secuencia." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
 - **Un ciclo para un proceso combinado** — los pasos de mecanizado, medición y manipulación entran juntos. Trabajos de distinta naturaleza no se montan por separado.
 - **Las acciones de E/S, igual** — un amarre, un plato o un utillaje gobernado por señales de PLC entra como un paso de escritura de señal; la secuencia espera la señal de confirmación antes de seguir, con un límite de espera fijado al lado.
