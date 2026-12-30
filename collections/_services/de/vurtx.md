@@ -141,7 +141,7 @@ Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine 
 ## Wie eingeführt wird
 
 - **Im Browser geöffnet** — auf dem Fertigungs-PC wird nichts installiert. Mit der Adresse allein steht derselbe Bildschirm auch im Büro zur Verfügung.
-- **Auf einem Server im Werk** — das Produkt läuft auf einem Server im Werk. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
+- **Läuft im Werk** — das Produkt läuft im Werk. Messwerte und Aufzeichnungen verlassen es nicht. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
 - **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
 Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.

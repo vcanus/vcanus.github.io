@@ -140,7 +140,7 @@ From modules to a machine, from machines to a cell. Stopping at one machine is a
 ## How it is deployed
 
 - **Opened in a browser** — nothing is installed on the floor PC. With the address alone the same screen is available from the office.
-- **Run on a server inside the plant** — the product runs on a server inside the plant. Devices can each be assigned an owner, and roles come in four levels.
+- **Runs inside the plant** — the product runs inside the plant. Measurements and records do not leave it. Devices can each be assigned an owner, and roles come in four levels.
 - **Starting from a single machine** — register one robot and you can already build a path and run it. Add devices and they join one cell on the same screen.
 
 We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.

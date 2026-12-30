@@ -141,7 +141,7 @@ De los módulos a la máquina, y de las máquinas a la celda. Quedarse en una so
 ## Cómo se implanta
 
 - **Se abre en el navegador** — en el PC de planta no se instala nada. Con solo la dirección, la misma pantalla está disponible desde la oficina.
-- **Se ejecuta en un servidor de la fábrica** — el producto corre en un servidor dentro de la fábrica. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
+- **Se ejecuta dentro de la fábrica** — el producto corre dentro de la fábrica. Las mediciones y los registros no salen de ella. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
 - **Se empieza por una sola máquina** — basta con registrar un robot para construir una trayectoria y ejecutarla. Al añadir dispositivos, forman una celda en la misma pantalla.
 
 Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
