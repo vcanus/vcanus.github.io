@@ -35,7 +35,9 @@ hero:
 ---
 ## VURT-X — Plattform zur integrierten Steuerung von Fertigungszellen
 
-**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **aufgebaut und an derselben Stelle betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
+**VURT-X** steuert Roboter, Messgeräte und Bewegungsachsen unmittelbar aus einem 3D-Bildschirm. **Ein einzelner Roboter genügt** — Bahn aufbauen, ausführen, Pose und Zustand am Bildschirm verfolgen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle, deren Reihenfolge und Bedingungen gemeinsam verwaltet werden.
+
+Sie wechseln nicht mehr zwischen einem eigenen Programm je Gerät. Sequenz schreiben, in der Simulation prüfen und vom selben Bildschirm ausführen.
 
 Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
@@ -120,11 +122,12 @@ Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ände
 
 ## Für den Maschinenbau
 
-Eine Zelle wird schnell aufgebaut, und ändert sich etwas, wird sie schnell angepasst.
+Für eine einzelne Maschine ebenso wie für eine Zelle aus mehreren.
 
-- **Module werden zu einer Zelle zusammengeführt** — Geräteart und Stückzahl wählen, zu einer Zelle zusammenstellen, die Sequenz schreiben und sofort prüfen.
-- **Änderungen werden schnell beantwortet** — ändert sich eine Anforderung, wird die Sequenz angepasst und der nächste Lauf übernimmt sie.
-- **Betriebssoftware wird nicht neu geschrieben** — Bildschirme, Sequenzerstellung, Simulation und Betrieb sind bereits vorhanden.
+- **Eine Bedienoberfläche für eine einzelne Maschine** — Roboter, Achsen und Signale eintragen, und Bedienbild, Sequenzeditor und 3D-Ansicht stehen bereit. Das gilt auch, wenn Sie nur eine einzelne Maschine bauen und liefern.
+- **Keine Bediensoftware mehr neu entwickeln** — Oberfläche, Sequenzerstellung, Simulation und Betrieb sind vorhanden. Die Entwicklung von Grund auf je Maschine entfällt.
+- **Schnell auf Änderungen reagieren** — ändert sich eine Kundenanforderung, passen Sie die Sequenz an, und der nächste Durchlauf übernimmt sie. Änderungen nach der Lieferung ebenso.
+- **Dieselbe Oberfläche, wenn Maschinen zusammenkommen** — kommen Geräte hinzu, bilden sie eine Zelle, deren Reihenfolge und Bedingungen gemeinsam verwaltet werden. So lässt sich der Umfang auf Zellenlieferungen erweitern.
 
 ---
 
@@ -132,7 +135,7 @@ Eine Zelle wird schnell aufgebaut, und ändert sich etwas, wird sie schnell ange
 
 - **Im Browser geöffnet** — auf dem Fertigungs-PC wird nichts installiert. Mit der Adresse allein steht derselbe Bildschirm auch im Büro zur Verfügung.
 - **Auf einem Server im Werk** — das Produkt läuft auf einem Server im Werk. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
-- **Beginnend mit einer Zelle** — ein Roboter und ein Messgerät ergeben bereits eine Zelle. Kommt ein Gerät hinzu, erscheint es daneben.
+- **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
 Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
 

@@ -34,7 +34,9 @@ hero:
 ---
 ## VURT-X — Integrated Manufacturing Cell Control Platform
 
-**VURT-X** brings robots, metrology devices, motion stages and controllers together on one screen, so that a cell is **assembled and then operated in the same place**. Instead of moving between a separate program for each device, you build the cell in 3D, write the sequence, verify it in simulation and run it from the same screen.
+**VURT-X** controls robots, metrology devices and motion stages directly, from a 3D screen. **One robot is enough to start** — build the path, run it, and follow the pose and state on screen. As devices are added they join one cell on the same screen, with order and conditions managed together.
+
+You no longer move between a separate program for each device. Write the sequence, verify it in simulation and run it from the same screen.
 
 Machining, measurement and handling fit into a single cycle.
 
@@ -119,11 +121,12 @@ The gain is largest where both the paths and the requirements keep changing.
 
 ## For machine builders
 
-A cell is assembled quickly, and when something changes it is revised quickly.
+It works on a single machine as readily as on a cell of several.
 
-- **Modules are gathered into a cell** — pick the kinds of device and how many, assemble them into one cell, write the sequence and verify it right away.
-- **Changes are answered quickly** — when a requirement changes, the sequence is revised and the next run reflects it.
-- **Operating software is not written again** — screens, sequence authoring, simulation and operation are already in place.
+- **Put an operating screen on a single machine** — register the robot, the axes and the signals, and the jog screen, the sequence editor and the 3D view are there. The same holds when you build and deliver just one machine.
+- **No operating software to write again** — screens, sequence editing, simulation and operation are already in place. Writing one from scratch for each machine goes away.
+- **Respond to changes quickly** — when a customer requirement changes, edit the sequence and the next run reflects it. Changes after delivery work the same way.
+- **The same screen when machines are combined** — add devices and they join one cell, with order and conditions managed together. You can extend into cell-level delivery.
 
 ---
 
@@ -131,7 +134,7 @@ A cell is assembled quickly, and when something changes it is revised quickly.
 
 - **Opened in a browser** — nothing is installed on the floor PC. With the address alone the same screen is available from the office.
 - **Run on a server inside the plant** — the product runs on a server inside the plant. Devices can each be assigned an owner, and roles come in four levels.
-- **Starting from a single cell** — one robot and one metrology device already make a cell. Add a device and it appears alongside.
+- **Starting from a single machine** — register one robot and you can already build a path and run it. Add devices and they join one cell on the same screen.
 
 We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.
 

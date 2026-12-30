@@ -35,7 +35,9 @@ hero:
 ---
 ## VURT-X — Plataforma de control integrado de celdas de fabricación
 
-**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **monta y se opera en el mismo sitio**. En lugar de ir de un programa a otro para cada dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde esa misma pantalla.
+**VURT-X** controla robots, equipos de medición y ejes de movimiento directamente desde una pantalla 3D. **Basta con un solo robot** — construya la trayectoria, ejecútela y siga la pose y el estado en pantalla. A medida que se añaden dispositivos, forman una celda en la misma pantalla, con el orden y las condiciones gestionados en conjunto.
+
+Ya no hace falta ir de un programa a otro para cada dispositivo. Escriba la secuencia, verifíquela en simulación y ejecútela desde esa misma pantalla.
 
 Mecanizado, medición y manipulación caben en un solo ciclo.
 
@@ -120,11 +122,12 @@ El beneficio es mayor donde tanto las trayectorias como los requisitos cambian c
 
 ## Para quien fabrica máquinas
 
-Una celda se monta rápido y, si algo cambia, se corrige rápido.
+Sirve para una sola máquina igual que para una celda de varias.
 
-- **Los módulos se reúnen en una celda** — se eligen el tipo de dispositivo y la cantidad, se montan en una celda, se escribe la secuencia y se verifica al momento.
-- **Los cambios se atienden rápido** — cuando cambia un requisito, se corrige la secuencia y la siguiente ejecución lo recoge.
-- **El software de operación no se vuelve a escribir** — pantallas, creación de secuencias, simulación y operación ya están disponibles.
+- **Una pantalla de operación para una sola máquina** — registre el robot, los ejes y las señales, y dispondrá de la pantalla de mando, el editor de secuencias y la vista 3D. Lo mismo vale si fabrica y entrega una única máquina.
+- **Sin volver a desarrollar el software de operación** — pantallas, edición de secuencias, simulación y operación ya están. Desaparece el desarrollo desde cero para cada máquina.
+- **Responda rápido a los cambios** — si cambia un requisito del cliente, edite la secuencia y la siguiente ejecución lo recoge. Los cambios tras la entrega funcionan igual.
+- **La misma pantalla al combinar máquinas** — al añadir dispositivos forman una celda y su orden y condiciones se gestionan en conjunto. Puede ampliar el alcance a la entrega por celdas.
 
 ---
 
@@ -132,7 +135,7 @@ Una celda se monta rápido y, si algo cambia, se corrige rápido.
 
 - **Se abre en el navegador** — en el PC de planta no se instala nada. Con solo la dirección, la misma pantalla está disponible desde la oficina.
 - **Se ejecuta en un servidor de la fábrica** — el producto corre en un servidor dentro de la fábrica. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
-- **Se empieza por una celda** — un robot y un equipo de medición ya forman una celda. Al añadir un dispositivo, aparece junto a los demás.
+- **Se empieza por una sola máquina** — basta con registrar un robot para construir una trayectoria y ejecutarla. Al añadir dispositivos, forman una celda en la misma pantalla.
 
 Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
 
