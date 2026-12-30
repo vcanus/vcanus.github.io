@@ -1,4 +1,11 @@
-# Serena MCP Server 설치 가이드 (Ubuntu)
+---
+layout: post
+title: "Serena MCP Server 설치 가이드 (Ubuntu)"
+date: 2026-04-15T00:00:00Z
+authors: ["SG Lee"]
+categories: ["Development"]
+description: "Ubuntu 에서 uv 로 Serena MCP 서버를 설치하고 Claude Code CLI 에 등록하는 방법"
+---
 
 ## 사전 요구사항
 
