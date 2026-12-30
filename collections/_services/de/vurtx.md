@@ -96,16 +96,23 @@ Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messe
 
 ---
 
-## Geräte, aus denen eine Zelle besteht
+## Module und Maschinen
 
-- **Knickarmroboter** — fahren einer Bahn folgend in Bearbeitungs-, Mess- und Handhabungsstellungen
-- **Transportroboter** — bringen Teile in die Zelle und aus ihr heraus
-- **3D-Messgeräte und Scanner** — halten eine Messstellung und senden die Messwerte weiter
-- **Laser- und Bearbeitungsanlagen** — das eigene Programm der Steuerung wird als ein Sequenzschritt aufgerufen
-- **Tische und Rundachsen** — ändern die Lage des Teils
-- **Kameras und Sensoren** — kommen für Ausrichtung und Zustandsprüfung hinzu
+**Module** — VURT-X sendet Posen und Signale unmittelbar an sie. Zusammengeführt ergeben sie eine Maschine.
 
-Wechselt ein Gerät, **bleiben Bildschirm und Bedienschritte für die Fertigung dieselben**. Was sich zwischen Fabrikaten unterscheidet — Achsbenennung, Vorzeichen, Bewegungsgrenzen — nimmt das Produkt auf. Eine Geräteart, die nicht auf der Liste steht, wird über die generische Anbindung angeschlossen.
+- **Knickarmroboter** — folgen einer Bahn durch Bearbeitungs-, Mess- und Handhabungsposen
+- **Achsen und Drehtische** — verändern die Lage des Werkstücks
+- **Greifer und Werkzeuge** — nehmen das Werkstück auf und legen es ab
+- **Spanner und Vorrichtungen** — halten und lösen auf ein Signal
+- **Kameras und Sensoren** — begleitend für Ausrichtung und Zustand
+
+**Maschinen** — sie haben eine eigene Steuerung und ein eigenes Programm, das als ein Schritt der Sequenz aufgerufen wird.
+
+- **Laser- und Bearbeitungsanlagen** — das Programm der Steuerung wird aufgerufen
+- **3D-Messgeräte und Scanner** — nehmen die Messpose ein und senden die Werte
+- **Transportroboter** — bringen das Werkstück in die Zelle und aus ihr heraus
+
+Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigung dieselben**. Achsnamen und Vorzeichen, Bewegungsgrenzen und was sonst je Typ abweicht, nimmt das Produkt auf. Eine Art, die nicht aufgeführt ist, wird über die allgemeine Anbindung verbunden.
 
 ---
 

@@ -14,7 +14,7 @@
 <text x="330" y="246" font-size="14" fill="#334155">インターロック・安全</text>
 <text x="1028" y="238" text-anchor="end" font-size="12.5" fill="#94a3b8">そのまま</text>
 <rect x="40.0" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
-<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">ロボット・モーション装置</text>
+<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">ロボット・モーションモジュール</text>
 <text x="60.0" y="346" font-size="12.5" fill="#334155">VURT-X が姿勢と経路を計算し、</text>
 <text x="60.0" y="367" font-size="12.5" fill="#334155">ロボット制御機器へ送ります。</text>
 <text x="60.0" y="409" font-size="12.5" fill="#334155">複数の移動を束ねて繋げられます。</text>
@@ -23,8 +23,8 @@
 <text x="405.3333333333333" y="346" font-size="12.5" fill="#334155">加工機・測定機のプログラムを</text>
 <text x="405.3333333333333" y="367" font-size="12.5" fill="#334155">シーケンス一ステップで呼び出します。</text>
 <rect x="730.6666666666666" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
-<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">制御機器がない装置</text>
+<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">制御機器がないモジュール</text>
 <text x="750.6666666666666" y="346" font-size="12.5" fill="#334155">クランプ・治具のように信号で動く</text>
-<text x="750.6666666666666" y="367" font-size="12.5" fill="#334155">装置は VURT-X が直接制御します。</text>
+<text x="750.6666666666666" y="367" font-size="12.5" fill="#334155">モジュールは VURT-X が直接制御します。</text>
 <text x="550" y="456" text-anchor="middle" font-size="12.5" fill="#94a3b8">一つのセルの中で三つの方式が併用されます。  適用中のロボットメーカー — Stäubli · KUKA · Doosan · FANUC</text>
 </svg>

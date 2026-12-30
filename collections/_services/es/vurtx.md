@@ -96,16 +96,23 @@ Contamos con la tecnología para seguir un objeto en movimiento y medirlo o meca
 
 ---
 
-## Dispositivos que forman una celda
+## Módulos y máquinas
 
-- **Robots articulados** — recorren una trayectoria hasta poses de mecanizado, medición y manipulación
-- **Robots de transporte** — llevan las piezas dentro y fuera de la celda
-- **Equipos de medición 3D y escáneres** — mantienen una pose de medición y envían los valores
-- **Láser y equipos de mecanizado** — el programa propio del controlador se llama como un paso de la secuencia
-- **Mesas y ejes giratorios** — cambian la postura de la pieza
-- **Cámaras y sensores** — acompañan en la alineación y la comprobación de estado
+**Módulos** — VURT-X les envía poses y señales directamente. Reunidos, forman una máquina.
 
-Cuando cambia un dispositivo, **la pantalla y los pasos que ve la planta siguen siendo los mismos**. Lo que difiere entre fabricantes — nombres de eje, signos, límites de movimiento — lo absorbe el producto. Un tipo de dispositivo que no esté en la lista se conecta mediante la integración genérica.
+- **Robots articulados** — recorren una trayectoria en poses de mecanizado, medición y manipulación
+- **Mesas y ejes rotativos** — cambian la pose de la pieza
+- **Pinzas y herramientas** — toman la pieza y la depositan
+- **Bridas y utillajes** — sujetan y sueltan mediante una señal
+- **Cámaras y sensores** — se usan junto a ellos para alineación y estado
+
+**Máquinas** — tienen controlador y programa propios, y se invocan como un paso de la secuencia.
+
+- **Equipos láser y de mecanizado** — se invoca el programa del controlador
+- **Equipos de medición 3D y escáneres** — adoptan la pose de medición y envían los valores
+- **Robots de transporte** — llevan la pieza dentro y fuera de la celda
+
+Cambie el dispositivo que cambie, **la pantalla y el modo de operar siguen siendo los mismos en planta**. Nombres y signos de ejes, límites de movimiento y cuanto difiera según el modelo lo absorbe el producto. Un tipo que no esté en la lista se conecta mediante la integración de uso general.
 
 ---
 

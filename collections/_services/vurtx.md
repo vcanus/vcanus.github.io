@@ -95,16 +95,23 @@ We hold the technology to follow a moving target and measure or machine it witho
 
 ---
 
-## Devices that make up a cell
+## Modules and machines
 
-- **Articulated robots** — follow a path into machining, measurement and handling poses
-- **Mobile robots** — carry parts into and out of the cell
-- **3D metrology devices and scanners** — hold a measurement pose and send the readings on
-- **Laser and machining equipment** — the controller's own program is called as a single sequence step
-- **Stages and rotary axes** — change the pose of the part
-- **Cameras and sensors** — used alongside for alignment and status checks
+**Modules** — VURT-X sends poses and signals to these directly. Gathered together, they make one machine.
 
-When a device changes, **the screen and the operating steps the floor sees stay the same**. What differs between makes — axis naming, sign conventions, motion limits — is absorbed by the product. A kind of device that is not on the list is connected through generic integration.
+- **Articulated robots** — follow a path through machining, measurement and handling poses
+- **Stages and rotary axes** — change the pose of the workpiece
+- **Grippers and tools** — pick the workpiece up and put it down
+- **Clamps and jigs** — hold and release on a signal
+- **Cameras and sensors** — used alongside for alignment and status
+
+**Machines** — these have a controller and a program of their own, called as one step in the sequence.
+
+- **Laser and machining equipment** — the controller's program is called
+- **3D metrology devices and scanners** — take the measuring pose and send the values
+- **Transport robots** — move the workpiece in and out of the cell
+
+Whatever the device, **the screen and the way it is operated stay the same on the floor**. Axis names and signs, motion limits and whatever else differs by model are absorbed by the product. A kind not on the list is connected through the general-purpose interface.
 
 ---
 
