@@ -74,6 +74,10 @@
   // Tweaks for dark mode
   html[data-bs-theme="dark"] & {
     background-color: var(--color-base-bg-2);
+    // 카드 배경이 생기는 다크에서만 글에 여백을 준다 (_card.scss 와 같은 이유)
+    .card-content {
+      padding: $card-content-padding;
+    }
     .card-icon {
       img {
         filter: invert(1);

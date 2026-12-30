@@ -48,3 +48,6 @@ $spacers:
 // Theme Variables
 $header-height: 60px !default;
 $card-border-radius: 4px !default;
+
+// 다크 테마에서 카드에 배경색이 생길 때 카드 안쪽 글에 주는 여백
+$card-content-padding: 20px !default;
