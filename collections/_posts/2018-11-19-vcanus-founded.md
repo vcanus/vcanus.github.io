@@ -5,7 +5,6 @@ date: 2018-11-19T00:00:00Z
 authors: ["SG Lee"]
 categories: ["News"]
 description: "Data into Intelligence, Intelligence into Action"
-thumbnail: "/assets/images/gen/blog/vcanus-ci-thumbnail.webp"
 image: "/assets/images/gen/blog/vcanus-ci-large.webp"
 ---
 

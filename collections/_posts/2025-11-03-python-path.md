@@ -5,7 +5,6 @@ date: 2025-11-04T00:00:00Z
 authors: ["SG Lee"]
 categories: ["Development"]
 description: "Python Path Management"
-thumbnail: "/assets/images/gen/blog/blog-5-thumbnail.webp"
 image: "/assets/images/gen/blog/blog-5-large.webp"
 ---
 

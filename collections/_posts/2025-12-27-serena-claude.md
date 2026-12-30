@@ -5,7 +5,6 @@ date: 2025-12-27T00:00:00Z
 authors: ["SG Lee"]
 categories: ["Development"]
 description: "Serena MCP 및 Claude 연동"
-thumbnail: "/assets/images/gen/blog/blog-5-thumbnail.webp"
 image: "/assets/images/gen/blog/blog-5-large.webp"
 ---
 

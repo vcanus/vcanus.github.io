@@ -130,17 +130,21 @@
   }
   // Tweaks for dark mode
   html[data-bs-theme="dark"] & {
-    // --color-base-bg 는 다크 페이지 배경과 같은 값(#0b1220)이라 카드가 배경에 묻힌다.
-    // 제품 카드(_card-service.scss)와 같은 한 단계 밝은 색을 써서 카드 경계를 드러낸다.
-    background-color: var(--color-base-bg-2);
-    // 다크에서는 카드에 배경색이 생기므로 글이 카드 경계에 붙지 않도록 여백을 준다.
-    // 라이트에서는 카드가 투명이라 패딩을 주면 썸네일·그리드와 어긋나므로 여기서만 준다.
-    .card-content {
-      padding: $card-content-padding;
-    }
+    background-color: var(--color-base-bg);
     .card-icon {
       img {
         filter: invert(1);
+      }
+    }
+    // 솔루션 카드만: --color-base-bg 는 다크 페이지 배경과 같은 값(#0b1220)이라 카드가
+    // 배경에 묻히므로, 제품 카드와 같은 한 단계 밝은 색을 써서 경계를 드러내고
+    // 글이 그 경계에 붙지 않도록 안쪽 여백을 준다. 라이트에서는 카드가 투명이라
+    // 패딩을 주면 썸네일·그리드와 어긋나므로 여기서만 준다.
+    // 게시물·팀 카드는 원래대로 둔다(사용자 결정 2026-12-30).
+    &.card-project {
+      background-color: var(--color-base-bg-2);
+      .card-content {
+        padding: $card-content-padding;
       }
     }
   }

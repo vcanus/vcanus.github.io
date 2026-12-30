@@ -5,7 +5,6 @@ date: 2025-11-29T00:00:00Z
 authors: ["SG Lee"]
 categories: ["Development"]
 description: "AutoEncode 기반 시계열데이터 이상 진단"
-thumbnail: "/assets/images/gen/blog/blog-5-thumbnail.webp"
 image: "/assets/images/gen/blog/blog-5-large.webp"
 ---
 

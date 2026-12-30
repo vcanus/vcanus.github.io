@@ -6,7 +6,6 @@ date: 2026-12-24T00:00:00Z
 authors: ["SG Lee"]
 categories: ["Product"]
 description: "구조 · 연결 · 모델 운용 · 배치 · 성능 실측 · 검증 근거"
-thumbnail: "/assets/images/gen/blog/tsloom-thumb.webp"
 image: "/assets/images/gen/blog/tsloom-hero.webp"
 ---
 
