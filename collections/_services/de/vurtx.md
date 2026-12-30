@@ -57,7 +57,7 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 ## Die sechs Kernfunktionen
 
-- **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen
+- **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen. Die Bahn wird durchgehend gefahren, ohne Halt zwischen den Punkten
 - **Echtzeit-Digitalzwilling** — nicht nur Roboter: Zustand und Ergebnisse von Anlagen, Sensoren und Kameras zeigen die Zelle in Echtzeit
 - **Integrierte Arbeitsumgebung** — 3D-Modelle einpflegen, Szene aufbauen, Sequenz schreiben, simulieren und betreiben in einem Programm
 - **Kombinierbare Einzelbewegungen** — die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung zu einer Sequenz verbunden, sodass Bearbeiten, Messen und Handhaben in denselben Zyklus fallen und die Art des Kombinierens über Fabrikate hinweg gleich bleibt
@@ -68,13 +68,15 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 ---
 
-## Wo VURT-X in der Steuerungsebene steht
+## Roboter werden direkt bewegt; die Steuerung behält ihre Aufgabe
 
-VURT-X **ersetzt die Maschinensteuerung nicht**. Einzelbewegung, Echtzeitinterpolation, Verriegelung und Sicherheit bleiben genau dort, wo sie sind.
+VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Steuerung geschickt, es entsteht also kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
-<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Wo VURT-X in der Steuerungsebene steht" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X je nach Geräteart übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-Ein Gerät mit eigener Steuerung wird gefahren, indem deren Einzelbewegungen als ein Sequenzschritt aufgerufen werden. Ein Gerät ohne eigene Steuerung steuert VURT-X direkt. Beides steht in derselben Zelle nebeneinander.
+**Durchgehende Bahnbewegung** — eine Messbahn aus ViaLoom wird ohne Halt zwischen den Punkten durchgefahren. Arbeiten, die einer Bahn gleichmäßig folgen müssen, etwa das Scannen, brauchen das.
+
+Eine Bearbeitungs- oder Messmaschine mit eigenem Programm lässt dieses als einen Sequenzschritt rufen, und Spanner und Vorrichtungen ohne Steuerung fahren direkt über VURT-X. Alle drei kommen in einer Zelle zusammen vor.
 
 ---
 

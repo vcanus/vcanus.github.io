@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 416" role="img" aria-label="Dónde se sitúa VURT-X en el control" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <title>Dónde se sitúa VURT-X en el control</title>
-  <rect width="1100" height="416" fill="#ffffff"/>
-  <text x="550" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Dónde se sitúa VURT-X en el control</text>
-  <text x="550" y="64" text-anchor="middle" font-size="13" fill="#475569">El movimiento unitario permanece en el controlador; VURT-X asume el nivel superior</text>
-  <rect x="40" y="96" width="1020" height="86" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
-  <text x="72" y="146" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
-  <text x="400" y="131" font-size="15" fill="#334155">Secuencia · condiciones · bifurcación</text>
-  <text x="400" y="156" font-size="15" fill="#334155">Medición · registro · verificación 3D</text>
-  <text x="1020" y="146" text-anchor="end" font-size="13" font-weight="700" fill="#1f6feb">Operación de la celda</text>
-  <rect x="40" y="200" width="1020" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <text x="72" y="250" font-size="21" font-weight="700" fill="#0f172a">Controlador de la máquina</text>
-  <text x="400" y="235" font-size="15" fill="#475569">Movimiento unitario · interpolación en tiempo real</text>
-  <text x="400" y="260" font-size="15" fill="#475569">Enclavamientos · seguridad</text>
-  <text x="1020" y="250" text-anchor="end" font-size="13" fill="#94a3b8">Sin cambios</text>
-  <rect x="40" y="304" width="500" height="92" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="68" y="336" font-size="15" font-weight="700" fill="#0f172a">Dispositivo con controlador propio</text>
-  <text x="68" y="360" font-size="13.5" fill="#475569">Sus movimientos unitarios se llaman</text>
-  <text x="68" y="380" font-size="13.5" fill="#475569">como un paso de la secuencia.</text>
-  <rect x="560" y="304" width="500" height="92" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="588" y="336" font-size="15" font-weight="700" fill="#0f172a">Dispositivo sin controlador</text>
-  <text x="588" y="360" font-size="13.5" fill="#475569">VURT-X lo gobierna directamente.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 486" role="img" aria-label="Los robots se mueven directamente; el controlador conserva lo suyo" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>Los robots se mueven directamente; el controlador conserva lo suyo</title><rect width="1100" height="486" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Los robots se mueven directamente; el controlador conserva lo suyo</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#334155">Lo que asume VURT-X depende del tipo de dispositivo</text>
+<rect x="40" y="80" width="1020" height="100" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="72" y="137" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
+<text x="330" y="108" font-size="14" fill="#334155">Secuencia · condiciones · bifurcación</text>
+<text x="330" y="133" font-size="14" fill="#334155">Cálculo de pose y trayectoria — cinemática inversa, cualquier marca</text>
+<text x="330" y="158" font-size="14" fill="#334155">Medición · registros · verificación 3D</text>
+<text x="1028" y="137" text-anchor="end" font-size="12.5" font-weight="700" fill="#1f6feb">Operación de la celda</text>
+<rect x="40" y="194" width="1020" height="76" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="72" y="238" font-size="19" font-weight="700" fill="#0f172a">Controlador de la máquina</text>
+<text x="330" y="222" font-size="14" fill="#334155">Interpolación en tiempo real del movimiento unitario</text>
+<text x="330" y="246" font-size="14" fill="#334155">Enclavamientos · seguridad</text>
+<text x="1028" y="238" text-anchor="end" font-size="12.5" fill="#94a3b8">Sin cambios</text>
+<rect x="40.0" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Robots y dispositivos de movimiento</text>
+<text x="60.0" y="346" font-size="12.5" fill="#334155">VURT-X calcula la pose y la trayectoria</text>
+<text x="60.0" y="367" font-size="12.5" fill="#334155">y las envía directo al controlador.</text>
+<text x="60.0" y="388" font-size="12.5" fill="#334155">Recorre la trayectoria de forma continua,</text>
+<text x="60.0" y="409" font-size="12.5" fill="#334155">sin detenerse entre puntos.</text>
+<rect x="385.3333333333333" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="405.3333333333333" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Dispositivos con programa propio</text>
+<text x="405.3333333333333" y="346" font-size="12.5" fill="#334155">Un programa de la máquina de mecanizado</text>
+<text x="405.3333333333333" y="367" font-size="12.5" fill="#334155">o medición se llama como un paso.</text>
+<rect x="730.6666666666666" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Dispositivos sin controlador</text>
+<text x="750.6666666666666" y="346" font-size="12.5" fill="#334155">Amarres y utillajes que se mueven por</text>
+<text x="750.6666666666666" y="367" font-size="12.5" fill="#334155">señal los controla VURT-X.</text>
+<text x="550" y="456" text-anchor="middle" font-size="12.5" fill="#94a3b8">Los tres conviven dentro de una misma celda.  Marcas de robot en servicio — Stäubli · KUKA · Doosan · FANUC</text>
 </svg>

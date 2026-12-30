@@ -57,7 +57,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ## Las seis funciones principales
 
-- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes
+- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Recorre la trayectoria de forma continua, sin detenerse entre puntos
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y los resultados de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — registro de modelos 3D, composición de la escena, creación de secuencias, simulación y operación en un mismo programa
 - **Acciones unitarias combinables** — las acciones unitarias que ofrece cada máquina se combinan por orden y condición en una sola secuencia, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de combinarlas no cambia entre fabricantes
@@ -68,13 +68,15 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ---
 
-## Dónde se sitúa VURT-X en el control
+## Los robots se mueven directamente; el controlador conserva lo suyo
 
-VURT-X **no sustituye al controlador de la máquina**. El movimiento unitario, la interpolación en tiempo real, los enclavamientos y la seguridad siguen justo donde están.
+VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador, así que no hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
-<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Dónde se sitúa VURT-X en el control" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X según el tipo de dispositivo" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-Un dispositivo con controlador propio se gobierna llamando a sus movimientos unitarios como un paso de la secuencia. Uno que no lo tiene lo controla VURT-X directamente. Ambos conviven dentro de la misma celda.
+**Movimiento de trayectoria continua** — una trayectoria de medición creada en ViaLoom se recorre sin detenerse entre puntos. El trabajo que debe seguir una trayectoria de forma pareja, como el escaneo, lo necesita.
+
+Una máquina de mecanizado o medición con programa propio lo invoca como un solo paso de la secuencia, y los amarres y utillajes sin controlador los acciona VURT-X. Los tres conviven dentro de una misma celda.
 
 ---
 

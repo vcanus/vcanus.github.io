@@ -1,23 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 416" role="img" aria-label="제어 층에서 VURT-X 의 자리" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-  <title>제어 층에서 VURT-X 의 자리</title>
-  <rect width="1100" height="416" fill="#ffffff"/>
-  <text x="550" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">제어 층에서 VURT-X 의 자리</text>
-  <text x="550" y="64" text-anchor="middle" font-size="13" fill="#475569">단위 동작은 장비 제어기에 그대로 두고, 그 위의 층을 VURT-X 가 맡습니다</text>
-  <rect x="40" y="96" width="1020" height="86" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
-  <text x="72" y="146" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
-  <text x="400" y="131" font-size="15" fill="#334155">순서 · 조건 · 분기</text>
-  <text x="400" y="156" font-size="15" fill="#334155">측정 · 기록 · 3D 검증</text>
-  <text x="1020" y="146" text-anchor="end" font-size="13" font-weight="700" fill="#1f6feb">통합 운영</text>
-  <rect x="40" y="200" width="1020" height="86" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
-  <text x="72" y="250" font-size="21" font-weight="700" fill="#0f172a">장비 제어기</text>
-  <text x="400" y="235" font-size="15" fill="#475569">단위 동작 · 실시간 보간</text>
-  <text x="400" y="260" font-size="15" fill="#475569">인터록 · 안전</text>
-  <text x="1020" y="250" text-anchor="end" font-size="13" fill="#94a3b8">그대로 둡니다</text>
-  <rect x="40" y="304" width="500" height="92" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="68" y="336" font-size="15" font-weight="700" fill="#0f172a">제어기를 갖춘 장치</text>
-  <text x="68" y="360" font-size="13.5" fill="#475569">그 제어기의 단위 동작을</text>
-  <text x="68" y="380" font-size="13.5" fill="#475569">시퀀스 한 스텝으로 부릅니다.</text>
-  <rect x="560" y="304" width="500" height="92" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-  <text x="588" y="336" font-size="15" font-weight="700" fill="#0f172a">제어기가 따로 없는 장치</text>
-  <text x="588" y="360" font-size="13.5" fill="#475569">VURT-X 가 직접 제어합니다.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 486" role="img" aria-label="로봇은 직접 움직이고, 제어기의 몫은 그대로 둡니다" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>로봇은 직접 움직이고, 제어기의 몫은 그대로 둡니다</title><rect width="1100" height="486" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">로봇은 직접 움직이고, 제어기의 몫은 그대로 둡니다</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#334155">장치 종류에 따라 맡는 방식이 다릅니다</text>
+<rect x="40" y="80" width="1020" height="100" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="72" y="137" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
+<text x="330" y="108" font-size="14" fill="#334155">시퀀스 · 조건 · 분기</text>
+<text x="330" y="133" font-size="14" fill="#334155">자세 · 경로 계산 — 역기구학 · 제조사 무관</text>
+<text x="330" y="158" font-size="14" fill="#334155">측정 · 기록 · 3D 검증</text>
+<text x="1028" y="137" text-anchor="end" font-size="12.5" font-weight="700" fill="#1f6feb">셀 운영 · 장치 제어</text>
+<rect x="40" y="194" width="1020" height="76" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="72" y="238" font-size="19" font-weight="700" fill="#0f172a">장비 제어기</text>
+<text x="330" y="222" font-size="14" fill="#334155">단위 동작의 실시간 보간</text>
+<text x="330" y="246" font-size="14" fill="#334155">인터록 · 안전</text>
+<text x="1028" y="238" text-anchor="end" font-size="12.5" fill="#94a3b8">그대로</text>
+<rect x="40.0" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">로봇 · 모션 장치</text>
+<text x="60.0" y="346" font-size="12.5" fill="#334155">VURT-X 가 자세와 경로를 계산해</text>
+<text x="60.0" y="367" font-size="12.5" fill="#334155">제어기에 직접 보냅니다.</text>
+<text x="60.0" y="388" font-size="12.5" fill="#334155">점과 점 사이에서 멈추지 않는</text>
+<text x="60.0" y="409" font-size="12.5" fill="#334155">연속 경로 모션을 수행합니다.</text>
+<rect x="385.3333333333333" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="405.3333333333333" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">자체 프로그램을 가진 장비</text>
+<text x="405.3333333333333" y="346" font-size="12.5" fill="#334155">가공기 · 측정기가 가진 프로그램을</text>
+<text x="405.3333333333333" y="367" font-size="12.5" fill="#334155">시퀀스 한 스텝으로 호출합니다.</text>
+<rect x="730.6666666666666" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="750.6666666666666" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">제어기가 없는 장치</text>
+<text x="750.6666666666666" y="346" font-size="12.5" fill="#334155">클램프 · 지그처럼 신호로 움직이는</text>
+<text x="750.6666666666666" y="367" font-size="12.5" fill="#334155">장치는 VURT-X 가 직접 제어합니다.</text>
+<text x="550" y="456" text-anchor="middle" font-size="12.5" fill="#94a3b8">한 셀 안에서 세 방식이 함께 쓰입니다.  적용 중인 로봇 제조사 — Stäubli · KUKA · Doosan · FANUC</text>
 </svg>
