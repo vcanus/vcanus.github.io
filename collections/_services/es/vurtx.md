@@ -35,69 +35,104 @@ hero:
 ---
 ## VURT-X — Plataforma de operación de celdas de fabricación
 
-**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **compone y después se opera en el mismo lugar**. En vez de ir de un programa a otro según el dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde la misma pantalla.
+**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **monta y se opera en el mismo sitio**. En lugar de ir de un programa a otro para cada dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde esa misma pantalla.
 
-El mecanizado, la medición y la manipulación caben en un mismo ciclo.
+Mecanizado, medición y manipulación caben en un solo ciclo.
 
-**Las seis funciones principales de VURT-X**
+---
+
+## Lo que se repite en planta
+
+El mismo trabajo se repite donde se usan las celdas y donde se construyen.
+
+- **Tiempo que se va en la preparación** — posiciones que el plano ya contiene se vuelven a enseñar cada vez que cambia la referencia, y queda menos tiempo para el ajuste fino.
+- **Herramientas separadas** — generar la trayectoria, mover el robot y reunir los valores medidos ocurren cada uno en un programa distinto.
+- **Una planta que no se ve** — hay que acercarse a la celda para saber en qué postura está el equipo y qué está haciendo.
+
+Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una máquina nueva, el software de operación se desarrolla otra vez. Incluso una línea que repite el mismo trabajo puede perder precisión con el tiempo y necesitará calibración.
+
+---
+
+## Las seis funciones principales
 
 - **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes
-- **Gemelo digital en tiempo real** — no solo los robots: el estado y las lecturas de equipos, sensores y cámaras muestran la celda en tiempo real
-- **Entorno de trabajo integrado** — del registro de objetos a la composición de la escena, la escritura de la secuencia, la simulación y el control, en un solo programa
-- **Acciones unitarias componibles** — las acciones unitarias que ofrece cada máquina se componen en una secuencia de orden y condiciones, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de componerlas se mantiene aunque cambie el fabricante
-- **Ramas simultáneas con unión** — un tramo se divide en ramas que se ejecutan a la vez en sus propios dispositivos, y la secuencia continúa cuando todas han terminado
-- **Precisión de robot calibrada** (opción) — al montar la celda se fijan el origen y el plano de referencia, y los valores de corrección mecánica, distintos en cada robot, entran en el cálculo de la trayectoria. Consúltenos sobre el alcance que se aplica a su celda
+- **Gemelo digital en tiempo real** — no solo los robots: el estado y los resultados de equipos, sensores y cámaras muestran la celda en tiempo real
+- **Entorno de trabajo integrado** — registro de modelos 3D, composición de la escena, creación de secuencias, simulación y operación en un mismo programa
+- **Acciones unitarias combinables** — las acciones unitarias que ofrece cada máquina se combinan por orden y condición en una sola secuencia, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de combinarlas no cambia entre fabricantes
+- **Ramas simultáneas con reunión** — un tramo se divide en ramas que corren en sus propios dispositivos, y la secuencia avanza cuando todas han terminado
+- **Precisión de robot calibrada** (opción) — el origen y el plano de referencia se fijan al montar la celda, y los valores de calibración mecánica, distintos en cada robot, entran en el cálculo de la trayectoria. Consúltenos el alcance que aplica a su celda
 
 ---
 
 ## Dónde se sitúa VURT-X en el control
 
-VURT-X **no sustituye al controlador de la máquina**. El movimiento unitario, la interpolación en tiempo real, los enclavamientos y la seguridad permanecen donde están.
+VURT-X **no sustituye al controlador de la máquina**. El movimiento unitario, la interpolación en tiempo real, los enclavamientos y la seguridad siguen justo donde están.
 
 <img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Dónde se sitúa VURT-X en el control" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-Un dispositivo con controlador propio se gobierna llamando a los movimientos unitarios de ese controlador como un paso de la secuencia. Un dispositivo sin controlador lo gobierna VURT-X directamente. Ambas formas conviven dentro de la misma celda.
+Un dispositivo con controlador propio se gobierna llamando a sus movimientos unitarios como un paso de la secuencia. Uno que no lo tiene lo controla VURT-X directamente. Ambos conviven dentro de la misma celda.
+
+---
+
+## Acciones unitarias combinadas en un ciclo
+
+Las acciones unitarias que ofrece cada máquina se combinan por orden y condición. Girar, tomar la pieza, amarrar, abrir la puerta, llamar a un programa de mecanizado, ir a la pose de medición y escanear quedan **dentro de una sola secuencia**. La forma de combinarlas no cambia entre fabricantes.
+
+- **Un ciclo para un proceso combinado** — los pasos de mecanizado, medición y manipulación entran juntos. Trabajos de distinta naturaleza no se montan por separado.
+- **Las acciones de E/S, igual** — un amarre, un plato o un utillaje gobernado por señales de PLC entra como un paso de escritura de señal; la secuencia espera la señal de confirmación antes de seguir, con un límite de espera fijado al lado.
+- **Ramas simultáneas con reunión** — un tramo se divide en varias ramas, a cada rama se le asignan sus dispositivos, y la secuencia avanza cuando todas han terminado.
+
+Contamos con la tecnología para seguir un objeto en movimiento y medirlo o mecanizarlo sin detener la línea.
 
 ---
 
 ## Dispositivos que forman una celda
 
-- **Robots de varios ejes** — movimiento cartesiano y articular, llamada a programas del controlador
-- **Robots de transporte** — traslado de material, carga y descarga
-- **Equipos de medición 3D y láser** — desplazamiento a poses de medición para capturar la forma
-- **Ejes y dispositivos de movimiento** — control de posición y velocidad
-- **Cámaras de equipo** — alineación y comprobación
-- **Efectores finales y dispositivos auxiliares** — herramientas, pinzas, entradas y salidas de señal
-- **Integración genérica** — dispositivos que no encajan en las categorías anteriores
+- **Robots articulados** — recorren una trayectoria hasta poses de mecanizado, medición y manipulación
+- **Robots de transporte** — llevan las piezas dentro y fuera de la celda
+- **Equipos de medición 3D y escáneres** — mantienen una pose de medición y envían los valores
+- **Láser y equipos de mecanizado** — el programa propio del controlador se llama como un paso de la secuencia
+- **Mesas y ejes giratorios** — cambian la postura de la pieza
+- **Cámaras y sensores** — acompañan en la alineación y la comprobación de estado
 
-Aunque cambie el dispositivo, **la pantalla y la forma de operar que ve la planta siguen siendo las mismas**. Lo que difiere entre fabricantes — nombres de ejes, signos, límites de movimiento — lo absorbe el producto.
+Cuando cambia un dispositivo, **la pantalla y los pasos que ve la planta siguen siendo los mismos**. Lo que difiere entre fabricantes — nombres de eje, signos, límites de movimiento — lo absorbe el producto. Un tipo de dispositivo que no esté en la lista se conecta mediante la integración genérica.
 
 ---
 
 ## Campos de aplicación
 
-- **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos que siguen una trayectoria
-- **Medición e inspección** — desplazamiento a poses de medición para capturar la forma
-- **Logística y manipulación** — recoger y colocar, embalaje, etiquetado, traslado
-- **Alta variedad y lotes pequeños** — producción en la que la pieza cambia a menudo y las trayectorias se rehacen con frecuencia
+- **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos guiados por trayectoria
+- **Medición e inspección** — llevar un escáner 3D y desplazarse a poses de medición
+- **Logística y manipulación** — pick and place, embalaje, etiquetado, transporte
+- **Alta variedad y bajo volumen** — producción donde la pieza cambia a menudo y las trayectorias se generan de nuevo con frecuencia
+
+El beneficio es mayor donde tanto las trayectorias como los requisitos cambian con frecuencia.
 
 ---
 
 ## Para quien fabrica máquinas
 
-No hace falta escribir desde cero el software de operación para cada máquina nueva.
+Una celda se monta rápido y, si algo cambia, se corrige rápido.
 
-- **El sitio ya existe** — robots, transporte, medición, movimiento, señales e integración genérica tienen cada uno su lugar dentro del producto, y cada categoría tiene definidos los comandos que intercambia.
-- **Lo que se añade es la capa de integración** — incorporar una máquina significa escribir una capa de integración para ella, tomando como modelo una máquina existente de la misma categoría.
-- **El resto viene dado** — pantallas, escritura de secuencias, simulación, operación e historial se usan tal cual.
+- **Los módulos se reúnen en una celda** — se eligen el tipo de dispositivo y la cantidad, se montan en una celda, se escribe la secuencia y se verifica al momento.
+- **Los cambios se atienden rápido** — cuando cambia un requisito, se corrige la secuencia y la siguiente ejecución lo recoge.
+- **El software de operación no se vuelve a escribir** — pantallas, creación de secuencias, simulación y operación ya están disponibles.
 
-El esfuerzo se concentra en un solo punto: la integración de control.
+---
+
+## Cómo se implanta
+
+- **Se abre en el navegador** — en el PC de planta no se instala nada. Con solo la dirección, la misma pantalla está disponible desde la oficina.
+- **Se ejecuta en un servidor de la fábrica** — el producto corre en un servidor dentro de la fábrica. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
+- **Se empieza por una celda** — un robot y un equipo de medición ya forman una celda. Al añadir un dispositivo, aparece junto a los demás.
+
+Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
 
 ---
 
 ## Conectado antes y después
 
 - **[ViaLoom](/services/vialoom/)** — una trayectoria de medición creada a partir de la geometría se importa y se convierte en pasos de la secuencia.
-- **[TSLoom](/services/tsloom/)** — los valores medidos y el historial de ejecución de la celda pasan a la operación de los equipos y a los informes de inspección.
+- **[TSLoom](/services/tsloom/)** — los valores medidos se guardan automáticamente; el dictamen y el informe corren a cargo de TSLoom.
 
-La cadena se sostiene sin comprar software por separado y tener que enlazarlo.
+Los tres productos son tecnología propia de VCANUS. Entre ellos no hace falta desarrollar ningún programa de integración. La instalación, los permisos y el alta de artículos siguen formando parte de la puesta en marcha.

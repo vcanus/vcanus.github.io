@@ -35,69 +35,104 @@ hero:
 ---
 ## VURT-X — Plattform für den Fertigungszellenbetrieb
 
-**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **zusammengestellt und anschließend am selben Ort betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
+**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **aufgebaut und an derselben Stelle betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
 
-Bearbeitung, Messung und Handhabung finden in einem Zyklus Platz.
+Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
-**Die sechs Kernfunktionen von VURT-X**
+---
+
+## Was sich in der Fertigung wiederholt
+
+Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo sie gebaut werden.
+
+- **Zeit für das Einrichten** — Positionen, die die Zeichnung längst enthält, werden bei jedem Variantenwechsel erneut geteacht. Für die eigentliche Feinabstimmung bleibt weniger Zeit.
+- **Getrennte Werkzeuge** — die Bahn erzeugen, den Roboter fahren und die Messwerte zusammenführen geschieht jeweils in einem anderen Programm.
+- **Kein Blick auf die Anlage** — erst vor Ort ist zu erkennen, in welcher Stellung die Anlage steht und was sie gerade tut.
+
+Ändert sich die Variante, wird die Bahn neu erzeugt; entsteht eine neue Maschine, wird die Betriebssoftware neu entwickelt. Auch eine Linie, die stets dieselbe Arbeit verrichtet, kann mit der Zeit an Genauigkeit verlieren und braucht dann eine Kalibrierung.
+
+---
+
+## Die sechs Kernfunktionen
 
 - **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen
-- **Digitaler Zwilling in Echtzeit** — nicht nur Roboter: Zustand und Messwerte von Geräten, Sensoren und Kameras zeigen die Anlage in Echtzeit
-- **Integrierte Arbeitsumgebung** — von der Objektregistrierung über den Szenenaufbau, das Erstellen der Sequenz und die Simulation bis zur Steuerung in einem Programm
-- **Zusammensetzbare Einzelbewegungen** — die Einzelbewegungen, die jede Maschine bereitstellt, werden nach Reihenfolge und Bedingungen zu einer Sequenz zusammengesetzt, sodass Bearbeiten, Messen und Handhaben im selben Zyklus liegen; die Art des Zusammensetzens bleibt herstellerunabhängig dieselbe
-- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige, die gleichzeitig auf ihren eigenen Geräten ablaufen; erst wenn alle Zweige fertig sind, geht es weiter
-- **Kalibrierte Robotergenauigkeit** (Option) — beim Aufbau der Zelle werden Ursprung und Bezugsebene eingemessen, und die von Roboter zu Roboter unterschiedlichen mechanischen Korrekturwerte fließen in die Bahnberechnung ein. Zum Umfang im konkreten Fall sprechen Sie uns bitte an
+- **Echtzeit-Digitalzwilling** — nicht nur Roboter: Zustand und Ergebnisse von Anlagen, Sensoren und Kameras zeigen die Zelle in Echtzeit
+- **Integrierte Arbeitsumgebung** — 3D-Modelle einpflegen, Szene aufbauen, Sequenz schreiben, simulieren und betreiben in einem Programm
+- **Kombinierbare Einzelbewegungen** — die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung zu einer Sequenz verbunden, sodass Bearbeiten, Messen und Handhaben in denselben Zyklus fallen und die Art des Kombinierens über Fabrikate hinweg gleich bleibt
+- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige auf eigenen Geräten, und erst wenn jeder Zweig fertig ist, geht es weiter
+- **Kalibrierte Robotergenauigkeit** (Option) — Nullpunkt und Bezugsebene werden beim Aufbau der Zelle gesetzt, und die von Roboter zu Roboter verschiedenen mechanischen Kalibrierwerte gehen in die Bahnberechnung ein. Zum Umfang für Ihre Zelle sprechen Sie uns bitte an
 
 ---
 
 ## Wo VURT-X in der Steuerungsebene steht
 
-VURT-X **ersetzt die Maschinensteuerung nicht**. Einzelbewegungen, Echtzeitinterpolation, Verriegelungen und Sicherheit bleiben dort, wo sie sind.
+VURT-X **ersetzt die Maschinensteuerung nicht**. Einzelbewegung, Echtzeitinterpolation, Verriegelung und Sicherheit bleiben genau dort, wo sie sind.
 
 <img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Wo VURT-X in der Steuerungsebene steht" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-Ein Gerät mit eigener Steuerung wird angesprochen, indem deren Einzelbewegungen als ein Sequenzschritt aufgerufen werden. Ein Gerät ohne eigene Steuerung wird von VURT-X direkt gesteuert. Beide Wege stehen in derselben Zelle nebeneinander.
+Ein Gerät mit eigener Steuerung wird gefahren, indem deren Einzelbewegungen als ein Sequenzschritt aufgerufen werden. Ein Gerät ohne eigene Steuerung steuert VURT-X direkt. Beides steht in derselben Zelle nebeneinander.
+
+---
+
+## Einzelbewegungen zu einem Zyklus verbunden
+
+Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbunden. Drehen, Greifen, Spannen, Tür öffnen, ein Bearbeitungsprogramm aufrufen, in Messstellung fahren und scannen liegen **in einer Sequenz**. Die Art des Kombinierens bleibt über Fabrikate hinweg gleich.
+
+- **Ein Zyklus für einen kombinierten Prozess** — Schritte für Bearbeiten, Messen und Handhaben gehen gemeinsam hinein. Arbeiten verschiedener Art werden nicht getrennt aufgebaut.
+- **E/A-Aktionen ebenso** — eine über SPS-Signale geführte Spannvorrichtung, ein Futter oder eine Vorrichtung geht als ein Schritt „Signal schreiben" hinein; die Sequenz wartet auf das Rückmeldesignal und setzt erst dann fort, mit einer Wartegrenze daneben.
+- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in mehrere Zweige, jedem Zweig werden eigene Geräte zugewiesen, und erst wenn jeder Zweig fertig ist, geht es weiter.
+
+Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messen oder zu bearbeiten, ohne die Linie anzuhalten.
 
 ---
 
 ## Geräte, aus denen eine Zelle besteht
 
-- **Knickarmroboter** — Bahn- und Achsbewegung, Aufruf von Steuerungsprogrammen
-- **Transportroboter** — Materialtransport, Be- und Entladen
-- **3D-Messgeräte und Lasergeräte** — Anfahren von Messposen zur Formerfassung
-- **Achsen und Bewegungsgeräte** — Positions- und Geschwindigkeitsregelung
-- **Maschinenkameras** — Ausrichtung und Prüfung
-- **Endeffektoren und Zusatzgeräte** — Werkzeuge, Greifer, Signalein- und -ausgänge
-- **Allgemeine Anbindung** — Geräte, die in keine der genannten Kategorien fallen
+- **Knickarmroboter** — fahren einer Bahn folgend in Bearbeitungs-, Mess- und Handhabungsstellungen
+- **Transportroboter** — bringen Teile in die Zelle und aus ihr heraus
+- **3D-Messgeräte und Scanner** — halten eine Messstellung und senden die Messwerte weiter
+- **Laser- und Bearbeitungsanlagen** — das eigene Programm der Steuerung wird als ein Sequenzschritt aufgerufen
+- **Tische und Rundachsen** — ändern die Lage des Teils
+- **Kameras und Sensoren** — kommen für Ausrichtung und Zustandsprüfung hinzu
 
-Wechselt ein Gerät, **bleiben der Bildschirm und die Bedienschritte in der Anlage gleich**. Was sich zwischen Fabrikaten unterscheidet — Achsbezeichnungen, Vorzeichen, Bewegungsgrenzen —, nimmt das Produkt auf.
+Wechselt ein Gerät, **bleiben Bildschirm und Bedienschritte für die Fertigung dieselben**. Was sich zwischen Fabrikaten unterscheidet — Achsbenennung, Vorzeichen, Bewegungsgrenzen — nimmt das Produkt auf. Eine Geräteart, die nicht auf der Liste steht, wird über die generische Anbindung angeschlossen.
 
 ---
 
 ## Anwendungsfelder
 
-- **Bearbeitung und Nachbearbeitung** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
-- **Messung und Prüfung** — Anfahren von Messposen zur Formerfassung
-- **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transport
-- **Hohe Variantenvielfalt, kleine Losgrößen** — Fertigung, in der das Teil häufig wechselt und Bahnen oft neu entstehen
+- **Bearbeiten und Nachbearbeiten** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
+- **Messen und Prüfen** — mit einem 3D-Scanner in Messstellungen fahren
+- **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transportieren
+- **Hohe Variantenzahl, kleine Losgrößen** — Fertigung, in der das Teil oft wechselt und Bahnen oft neu erzeugt werden
+
+Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
 
 ---
 
 ## Für den Maschinenbau
 
-Für jede neue Maschine muss die Betriebssoftware nicht von Grund auf neu entstehen.
+Eine Zelle wird schnell aufgebaut, und ändert sich etwas, wird sie schnell angepasst.
 
-- **Der Platz ist bereits vorhanden** — Roboter, Transport, Messtechnik, Bewegung, Signale und allgemeine Anbindung haben im Produkt jeweils ihren eigenen Platz, und je Kategorie ist festgelegt, welche Befehle ausgetauscht werden.
-- **Hinzu kommt die Anbindung** — eine neue Maschine aufzunehmen bedeutet, eine Anbindung für sie zu schreiben, nach dem Vorbild einer vorhandenen Maschine derselben Kategorie.
-- **Der Rest folgt** — Bildschirme, Sequenzerstellung, Simulation, Betrieb und Historie werden unverändert genutzt.
+- **Module werden zu einer Zelle zusammengeführt** — Geräteart und Stückzahl wählen, zu einer Zelle zusammenstellen, die Sequenz schreiben und sofort prüfen.
+- **Änderungen werden schnell beantwortet** — ändert sich eine Anforderung, wird die Sequenz angepasst und der nächste Lauf übernimmt sie.
+- **Betriebssoftware wird nicht neu geschrieben** — Bildschirme, Sequenzerstellung, Simulation und Betrieb sind bereits vorhanden.
 
-Der Aufwand sammelt sich an einer Stelle: in der Steuerungsanbindung.
+---
+
+## Wie eingeführt wird
+
+- **Im Browser geöffnet** — auf dem Fertigungs-PC wird nichts installiert. Mit der Adresse allein steht derselbe Bildschirm auch im Büro zur Verfügung.
+- **Auf einem Server im Werk** — das Produkt läuft auf einem Server im Werk. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
+- **Beginnend mit einer Zelle** — ein Roboter und ein Messgerät ergeben bereits eine Zelle. Kommt ein Gerät hinzu, erscheint es daneben.
+
+Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
 
 ---
 
 ## Anschluss nach vorn und nach hinten
 
 - **[ViaLoom](/services/vialoom/)** — eine aus der Geometrie erzeugte Messbahn wird übernommen und zu Sequenzschritten.
-- **[TSLoom](/services/tsloom/)** — Messwerte und Ausführungshistorie der Zelle gehen in den Anlagenbetrieb und in Prüfberichte über.
+- **[TSLoom](/services/tsloom/)** — Messwerte werden automatisch abgelegt; Bewertung und Prüfbericht sind Sache von TSLoom.
 
-Die Kette hält, ohne dass Software einzeln gekauft und verbunden werden muss.
+Alle drei Produkte sind eigene Technik von VCANUS. Zwischen ihnen muss kein Anbindungsprogramm entwickelt werden. Installation, Berechtigungen und das Anlegen der Artikel gehören weiterhin zur Einrichtung.
