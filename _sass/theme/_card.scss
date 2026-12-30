@@ -130,7 +130,9 @@
   }
   // Tweaks for dark mode
   html[data-bs-theme="dark"] & {
-    background-color: var(--color-base-bg);
+    // --color-base-bg 는 다크 페이지 배경과 같은 값(#0b1220)이라 카드가 배경에 묻힌다.
+    // 제품 카드(_card-service.scss)와 같은 한 단계 밝은 색을 써서 카드 경계를 드러낸다.
+    background-color: var(--color-base-bg-2);
     // 다크에서는 카드에 배경색이 생기므로 글이 카드 경계에 붙지 않도록 여백을 준다.
     // 라이트에서는 카드가 투명이라 패딩을 주면 썸네일·그리드와 어긋나므로 여기서만 준다.
     .card-content {
