@@ -9,8 +9,8 @@ meta_title: "データイノベーター"
 
 hero:
   enabled: true
-  heading: "データをインテリジェンスへ。<br>1バイトずつ確実に。"
-  sub_heading: "VCANUSは、リアルタイム分析、Edge AI、デジタルツインを活用し、あらゆる産業でよりスマートな意思決定、効率的な自動化、高精度化を実現します。"
+  heading: "データから制御まで。<br>AI を組み立て、拡張する。"
+  sub_heading: "収集と分析、判定から装置制御まで — データと分野に合った製品があります。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

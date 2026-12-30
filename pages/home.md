@@ -8,8 +8,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "From Data to Control.<br>Assembled, Not Just Coded."
-  sub_heading: "From data acquisition and analysis to judgment and robot control — we build the software the factory floor needs."
+  heading: "From Data to Control.<br>AI, Assembled to Grow."
+  sub_heading: "From acquisition and analysis to judgment and device control — a product for each kind of data and domain."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

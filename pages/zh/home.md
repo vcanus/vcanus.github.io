@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "让数据成为智能。<br>点滴积累，字节为始。"
-  sub_heading: "VCANUS 依托实时分析、Edge AI 与数字孪生技术，助力各行业实现更智能的决策、更高效的自动化与更高的精度。"
+  heading: "从数据到控制。<br>组装 AI，持续扩展。"
+  sub_heading: "从采集、分析、判定到设备控制 — 针对不同数据与领域都有相应产品。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

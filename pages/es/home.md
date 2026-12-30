@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "Convertimos los datos en inteligencia.<br>Byte a byte."
-  sub_heading: "VCANUS aprovecha la analítica en tiempo real, el Edge AI y los gemelos digitales para impulsar decisiones más inteligentes, una automatización más ágil y una mayor precisión en todas las industrias."
+  heading: "De los datos al control.<br>IA que se ensambla y crece."
+  sub_heading: "De la adquisición y el análisis a la evaluación y el control de equipos — un producto para cada tipo de dato y dominio."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

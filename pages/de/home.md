@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "Aus Daten wird Intelligenz.<br>Byte für Byte."
-  sub_heading: "VCANUS nutzt Echtzeit-Analytik, Edge AI und digitale Zwillinge für fundiertere Entscheidungen, effizientere Automatisierung und höhere Präzision – branchenübergreifend."
+  heading: "Von Daten zur Steuerung.<br>KI zusammensetzen und erweitern."
+  sub_heading: "Von Erfassung und Analyse über die Beurteilung bis zur Gerätesteuerung — für jede Art von Daten und Domäne ein Produkt."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "데이터에서 제어까지.<br>코딩을 넘어, 조립으로."
-  sub_heading: "데이터 수집과 분석, 판정에서 로봇 제어까지 — 산업 현장이 필요로 하는 소프트웨어를 만듭니다."
+  heading: "데이터에서 제어까지.<br>AI 를 조립해 확장합니다."
+  sub_heading: "수집과 분석, 판정에서 장비 제어까지 — 데이터와 분야에 맞는 제품이 있습니다."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
