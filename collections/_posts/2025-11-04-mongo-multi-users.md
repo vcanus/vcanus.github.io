@@ -5,7 +5,6 @@ date: 2025-11-04T00:00:00Z
 authors: ["SG Lee"]
 categories: ["Development"]
 description: "MongoDB 유저별독립 커넥션 전략 가이드"
-thumbnail: "/assets/images/gen/blog/blog-5-thumbnail.webp"
 image: "/assets/images/gen/blog/blog-5-large.webp"
 ---
 
