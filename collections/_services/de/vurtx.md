@@ -70,7 +70,7 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 ## Die Bahn aufbauen und den Roboter direkt bewegen
 
-VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt, je nach Modell über eine SPS. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
+VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
 <img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X je nach Geräteart übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 

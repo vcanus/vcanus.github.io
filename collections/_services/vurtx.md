@@ -69,7 +69,7 @@ When the part changes the path is generated again; when a new machine is develop
 
 ## Building the path, and moving the robot directly
 
-VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller — on some models by way of a PLC. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
+VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
 
 <img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="What VURT-X takes on, by kind of device" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 

@@ -70,7 +70,7 @@ hero:
 
 ## 경로를 구성하고 로봇을 직접 움직입니다
 
-VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을 계산해 로봇 제어기로, 기종에 따라서는 PLC 를 거쳐 보냅니다. 코드를 만들어 올리는 과정이 없습니다. 제어기가 맡은 단위 동작의 실시간 보간과 인터록, 안전은 그대로 둡니다.
+VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을 계산해 로봇 제어기로 보냅니다. 코드를 만들어 올리는 과정이 없습니다. 제어기가 맡은 단위 동작의 실시간 보간과 인터록, 안전은 그대로 둡니다.
 
 <img src="/assets/images/gen/ko/services/vurtx-control-layers.svg" alt="장치 종류별로 VURT-X 가 맡는 방식" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 

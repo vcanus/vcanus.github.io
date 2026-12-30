@@ -70,7 +70,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ## Construir la trayectoria y mover el robot directamente
 
-VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot, en algunos modelos a través de un PLC. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
+VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
 <img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X según el tipo de dispositivo" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 

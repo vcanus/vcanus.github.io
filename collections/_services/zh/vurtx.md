@@ -70,7 +70,7 @@ hero:
 
 ## 构建路径，并直接驱动机器人
 
-VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学后发往机器人控制器，部分机型经由 PLC 发送。无需生成并上传代码。控制器负责的单位动作实时插补、互锁与安全保持原样。
+VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学后发往机器人控制器。无需生成并上传代码。控制器负责的单位动作实时插补、互锁与安全保持原样。
 
 <img src="/assets/images/gen/zh/services/vurtx-control-layers.svg" alt="按装置种类划分的 VURT-X 承担方式" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
