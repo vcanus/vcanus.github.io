@@ -37,22 +37,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "까다로운 현장에서 검증했습니다"
-  sub_heading: "공개된 기준 자료로 성능을 확인했고, 검증에 쓴 구성을 그대로 실행해 드립니다."
+  heading: "필요한 기능은 이미 제품 안에 있습니다"
+  sub_heading: "수집·전처리·판정·제어가 노드로 갖춰져 있어 조합만 정하면 됩니다. 범위를 넓힐 때도 처음 구성을 그대로 둡니다."
   features:
     enabled: true
     list:
-      - text: "공개 기준 자료로 검증 — 쓴 알고리즘은 모두 정식 노드 구성으로 재현할 수 있습니다"
-        fa_icon: "fas fa-clipboard-check"
-      - text: "사내망에서 완결 — 외부 연결 없이 공장 안에서 끝납니다"
-        fa_icon: "fas fa-shield-halved"
+      - text: "갖춰진 기능을 조합 — 수집부터 제어까지 노드로 준비돼 있습니다"
+        fa_icon: "fas fa-cubes"
+      - text: "넓혀도 그대로 — 범위가 커져도 처음 구성을 다시 짜지 않습니다"
+        fa_icon: "fas fa-expand"
       - text: "AI 는 선택 — 규칙만으로도, AI 를 더해서도 운영합니다"
         fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "기술 자료 보기"
-        url: "/blog/2026-12-24-tsloom-tech/"
+      - text: "전체 제품 보기"
+        url: "/services"
         external: false
         fa_icon: ""
         size: large
@@ -79,8 +79,8 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "현장에 맞는 구성부터 함께 봅니다"
-  sub_heading: "어떤 설비에서 무엇을 모으고, 어디까지 자동화할지 — 지금 상태를 보고 단계를 제안해 드립니다."
+  heading: "어디서부터 시작할지 함께 정합니다"
+  sub_heading: "무엇을 모으고 어디까지 자동화할지 — 지금 구성을 보고 단계를 제안해 드립니다."
   features:
     enabled: false
     list: []
