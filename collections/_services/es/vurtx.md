@@ -122,12 +122,12 @@ El beneficio es mayor donde tanto las trayectorias como los requisitos cambian c
 
 ## Para quien fabrica máquinas
 
-Sirve para una sola máquina igual que para una celda de varias.
+De los módulos a la máquina, y de las máquinas a la celda. Quedarse en una sola máquina es una solución completa.
 
-- **Una pantalla de operación para una sola máquina** — registre el robot, los ejes y las señales, y dispondrá de la pantalla de mando, el editor de secuencias y la vista 3D. Lo mismo vale si fabrica y entrega una única máquina.
+- **Los módulos forman una máquina, y las máquinas una celda** — reúna módulos como el brazo robótico, los ejes, la pinza y los sensores en una máquina, y luego las máquinas en una celda. La secuencia se verifica al instante máquina por máquina.
+- **Quedarse en una sola máquina está bien** — registre los módulos y dispondrá de la pantalla de mando, el editor de secuencias y la vista 3D. Lo mismo vale si fabrica y entrega una única máquina.
 - **Sin volver a desarrollar el software de operación** — pantallas, edición de secuencias, simulación y operación ya están. Desaparece el desarrollo desde cero para cada máquina.
 - **Responda rápido a los cambios** — si cambia un requisito del cliente, edite la secuencia y la siguiente ejecución lo recoge. Los cambios tras la entrega funcionan igual.
-- **La misma pantalla al combinar máquinas** — al añadir dispositivos forman una celda y su orden y condiciones se gestionan en conjunto. Puede ampliar el alcance a la entrega por celdas.
 
 ---
 

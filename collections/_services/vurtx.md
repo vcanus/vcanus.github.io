@@ -121,12 +121,12 @@ The gain is largest where both the paths and the requirements keep changing.
 
 ## For machine builders
 
-It works on a single machine as readily as on a cell of several.
+From modules to a machine, from machines to a cell. Stopping at one machine is a complete answer.
 
-- **Put an operating screen on a single machine** — register the robot, the axes and the signals, and the jog screen, the sequence editor and the 3D view are there. The same holds when you build and deliver just one machine.
+- **Modules make a machine, machines make a cell** — gather modules such as the robot arm, the axes, the gripper and the sensors into one machine, then gather machines into a cell. Each machine's sequence is verified on its own.
+- **Stopping at a single machine is fine** — register the modules and the jog screen, the sequence editor and the 3D view are there. The same holds when you build and deliver just one machine.
 - **No operating software to write again** — screens, sequence editing, simulation and operation are already in place. Writing one from scratch for each machine goes away.
 - **Respond to changes quickly** — when a customer requirement changes, edit the sequence and the next run reflects it. Changes after delivery work the same way.
-- **The same screen when machines are combined** — add devices and they join one cell, with order and conditions managed together. You can extend into cell-level delivery.
 
 ---
 

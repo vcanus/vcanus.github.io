@@ -122,12 +122,12 @@ Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ände
 
 ## Für den Maschinenbau
 
-Für eine einzelne Maschine ebenso wie für eine Zelle aus mehreren.
+Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine zu bleiben ist eine vollwertige Lösung.
 
-- **Eine Bedienoberfläche für eine einzelne Maschine** — Roboter, Achsen und Signale eintragen, und Bedienbild, Sequenzeditor und 3D-Ansicht stehen bereit. Das gilt auch, wenn Sie nur eine einzelne Maschine bauen und liefern.
+- **Module ergeben eine Maschine, Maschinen ergeben eine Zelle** — Module wie Roboterarm, Achsen, Greifer und Sensoren werden zu einer Maschine zusammengeführt, Maschinen dann zu einer Zelle. Die Sequenz wird je Maschine sofort geprüft.
+- **Bei einer einzelnen Maschine zu bleiben ist in Ordnung** — Module eintragen, und Bedienbild, Sequenzeditor und 3D-Ansicht stehen bereit. Das gilt auch, wenn Sie nur eine einzelne Maschine bauen und liefern.
 - **Keine Bediensoftware mehr neu entwickeln** — Oberfläche, Sequenzerstellung, Simulation und Betrieb sind vorhanden. Die Entwicklung von Grund auf je Maschine entfällt.
 - **Schnell auf Änderungen reagieren** — ändert sich eine Kundenanforderung, passen Sie die Sequenz an, und der nächste Durchlauf übernimmt sie. Änderungen nach der Lieferung ebenso.
-- **Dieselbe Oberfläche, wenn Maschinen zusammenkommen** — kommen Geräte hinzu, bilden sie eine Zelle, deren Reihenfolge und Bedingungen gemeinsam verwaltet werden. So lässt sich der Umfang auf Zellenlieferungen erweitern.
 
 ---
 
