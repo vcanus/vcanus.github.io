@@ -1,6 +1,6 @@
 ---
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS Manufacturing Cell Operation Platform"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "No Code. No Pendants. Just Control."
+  sub_heading: "Manufacturing Cell Operation Platform"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -32,79 +32,114 @@ hero:
         outline: false
         style: "primary"
 ---
+## VURT-X — Manufacturing Cell Operation Platform
 
-## VCANUS Universal Robot Transformation - X
+**VURT-X** brings robots, metrology devices, motion stages and controllers together on one screen, so that a cell is **assembled and then operated in the same place**. Instead of moving between a separate program for each device, you build the cell in 3D, write the sequence, verify it in simulation and run it from the same screen.
 
-VURT-X is a universal robot transformation platform designed for virtual simulation and direct real-time control of industrial and collaborative robots. By replacing manual teaching processes and eliminating traditional robot code, VURT-X enables faster deployment, greater flexibility, and simplified automation through intuitive sequence management and direct GUI-based operation.
-VURT-X provides a unified platform to manage multiple robot brands—such as KUKA, Stäubli, FANUC, ABB, and Rainbow Robotics—through a single, common interface, removing the need for brand-specific programming. Additionally, VURT-X integrates Beckhoff PLC functionality, enabling seamless I/O signal control (e.g., lamps, switches, buttons) essential for automation systems.
-For manufacturers managing diverse robot fleets, VURT-X reduces setup time, minimizes programming complexity, and enhances operational efficiency, making robot deployment and management more systematic and cost-effective.
+Machining, measurement and handling fit into a single cycle.
 
-## Why Is a Universal Robot Transformation Needed?
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
-Traditional robot programming relies on teach pendants and manual coding, which are time-consuming, error-prone, and inflexible. This approach not only delays deployment but also increases maintenance efforts, especially when managing multiple robots.
-VURT-X solves these challenges by:
-- Eliminating manual teaching through direct GUI-based control.
-- Removing traditional robot code with automated sequence management.
-- Enabling virtual simulation for path verification and collision detection.
-- Providing real-time monitoring and 3D visualization for precise operation and diagnostics.
-By replacing fragmented, brand-dependent workflows with a unified and scalable solution, VURT-X accelerates deployment, reduces engineering overhead, and improves productivity.
+---
 
-## What You Can Do with VURT-X
+## The work that keeps repeating
 
-With VURT-X, users can:
-- Simulate and verify motion paths and detect collisions in a virtual environment.
-- Operate robots directly via an intuitive GUI, without teach pendants.
-- Synchronize robot and external system movements for coordinated, high-precision tasks.
-- Monitor robot status in real time with 3D visualization.
-- Create, simulate, and execute sequences—including point-to-point motion and custom tasks (e.g., pick-and-place, inspection, packaging, labeling).
-- Program and utilize an embedded PLC for advanced automation logic.
+The same work repeats at the plants that run cells and at the firms that build them.
 
-<img src="/assets/images/gen/services/vurt-x.png" alt="How it works" width="900"/>
+- **Time spent on preparation** — positions that the drawing already holds are taught again every time the part changes, leaving less time for the fine adjustment that matters.
+- **Tools that sit apart** — generating the path, driving the robot and collecting the measured values each happen in a different program.
+- **A floor you cannot see** — you have to walk to the cell to know what pose the equipment is in and what it is doing.
 
-## Key Features
+When the part changes the path is generated again; when a new machine is developed the operating software is developed again. Even a line that repeats the same work can lose accuracy over time and will need calibration.
 
-### Robot Compatibility
-- Industrial Robots: KUKA, Stäubli, FANUC, ABB, etc.
-- Collaborative Robots: Rainbow Robotics, Doosan Robotics, Neuromeka
+---
 
-### Virtual Simulation
-- User-defined 3D model management (tools, targets, obstacles).
-- Motion feasibility verification and collision detection.
-- Sequence simulation and validation.
+## Six core capabilities
 
-### Direct Operation
-- Manual/Auto operation modes.
-- Jogging, rapid traverse, linear, and joint motion.
-- Point-to-point and joint-angle motion control.
+- **Path Building & Direct Device Control** — bring in a measurement path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first. Several moves can be grouped into one path and run without stops
+- **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
+- **Integrated Workspace** — 3D model registration, scene composition, sequence authoring, simulation and operation in one program
+- **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, so machining, measurement and handling sit within the same cycle, and the way they are composed stays the same across makes
+- **Concurrent Branches with Join** — a section splits into branches that run on their own devices, and the sequence moves on once every branch has finished
+- **Calibrated Robot Accuracy** (option) — the origin and the reference plane are set when the cell is built, and the mechanical calibration values that differ from robot to robot are carried into the path calculation. Please ask us about the scope that applies to your cell
 
-### Real-time Control & Synchronized Motion
-- Data exchange with external systems (EtherCAT, TCP/IP, Beckhoff ADS).
-- Cycle time: 4–10 ms (varies by robot and protocol).
-- Velocity and position synchronization for multi-axis coordination.
+<img src="/assets/images/gen/services/vurtx-workspace-flow.svg" alt="From registration to operation, inside one program — build the cell, write the sequence, verify in simulation, operate." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Real-time Monitoring & 3D Visualization
-- Live monitoring of robot status (joint angles, positions, etc.).
-- Real-time PLC value tracking.
+---
 
-### Sequence Control & Task Management
-- Sequence control (start, stop, pause, reset).
-- Task creation, registration, and management (point-to-point motion, PC or PLC-linked custom tasks).
-- Interlock setting for safe task execution.
+## Building the path, and moving the robot directly
 
-### High Extensibility 
-- Automatic path/sequence generation via CAM software integration.
-- Compatibility with measurement devices (3D vision, ToF cameras, stereo cameras, etc.).
+VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
 
-### PLC Programming & Utilization
-- Supported languages: LD (Ladder Diagram), FBD (Function Block Diagram), ST (Structured Text), SFC (Sequential Function Chart), C/C++.
-- Read/write PLC parameters for seamless automation logic integration.
+<img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="What VURT-X takes on, by kind of device" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Error Management
-- Error compensation (setup error: coordinate compensation; position error: 3D table-based compensation).
-- Error table management (registration, updates).
+**Continuous-path motion** — several moves can be grouped into one path and run without stopping between points. It is used on stretches that have to follow a path evenly. What is supported varies by robot model.
 
-### Centralized Control of Robot Systems (Enterprise Edition)
-- Integration of multi-brand robots via a common interface and user-friendly GUI.
-- Real-time sequence control for multiple robots, eliminating the need for individual pendants.
-- Integrated monitoring of the entire shop floor with 3D visualization.
+A machining or metrology machine with its own program has that program called as a single sequence step, and clamps and fixtures without a controller are driven by VURT-X itself. All three are used inside one cell.
 
+---
+
+## Unit actions composed into one cycle
+
+The unit actions each machine offers are composed by order and condition. Rotating, picking, clamping, opening a door, calling a machining program, moving into a measurement pose and scanning all sit **inside one sequence**. The way they are composed stays the same across makes.
+
+<img src="/assets/images/gen/services/vurtx-unit-actions.svg" alt="Unit actions composed into one cycle — how each machine's unit actions meet one sequence." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
+- **One cycle for a combined process** — machining, measurement and handling steps go in together. Work of different kinds is not built separately.
+- **I/O works the same way** — a clamp, chuck or fixture driven over PLC signals goes in as a single signal-write step; the sequence waits for the confirming signal before moving on, with a wait limit set alongside it.
+- **Concurrent branches with join** — a section splits into several branches, each branch is assigned its own devices, and the sequence moves on once every branch has finished.
+
+We hold the technology to follow a moving target and measure or machine it without stopping the line.
+
+---
+
+## Devices that make up a cell
+
+- **Articulated robots** — follow a path into machining, measurement and handling poses
+- **Mobile robots** — carry parts into and out of the cell
+- **3D metrology devices and scanners** — hold a measurement pose and send the readings on
+- **Laser and machining equipment** — the controller's own program is called as a single sequence step
+- **Stages and rotary axes** — change the pose of the part
+- **Cameras and sensors** — used alongside for alignment and status checks
+
+When a device changes, **the screen and the operating steps the floor sees stay the same**. What differs between makes — axis naming, sign conventions, motion limits — is absorbed by the product. A kind of device that is not on the list is connected through generic integration.
+
+---
+
+## Applications
+
+- **Machining and finishing** — deburring, polishing, coating and other path-following work
+- **Measurement and inspection** — carrying a 3D scanner and moving into measurement poses
+- **Logistics and handling** — pick and place, packing, labeling, transfer
+- **High-mix low-volume** — production where the part changes often and paths are generated anew often
+
+The gain is largest where both the paths and the requirements keep changing.
+
+---
+
+## For machine builders
+
+A cell is assembled quickly, and when something changes it is revised quickly.
+
+- **Modules are gathered into a cell** — pick the kinds of device and how many, assemble them into one cell, write the sequence and verify it right away.
+- **Changes are answered quickly** — when a requirement changes, the sequence is revised and the next run reflects it.
+- **Operating software is not written again** — screens, sequence authoring, simulation and operation are already in place.
+
+---
+
+## How it is deployed
+
+- **Opened in a browser** — nothing is installed on the floor PC. With the address alone the same screen is available from the office.
+- **Run on a server inside the plant** — the product runs on a server inside the plant. Devices can each be assigned an owner, and roles come in four levels.
+- **Starting from a single cell** — one robot and one metrology device already make a cell. Add a device and it appears alongside.
+
+We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.
+
+---
+
+## Connected before and after
+
+- **[ViaLoom](/services/vialoom/)** — a measurement path built from the geometry is brought in and turned into sequence steps.
+- **[TSLoom](/services/tsloom/)** — measured values are stored automatically; judgment and the inspection report are TSLoom's part.
+
+All three products are VCANUS's own technology. No integration program has to be written between them. Installation, permissions and item registration are still set up at the start.

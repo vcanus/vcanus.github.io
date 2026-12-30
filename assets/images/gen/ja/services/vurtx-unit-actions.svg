@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 436" role="img" aria-label="単位動作を組み合わせて一つのサイクルに" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>単位動作を組み合わせて一つのサイクルに</title><rect width="1100" height="436" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">単位動作を組み合わせて一つのサイクルに</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#475569">装置が提供する単位動作を順序・条件で組み合わせます</text>
+<rect x="40" y="80" width="1020" height="74" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="64" y="108" font-size="14" font-weight="700" fill="#0b1f3b">VURT-X  —  一つのシーケンスで順序・条件・分岐を管理します</text>
+<text x="64" y="135" font-size="12" fill="#475569">回転  →  把持  →  クランプ締め  →  扉を開く  →  加工プログラム  →  扉を閉じる  →  置く  →  測定姿勢  →  スキャン  →  結果送信</text>
+<path d="M 135.6 160 L 135.6 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 131.6 177 L 135.6 183 L 139.6 177 Z" fill="#1f6feb"/>
+<rect x="40.0" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="135.6" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">加工装置</text>
+<rect x="40.0" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="48.0" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="256" text-anchor="middle" font-size="12" fill="#0f172a">扉を開く</text>
+<rect x="48.0" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="290" text-anchor="middle" font-size="12" fill="#0f172a">加工プログラム呼出</text>
+<rect x="48.0" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="324" text-anchor="middle" font-size="12" fill="#0f172a">扉を閉じる</text>
+<path d="M 342.79999999999995 160 L 342.79999999999995 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 338.79999999999995 177 L 342.79999999999995 183 L 346.79999999999995 177 Z" fill="#1f6feb"/>
+<rect x="247.2" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="342.79999999999995" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">多軸ロボット</text>
+<rect x="247.2" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="255.2" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="256" text-anchor="middle" font-size="12" fill="#0f172a">把持</text>
+<rect x="255.2" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="290" text-anchor="middle" font-size="12" fill="#0f172a">経路移動</text>
+<rect x="255.2" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="324" text-anchor="middle" font-size="12" fill="#0f172a">置く</text>
+<path d="M 550.0 160 L 550.0 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 546.0 177 L 550.0 183 L 554.0 177 Z" fill="#1f6feb"/>
+<rect x="454.4" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">3D 測定機・カメラ</text>
+<rect x="454.4" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="462.4" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="256" text-anchor="middle" font-size="12" fill="#0f172a">測定姿勢</text>
+<rect x="462.4" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="290" text-anchor="middle" font-size="12" fill="#0f172a">スキャン・撮影</text>
+<rect x="462.4" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="324" text-anchor="middle" font-size="12" fill="#0f172a">結果送信</text>
+<path d="M 757.1999999999999 160 L 757.1999999999999 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 753.1999999999999 177 L 757.1999999999999 183 L 761.1999999999999 177 Z" fill="#1f6feb"/>
+<rect x="661.5999999999999" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="757.1999999999999" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">ステージ</text>
+<rect x="661.5999999999999" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="669.5999999999999" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="256" text-anchor="middle" font-size="12" fill="#0f172a">回転</text>
+<rect x="669.5999999999999" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="290" text-anchor="middle" font-size="12" fill="#0f172a">原点</text>
+<rect x="669.5999999999999" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="324" text-anchor="middle" font-size="12" fill="#0f172a">停止</text>
+<path d="M 964.4 160 L 964.4 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 960.4 177 L 964.4 183 L 968.4 177 Z" fill="#1f6feb"/>
+<rect x="868.8" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="964.4" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">クランプ・治具</text>
+<rect x="868.8" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="876.8" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="256" text-anchor="middle" font-size="12" fill="#0f172a">信号書き込み</text>
+<rect x="876.8" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="290" text-anchor="middle" font-size="12" fill="#0f172a">確認待ち</text>
+<rect x="876.8" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="324" text-anchor="middle" font-size="12" fill="#0f172a">パルス出力</text>
+<rect x="40" y="356" width="1020" height="46" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550" y="384" text-anchor="middle" font-size="12.5" fill="#94a3b8">装置の制御機器  —  単位動作・リアルタイム補間・インターロック・安全はそのままです。</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 lang: es
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS Plataforma de operación de celdas de fabricación"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Sin código. Sin consolas. Solo control."
+  sub_heading: "Plataforma de operación de celdas de fabricación"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,79 +33,114 @@ hero:
         outline: false
         style: "primary"
 ---
+## VURT-X — Plataforma de operación de celdas de fabricación
 
-## VCANUS Universal Robot Transformation - X
+**VURT-X** reúne robots, equipos de medición, ejes de movimiento y controladores en una sola pantalla, de modo que una celda se **monta y se opera en el mismo sitio**. En lugar de ir de un programa a otro para cada dispositivo, la celda se monta en 3D, se escribe la secuencia, se verifica en simulación y se ejecuta desde esa misma pantalla.
 
-VURT-X es una plataforma universal de transformación robótica diseñada para la simulación virtual y el control directo en tiempo real de robots industriales y colaborativos. Al sustituir los procesos de enseñanza manual y eliminar el código de robot tradicional, VURT-X permite una implementación más rápida, mayor flexibilidad y una automatización simplificada mediante una gestión intuitiva de secuencias y la operación directa a través de una GUI.
-VURT-X ofrece una plataforma unificada para gestionar múltiples marcas de robots, como KUKA, Stäubli, FANUC, ABB y Rainbow Robotics, a través de una única interfaz común, lo que elimina la necesidad de programación específica para cada marca. Además, VURT-X integra la funcionalidad de PLC de Beckhoff, lo que permite controlar sin complicaciones las señales de E/S (p. ej., lámparas, interruptores, botones) esenciales para los sistemas de automatización.
-Para los fabricantes que gestionan flotas de robots diversas, VURT-X reduce el tiempo de puesta en marcha, minimiza la complejidad de la programación y mejora la eficiencia operativa, lo que hace que la implementación y la gestión de robots sean más sistemáticas y rentables.
+Mecanizado, medición y manipulación caben en un solo ciclo.
 
-## ¿Por qué se necesita una transformación robótica universal?
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
-La programación tradicional de robots depende de consolas de programación (teach pendants) y de la codificación manual, lo cual consume mucho tiempo, es propenso a errores y es poco flexible. Este enfoque no solo retrasa la implementación, sino que también aumenta el esfuerzo de mantenimiento, especialmente cuando se gestionan varios robots.
-VURT-X resuelve estos desafíos al:
-- Eliminar la enseñanza manual mediante el control directo a través de una GUI.
-- Sustituir el código de robot tradicional con una gestión automatizada de secuencias.
-- Permitir la simulación virtual para verificar trayectorias y detectar colisiones.
-- Proporcionar monitoreo en tiempo real y visualización 3D para una operación y un diagnóstico precisos.
-Al reemplazar flujos de trabajo fragmentados y dependientes de cada marca con una solución unificada y escalable, VURT-X acelera la implementación, reduce la carga de ingeniería y mejora la productividad.
+---
 
-## Qué puede hacer con VURT-X
+## Lo que se repite en planta
 
-Con VURT-X, los usuarios pueden:
-- Simular y verificar trayectorias de movimiento y detectar colisiones en un entorno virtual.
-- Operar robots directamente mediante una GUI intuitiva, sin consolas de programación.
-- Sincronizar los movimientos del robot y de sistemas externos para tareas coordinadas de alta precisión.
-- Monitorear el estado del robot en tiempo real con visualización 3D.
-- Crear, simular y ejecutar secuencias, incluidos movimientos punto a punto y tareas personalizadas (p. ej., pick-and-place, inspección, empaque, etiquetado).
-- Programar y utilizar un PLC integrado para lógica de automatización avanzada.
+El mismo trabajo se repite donde se usan las celdas y donde se construyen.
 
-<img src="/assets/images/gen/services/vurt-x.png" alt="Cómo funciona" width="900"/>
+- **Tiempo que se va en la preparación** — posiciones que el plano ya contiene se vuelven a enseñar cada vez que cambia la referencia, y queda menos tiempo para el ajuste fino.
+- **Herramientas separadas** — generar la trayectoria, mover el robot y reunir los valores medidos ocurren cada uno en un programa distinto.
+- **Una planta que no se ve** — hay que acercarse a la celda para saber en qué postura está el equipo y qué está haciendo.
 
-## Funciones principales
+Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una máquina nueva, el software de operación se desarrolla otra vez. Incluso una línea que repite el mismo trabajo puede perder precisión con el tiempo y necesitará calibración.
 
-### Compatibilidad con robots
-- Robots industriales: KUKA, Stäubli, FANUC, ABB, etc.
-- Robots colaborativos: Rainbow Robotics, Doosan Robotics, Neuromeka
+---
 
-### Simulación virtual
-- Gestión de modelos 3D definidos por el usuario (herramientas, objetivos, obstáculos).
-- Verificación de la factibilidad del movimiento y detección de colisiones.
-- Simulación y validación de secuencias.
+## Las seis funciones principales
 
-### Operación directa
-- Modos de operación manual/automático.
-- Movimiento jog, avance rápido, movimiento lineal y articular.
-- Control de movimiento punto a punto y por ángulos articulares.
+- **Construcción de trayectorias y control directo** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Varios movimientos se agrupan en una trayectoria y se recorren sin paradas
+- **Gemelo digital en tiempo real** — no solo los robots: el estado y los resultados de equipos, sensores y cámaras muestran la celda en tiempo real
+- **Entorno de trabajo integrado** — registro de modelos 3D, composición de la escena, creación de secuencias, simulación y operación en un mismo programa
+- **Acciones unitarias combinables** — las acciones unitarias que ofrece cada máquina se combinan por orden y condición en una sola secuencia, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de combinarlas no cambia entre fabricantes
+- **Ramas simultáneas con reunión** — un tramo se divide en ramas que corren en sus propios dispositivos, y la secuencia avanza cuando todas han terminado
+- **Precisión de robot calibrada** (opción) — el origen y el plano de referencia se fijan al montar la celda, y los valores de calibración mecánica, distintos en cada robot, entran en el cálculo de la trayectoria. Consúltenos el alcance que aplica a su celda
 
-### Control en tiempo real y movimiento sincronizado
-- Intercambio de datos con sistemas externos (EtherCAT, TCP/IP, Beckhoff ADS).
-- Tiempo de ciclo: 4–10 ms (varía según el robot y el protocolo).
-- Sincronización de velocidad y posición para la coordinación multieje.
+<img src="/assets/images/gen/es/services/vurtx-workspace-flow.svg" alt="Del registro a la operación, en un mismo programa — montar la celda, escribir la secuencia, verificar en simulación, operar." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Monitoreo en tiempo real y visualización 3D
-- Monitoreo en vivo del estado del robot (ángulos articulares, posiciones, etc.).
-- Seguimiento en tiempo real de valores del PLC.
+---
 
-### Control de secuencias y gestión de tareas
-- Control de secuencias (iniciar, detener, pausar, restablecer).
-- Creación, registro y gestión de tareas (movimiento punto a punto, tareas personalizadas vinculadas a PC o PLC).
-- Configuración de interbloqueos para una ejecución segura de tareas.
+## Construir la trayectoria y mover el robot directamente
 
-### Alta extensibilidad 
-- Generación automática de trayectorias/secuencias mediante la integración con software CAM.
-- Compatibilidad con dispositivos de medición (visión 3D, cámaras ToF, cámaras estéreo, etc.).
+VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
-### Programación y uso del PLC
-- Lenguajes compatibles: LD (Ladder Diagram), FBD (Function Block Diagram), ST (Structured Text), SFC (Sequential Function Chart), C/C++.
-- Lectura/escritura de parámetros del PLC para una integración fluida de la lógica de automatización.
+<img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X según el tipo de dispositivo" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Gestión de errores
-- Compensación de errores (error de instalación: compensación de coordenadas; error de posición: compensación basada en tablas 3D).
-- Gestión de tablas de errores (registro, actualización).
+**Movimiento de trayectoria continua** — varios movimientos pueden agruparse en una sola trayectoria y recorrerse sin detenerse entre puntos. Se usa en tramos que deben seguir una trayectoria de forma pareja. El alcance soportado varía según el modelo de robot.
 
-### Control centralizado de sistemas robóticos (Enterprise Edition)
-- Integración de robots de múltiples marcas mediante una interfaz común y una GUI fácil de usar.
-- Control de secuencias en tiempo real para múltiples robots, sin necesidad de consolas individuales.
-- Monitoreo integrado de toda la planta con visualización 3D.
+Una máquina de mecanizado o medición con programa propio lo invoca como un solo paso de la secuencia, y los amarres y utillajes sin controlador los acciona VURT-X. Los tres conviven dentro de una misma celda.
 
+---
+
+## Acciones unitarias combinadas en un ciclo
+
+Las acciones unitarias que ofrece cada máquina se combinan por orden y condición. Girar, tomar la pieza, amarrar, abrir la puerta, llamar a un programa de mecanizado, ir a la pose de medición y escanear quedan **dentro de una sola secuencia**. La forma de combinarlas no cambia entre fabricantes.
+
+<img src="/assets/images/gen/es/services/vurtx-unit-actions.svg" alt="Acciones unitarias combinadas en un ciclo — cómo las acciones unitarias de cada máquina entran en una secuencia." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
+- **Un ciclo para un proceso combinado** — los pasos de mecanizado, medición y manipulación entran juntos. Trabajos de distinta naturaleza no se montan por separado.
+- **Las acciones de E/S, igual** — un amarre, un plato o un utillaje gobernado por señales de PLC entra como un paso de escritura de señal; la secuencia espera la señal de confirmación antes de seguir, con un límite de espera fijado al lado.
+- **Ramas simultáneas con reunión** — un tramo se divide en varias ramas, a cada rama se le asignan sus dispositivos, y la secuencia avanza cuando todas han terminado.
+
+Contamos con la tecnología para seguir un objeto en movimiento y medirlo o mecanizarlo sin detener la línea.
+
+---
+
+## Dispositivos que forman una celda
+
+- **Robots articulados** — recorren una trayectoria hasta poses de mecanizado, medición y manipulación
+- **Robots de transporte** — llevan las piezas dentro y fuera de la celda
+- **Equipos de medición 3D y escáneres** — mantienen una pose de medición y envían los valores
+- **Láser y equipos de mecanizado** — el programa propio del controlador se llama como un paso de la secuencia
+- **Mesas y ejes giratorios** — cambian la postura de la pieza
+- **Cámaras y sensores** — acompañan en la alineación y la comprobación de estado
+
+Cuando cambia un dispositivo, **la pantalla y los pasos que ve la planta siguen siendo los mismos**. Lo que difiere entre fabricantes — nombres de eje, signos, límites de movimiento — lo absorbe el producto. Un tipo de dispositivo que no esté en la lista se conecta mediante la integración genérica.
+
+---
+
+## Campos de aplicación
+
+- **Mecanizado y acabado** — desbarbado, pulido, aplicación de recubrimientos y otros trabajos guiados por trayectoria
+- **Medición e inspección** — llevar un escáner 3D y desplazarse a poses de medición
+- **Logística y manipulación** — pick and place, embalaje, etiquetado, transporte
+- **Alta variedad y bajo volumen** — producción donde la pieza cambia a menudo y las trayectorias se generan de nuevo con frecuencia
+
+El beneficio es mayor donde tanto las trayectorias como los requisitos cambian con frecuencia.
+
+---
+
+## Para quien fabrica máquinas
+
+Una celda se monta rápido y, si algo cambia, se corrige rápido.
+
+- **Los módulos se reúnen en una celda** — se eligen el tipo de dispositivo y la cantidad, se montan en una celda, se escribe la secuencia y se verifica al momento.
+- **Los cambios se atienden rápido** — cuando cambia un requisito, se corrige la secuencia y la siguiente ejecución lo recoge.
+- **El software de operación no se vuelve a escribir** — pantallas, creación de secuencias, simulación y operación ya están disponibles.
+
+---
+
+## Cómo se implanta
+
+- **Se abre en el navegador** — en el PC de planta no se instala nada. Con solo la dirección, la misma pantalla está disponible desde la oficina.
+- **Se ejecuta en un servidor de la fábrica** — el producto corre en un servidor dentro de la fábrica. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
+- **Se empieza por una celda** — un robot y un equipo de medición ya forman una celda. Al añadir un dispositivo, aparece junto a los demás.
+
+Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
+
+---
+
+## Conectado antes y después
+
+- **[ViaLoom](/services/vialoom/)** — una trayectoria de medición creada a partir de la geometría se importa y se convierte en pasos de la secuencia.
+- **[TSLoom](/services/tsloom/)** — los valores medidos se guardan automáticamente; el dictamen y el informe corren a cargo de TSLoom.
+
+Los tres productos son tecnología propia de VCANUS. Entre ellos no hace falta desarrollar ningún programa de integración. La instalación, los permisos y el alta de artículos siguen formando parte de la puesta en marcha.

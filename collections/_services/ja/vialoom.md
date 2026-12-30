@@ -1,24 +1,24 @@
 ---
 lang: ja
-title: "VRCAM"
-description: "スマート製造のための汎用ロボット CAM"
+title: "ViaLoom"
+description: "スマート製造のためのロボット CAM"
 date: 2019-10-03
 weight: 4
 header_transparent: false
 fa_icon: false
-icon: "assets/images/icons/vrcam-icon.svg"
-thumbnail: "/assets/images/gen/services/vrcam-thumb.webp"
-image: "/assets/images/gen/services/vrcam-hero.webp"
+icon: "assets/images/icons/vialoom-icon.svg"
+thumbnail: "/assets/images/gen/services/vialoom-thumb.webp"
+image: "/assets/images/gen/services/vialoom-hero.webp"
 
 hero:
   enabled: true
-  heading: "VRCAM"
+  heading: "ViaLoom"
   sub_heading: "精度を再定義し、インテリジェントにものづくりを。"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
   background_image_blend_mode: false
-  background_image: "/assets/images/gen/services/vrcam-hero.webp"
+  background_image: "/assets/images/gen/services/vialoom-hero.webp"
   fullscreen_mobile: false
   fullscreen_desktop: false
   height: 660px
@@ -34,19 +34,19 @@ hero:
         style: "primary"
 ---
 
-## スマート製造のための VCANUS 汎用ロボット CAM
+## スマート製造のための VCANUS ロボット CAM
 
-VRCAM は、積層造形、溶接、コーティング、ディスペンシング、機械加工などのロボットベースのアプリケーションに特化した CAM（Computer-Aided Manufacturing）ソリューションです。部品設計の最適化、工程シミュレーション、高精度なツールパス生成を行い、生産における品質・効率・柔軟性を確保します。インテリジェントな自動化、リアルタイムシミュレーション、VURT-X との緊密な統合により、設計から生産までのリードタイム短縮、エラー低減、生産性向上を実現します。
+ViaLoom は、積層造形、溶接、コーティング、ディスペンシング、機械加工などのロボットベースのアプリケーションに特化した CAM（Computer-Aided Manufacturing）ソリューションです。部品設計の最適化、工程シミュレーション、高精度なツールパス生成を行い、生産における品質・効率・柔軟性を確保します。インテリジェントな自動化、リアルタイムシミュレーション、VURT-X との緊密な統合により、設計から生産までのリードタイム短縮、エラー低減、生産性向上を実現します。
 
-## VRCAM を選ぶ理由
+## ViaLoom を選ぶ理由
 
-VRCAM により、次のことが可能になります。
+ViaLoom により、次のことが可能になります。
 - ロボットベースの製造に向けて設計を最適化し、加工性、材料効率、工程安定性を向上。
 - 精度、表面品質、サイクルタイムを高める最適なツールパスを生成。
 - 製造工程をシミュレーションし、生産前に潜在的な問題を特定・解決。
 - 設計から生産までのワークフローを自動化し、段取り時間と手作業を削減。
 
-従来の CAM ツールとは異なり、VRCAM はロボットベースの製造専用に設計されており、優れた精度・適応性・効率を提供します。さらに VURT-X とシームレスに統合し、End-to-End の自動化を実現します。
+従来の CAM ツールとは異なり、ViaLoom はロボットベースの製造専用に設計されており、優れた精度・適応性・効率を提供します。さらに VURT-X とシームレスに統合し、End-to-End の自動化を実現します。
 
 ## 主な機能
 

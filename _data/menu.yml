@@ -12,8 +12,8 @@ main:
         url: /services/deepvi/
       - name: "VURT-X"
         url: /services/vurtx/
-      - name: "VRCAM"
-        url: /services/vrcam/
+      - name: "ViaLoom"
+        url: /services/vialoom/
       - name: "RoboScan250"
         url: /services/roboscan250/
   - name: Solutions

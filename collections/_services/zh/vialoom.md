@@ -1,24 +1,24 @@
 ---
 lang: zh
-title: "VRCAM"
-description: "面向智能制造的通用机器人 CAM"
+title: "ViaLoom"
+description: "面向智能制造的机器人 CAM"
 date: 2019-10-03
 weight: 4
 header_transparent: false
 fa_icon: false
-icon: "assets/images/icons/vrcam-icon.svg"
-thumbnail: "/assets/images/gen/services/vrcam-thumb.webp"
-image: "/assets/images/gen/services/vrcam-hero.webp"
+icon: "assets/images/icons/vialoom-icon.svg"
+thumbnail: "/assets/images/gen/services/vialoom-thumb.webp"
+image: "/assets/images/gen/services/vialoom-hero.webp"
 
 hero:
   enabled: true
-  heading: "VRCAM"
+  heading: "ViaLoom"
   sub_heading: "重新定义精度，以智能驱动制造。"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
   background_image_blend_mode: false
-  background_image: "/assets/images/gen/services/vrcam-hero.webp"
+  background_image: "/assets/images/gen/services/vialoom-hero.webp"
   fullscreen_mobile: false
   fullscreen_desktop: false
   height: 660px
@@ -34,19 +34,19 @@ hero:
         style: "primary"
 ---
 
-## VCANUS 面向智能制造的通用机器人 CAM
+## VCANUS 面向智能制造的机器人 CAM
 
-VRCAM 是一款专为机器人应用打造的计算机辅助制造（CAM）解决方案，适用于增材制造、焊接、涂装、点胶和机械加工等场景。它可优化零件设计、仿真工艺过程并生成高精度刀具路径，确保生产的质量、效率与灵活性。凭借智能自动化、实时仿真以及与 VURT-X 的深度集成，VRCAM 帮助制造企业缩短交付周期、减少错误，并提升从设计到生产全流程的生产率。
+ViaLoom 是一款专为机器人应用打造的计算机辅助制造（CAM）解决方案，适用于增材制造、焊接、涂装、点胶和机械加工等场景。它可优化零件设计、仿真工艺过程并生成高精度刀具路径，确保生产的质量、效率与灵活性。凭借智能自动化、实时仿真以及与 VURT-X 的深度集成，ViaLoom 帮助制造企业缩短交付周期、减少错误，并提升从设计到生产全流程的生产率。
 
-## 为什么选择 VRCAM？
+## 为什么选择 ViaLoom？
 
-VRCAM 使用户能够：
+ViaLoom 使用户能够：
 - 针对机器人制造优化设计，提升可加工性、材料利用率和工艺稳定性。
 - 生成定制化刀具路径，提高精度、表面质量并缩短节拍时间。
 - 仿真制造过程，在投产前发现并解决潜在问题。
 - 实现从设计到生产的工作流自动化，减少准备时间和人工操作。
 
-与传统 CAM 工具不同，VRCAM 专为机器人制造而设计，提供更高的精度、适应性和效率，并与 VURT-X 无缝集成，实现 End-to-End（端到端）自动化。
+与传统 CAM 工具不同，ViaLoom 专为机器人制造而设计，提供更高的精度、适应性和效率，并与 VURT-X 无缝集成，实现 End-to-End（端到端）自动化。
 
 ## 主要功能
 

@@ -37,7 +37,7 @@ hero:
 
 **Visión inteligente. Control preciso. Automatización fluida.**
 
-VCANUS ofrece soluciones End-to-End de manufactura inteligente al integrar las tecnologías TSLoom, VURT-X, VRCAM, Edge AI y medición 3D. Nuestra experiencia abarca la visión artificial, la automatización robótica y la optimización de procesos impulsada por IA, lo que permite a los fabricantes lograr monitoreo en tiempo real, control predictivo y producción autónoma.
+VCANUS ofrece soluciones End-to-End de manufactura inteligente al integrar las tecnologías TSLoom, VURT-X, ViaLoom, Edge AI y medición 3D. Nuestra experiencia abarca la visión artificial, la automatización robótica y la optimización de procesos impulsada por IA, lo que permite a los fabricantes lograr monitoreo en tiempo real, control predictivo y producción autónoma.
 Con experiencia comprobada en recubrimiento roll-to-roll, clasificación de defectos en pantallas, alineación de máquinas, impresión 3D de metal y procesamiento de materiales con láser, ayudamos a las industrias a mejorar la calidad, reducir el desperdicio y optimizar la eficiencia mediante la automatización inteligente.
 
 ## ¿Por qué la manufactura inteligente de VCANUS?
@@ -100,10 +100,10 @@ Utilice sensores de desplazamiento 1D/2D para la inspección en línea y el perf
 | Inspección dimensional en tiempo real | Perfilado 3D con actuadores lineales |
 
 ### 3. Aplicaciones robóticas avanzadas
-Innove con VRCAM y VURT-X en el procesamiento de materiales de precisión:
+Innove con ViaLoom y VURT-X en el procesamiento de materiales de precisión:
 
 **Sistema de remoción de material con láser**
-- Escaneo 3D y planificación de trayectorias: utilice VRCAM para mapear las superficies de las piezas y generar trayectorias de herramienta óptimas.
+- Escaneo 3D y planificación de trayectorias: utilice ViaLoom para mapear las superficies de las piezas y generar trayectorias de herramienta óptimas.
 - Remoción adaptativa de material: controle láseres montados en robot con el control en tiempo real de VURT-X para remover material con precisión a nivel de micras.
 
 **Sistema de patronaje basado en sinterizado láser**
@@ -132,7 +132,7 @@ Realice marcado y procesamiento láser con un escáner mientras la pieza se desp
 |---|---|
 | Visión artificial | Monitoreo en tiempo real, clasificación de defectos y control adaptativo del proceso. |
 | Sensores de distancia y desplazamiento | Inspección en línea de alta velocidad, perfilado 3D y control de calidad automatizado. |
-| Automatización robótica | Procesamiento de materiales de precisión, planificación de trayectorias con VRCAM y control en tiempo real con VURT-X. |
+| Automatización robótica | Procesamiento de materiales de precisión, planificación de trayectorias con ViaLoom y control en tiempo real con VURT-X. |
 | Procesamiento láser On-The-Fly | Procesamiento continuo sin paradas, generación de trayectorias 3D y control de enfoque en tiempo real que sigue la superficie. |
 | Edge AI y medición 3D | Análisis predictivo, control estadístico de procesos y gestión de calidad en lazo cerrado. |
 
@@ -164,7 +164,7 @@ Realice marcado y procesamiento láser con un escáner mientras la pieza se desp
 
 ### Remoción de material con láser
 - Reto: la remoción manual de material era inconsistente y consumía mucho tiempo.
-- Solución: se implementaron escáneres láser montados en robot + planificación de trayectorias con VRCAM + control en tiempo real con VURT-X.
+- Solución: se implementaron escáneres láser montados en robot + planificación de trayectorias con ViaLoom + control en tiempo real con VURT-X.
 - Resultado: se redujo el tiempo de ciclo en un 20% y se mejoró la calidad del acabado superficial en un 15%.
 
 ## ¿Por qué elegir VCANUS?

@@ -1,7 +1,7 @@
 ---
 lang: de
 title: "VURT-X"
-description: "VCANUS Universal Robot Transformation X"
+description: "VCANUS Plattform für den Fertigungszellenbetrieb"
 date: 2019-10-03
 weight: 3
 header_transparent: false
@@ -13,7 +13,7 @@ image: "/assets/images/gen/services/vurtx-hero.webp"
 hero:
   enabled: true
   heading: "VURT-X"
-  sub_heading: "Kein Code. Keine Handbediengeräte. Einfach steuern."
+  sub_heading: "Plattform für den Fertigungszellenbetrieb"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -33,78 +33,114 @@ hero:
         outline: false
         style: "primary"
 ---
+## VURT-X — Plattform für den Fertigungszellenbetrieb
 
-## VCANUS Universal Robot Transformation - X
+**VURT-X** führt Roboter, Messgeräte, Bewegungsachsen und Steuerungen auf einem Bildschirm zusammen, sodass eine Zelle **aufgebaut und an derselben Stelle betrieben** wird. Statt zwischen einem eigenen Programm je Gerät zu wechseln, bauen Sie die Zelle in 3D auf, schreiben die Sequenz, prüfen sie in der Simulation und führen sie vom selben Bildschirm aus.
 
-VURT-X ist eine universelle Plattform zur Robotertransformation für die virtuelle Simulation und direkte Echtzeitsteuerung von Industrie- und kollaborativen Robotern. Indem VURT-X manuelle Teach-in-Prozesse ersetzt und klassischen Robotercode überflüssig macht, ermöglicht die Plattform eine schnellere Inbetriebnahme, mehr Flexibilität und eine vereinfachte Automatisierung durch intuitive Sequenzverwaltung und direkte Bedienung über eine grafische Oberfläche.
-VURT-X bietet eine einheitliche Plattform, um Roboter verschiedener Hersteller – etwa KUKA, Stäubli, FANUC, ABB und Rainbow Robotics – über eine gemeinsame Oberfläche zu verwalten; herstellerspezifische Programmierung entfällt. Darüber hinaus integriert VURT-X SPS-Funktionen von Beckhoff und ermöglicht so die nahtlose Steuerung von E/A-Signalen (z. B. Leuchten, Schalter, Taster), die für Automatisierungssysteme unverzichtbar sind.
-Für Hersteller mit heterogenen Roboterflotten verkürzt VURT-X die Einrichtungszeit, reduziert die Komplexität der Programmierung und steigert die Betriebseffizienz – Inbetriebnahme und Verwaltung von Robotern werden systematischer und kostengünstiger.
+Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
-## Warum braucht es eine universelle Robotertransformation?
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
-Die klassische Roboterprogrammierung stützt sich auf Handbediengeräte (Teach Pendants) und manuelle Programmierung – zeitaufwendig, fehleranfällig und unflexibel. Dieser Ansatz verzögert nicht nur die Inbetriebnahme, sondern erhöht auch den Wartungsaufwand, insbesondere bei mehreren Robotern.
-VURT-X löst diese Herausforderungen, indem es:
-- manuelles Teach-in durch direkte Steuerung über eine grafische Oberfläche ersetzt.
-- klassischen Robotercode durch automatisierte Sequenzverwaltung überflüssig macht.
-- virtuelle Simulation zur Bahnverifikation und Kollisionserkennung ermöglicht.
-- Echtzeitüberwachung und 3D-Visualisierung für präzisen Betrieb und Diagnose bereitstellt.
-Indem VURT-X fragmentierte, herstellerabhängige Abläufe durch eine einheitliche und skalierbare Lösung ersetzt, beschleunigt es die Inbetriebnahme, senkt den Engineering-Aufwand und steigert die Produktivität.
+---
 
-## Was Sie mit VURT-X erreichen
+## Was sich in der Fertigung wiederholt
 
-Mit VURT-X können Anwender:
-- Bewegungsbahnen in einer virtuellen Umgebung simulieren und verifizieren sowie Kollisionen erkennen.
-- Roboter ohne Handbediengerät direkt über eine intuitive grafische Oberfläche bedienen.
-- Bewegungen von Robotern und externen Systemen für koordinierte, hochpräzise Aufgaben synchronisieren.
-- den Roboterstatus in Echtzeit mit 3D-Visualisierung überwachen.
-- Sequenzen erstellen, simulieren und ausführen – einschließlich Punkt-zu-Punkt-Bewegungen und benutzerdefinierter Aufgaben (z. B. Pick-and-Place, Prüfung, Verpackung, Etikettierung).
-- eine integrierte SPS für anspruchsvolle Automatisierungslogik programmieren und nutzen.
+Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo sie gebaut werden.
 
-<img src="/assets/images/gen/services/vurt-x.png" alt="Funktionsweise" width="900"/>
+- **Zeit für das Einrichten** — Positionen, die die Zeichnung längst enthält, werden bei jedem Variantenwechsel erneut geteacht. Für die eigentliche Feinabstimmung bleibt weniger Zeit.
+- **Getrennte Werkzeuge** — die Bahn erzeugen, den Roboter fahren und die Messwerte zusammenführen geschieht jeweils in einem anderen Programm.
+- **Kein Blick auf die Anlage** — erst vor Ort ist zu erkennen, in welcher Stellung die Anlage steht und was sie gerade tut.
 
-## Hauptfunktionen
+Ändert sich die Variante, wird die Bahn neu erzeugt; entsteht eine neue Maschine, wird die Betriebssoftware neu entwickelt. Auch eine Linie, die stets dieselbe Arbeit verrichtet, kann mit der Zeit an Genauigkeit verlieren und braucht dann eine Kalibrierung.
 
-### Roboterkompatibilität
-- Industrieroboter: KUKA, Stäubli, FANUC, ABB usw.
-- Kollaborative Roboter: Rainbow Robotics, Doosan Robotics, Neuromeka
+---
 
-### Virtuelle Simulation
-- Verwaltung benutzerdefinierter 3D-Modelle (Werkzeuge, Ziele, Hindernisse).
-- Prüfung der Bewegungsausführbarkeit und Kollisionserkennung.
-- Simulation und Validierung von Sequenzen.
+## Die sechs Kernfunktionen
 
-### Direkte Bedienung
-- Betriebsarten Hand/Automatik.
-- Tippbetrieb, Eilgang, Linear- und Achsbewegung.
-- Steuerung von Punkt-zu-Punkt- und Gelenkwinkelbewegungen.
+- **Bahnaufbau und direkte Gerätesteuerung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen. Mehrere Bewegungen lassen sich zu einer Bahn ohne Halt bündeln
+- **Echtzeit-Digitalzwilling** — nicht nur Roboter: Zustand und Ergebnisse von Anlagen, Sensoren und Kameras zeigen die Zelle in Echtzeit
+- **Integrierte Arbeitsumgebung** — 3D-Modelle einpflegen, Szene aufbauen, Sequenz schreiben, simulieren und betreiben in einem Programm
+- **Kombinierbare Einzelbewegungen** — die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung zu einer Sequenz verbunden, sodass Bearbeiten, Messen und Handhaben in denselben Zyklus fallen und die Art des Kombinierens über Fabrikate hinweg gleich bleibt
+- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in Zweige auf eigenen Geräten, und erst wenn jeder Zweig fertig ist, geht es weiter
+- **Kalibrierte Robotergenauigkeit** (Option) — Nullpunkt und Bezugsebene werden beim Aufbau der Zelle gesetzt, und die von Roboter zu Roboter verschiedenen mechanischen Kalibrierwerte gehen in die Bahnberechnung ein. Zum Umfang für Ihre Zelle sprechen Sie uns bitte an
 
-### Echtzeitsteuerung und synchronisierte Bewegung
-- Datenaustausch mit externen Systemen (EtherCAT, TCP/IP, Beckhoff ADS).
-- Zykluszeit: 4–10 ms (abhängig von Roboter und Protokoll).
-- Geschwindigkeits- und Positionssynchronisation zur Koordination mehrerer Achsen.
+<img src="/assets/images/gen/de/services/vurtx-workspace-flow.svg" alt="Von der Anlage bis zum Betrieb, in einem Programm — Zelle aufbauen, Sequenz schreiben, in Simulation prüfen, betreiben." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Echtzeitüberwachung und 3D-Visualisierung
-- Live-Überwachung des Roboterstatus (Gelenkwinkel, Positionen usw.).
-- Verfolgung von SPS-Werten in Echtzeit.
+---
 
-### Sequenzsteuerung und Aufgabenverwaltung
-- Sequenzsteuerung (Start, Stopp, Pause, Reset).
-- Erstellung, Registrierung und Verwaltung von Aufgaben (Punkt-zu-Punkt-Bewegung, benutzerdefinierte Aufgaben mit PC- oder SPS-Anbindung).
-- Einrichtung von Verriegelungen für eine sichere Aufgabenausführung.
+## Die Bahn aufbauen und den Roboter direkt bewegen
 
-### Hohe Erweiterbarkeit 
-- Automatische Bahn-/Sequenzgenerierung durch Integration von CAM-Software.
-- Kompatibilität mit Messgeräten (3D-Vision, ToF-Kameras, Stereokameras usw.).
+VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
-### SPS-Programmierung und -Nutzung
-- Unterstützte Sprachen: LD (Ladder Diagram), FBD (Function Block Diagram), ST (Structured Text), SFC (Sequential Function Chart), C/C++.
-- Lesen/Schreiben von SPS-Parametern für eine nahtlose Integration der Automatisierungslogik.
+<img src="/assets/images/gen/de/services/vurtx-control-layers.svg" alt="Was VURT-X je nach Geräteart übernimmt" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-### Fehlermanagement
-- Fehlerkompensation (Einrichtfehler: Koordinatenkompensation; Positionsfehler: tabellenbasierte 3D-Kompensation).
-- Verwaltung von Fehlertabellen (Registrierung, Aktualisierung).
+**Durchgehende Bahnbewegung** — mehrere Bewegungen lassen sich zu einer Bahn bündeln und ohne Halt zwischen den Punkten fahren. Gebraucht wird das auf Abschnitten, die einer Bahn gleichmäßig folgen müssen. Der unterstützte Umfang hängt vom Robotermodell ab.
 
-### Zentrale Steuerung von Robotersystemen (Enterprise Edition)
-- Integration von Robotern verschiedener Hersteller über eine gemeinsame Schnittstelle und eine benutzerfreundliche grafische Oberfläche.
-- Sequenzsteuerung mehrerer Roboter in Echtzeit – einzelne Handbediengeräte sind nicht mehr erforderlich.
-- Integrierte Überwachung der gesamten Fertigung mit 3D-Visualisierung.
+Eine Bearbeitungs- oder Messmaschine mit eigenem Programm lässt dieses als einen Sequenzschritt rufen, und Spanner und Vorrichtungen ohne Steuerung fahren direkt über VURT-X. Alle drei kommen in einer Zelle zusammen vor.
+
+---
+
+## Einzelbewegungen zu einem Zyklus verbunden
+
+Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbunden. Drehen, Greifen, Spannen, Tür öffnen, ein Bearbeitungsprogramm aufrufen, in Messstellung fahren und scannen liegen **in einer Sequenz**. Die Art des Kombinierens bleibt über Fabrikate hinweg gleich.
+
+<img src="/assets/images/gen/de/services/vurtx-unit-actions.svg" alt="Einzelbewegungen zu einem Zyklus verbunden — wie die Einzelbewegungen jeder Maschine in eine Sequenz kommen." style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+
+- **Ein Zyklus für einen kombinierten Prozess** — Schritte für Bearbeiten, Messen und Handhaben gehen gemeinsam hinein. Arbeiten verschiedener Art werden nicht getrennt aufgebaut.
+- **E/A-Aktionen ebenso** — eine über SPS-Signale geführte Spannvorrichtung, ein Futter oder eine Vorrichtung geht als ein Schritt „Signal schreiben" hinein; die Sequenz wartet auf das Rückmeldesignal und setzt erst dann fort, mit einer Wartegrenze daneben.
+- **Parallele Zweige mit Zusammenführung** — ein Abschnitt teilt sich in mehrere Zweige, jedem Zweig werden eigene Geräte zugewiesen, und erst wenn jeder Zweig fertig ist, geht es weiter.
+
+Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messen oder zu bearbeiten, ohne die Linie anzuhalten.
+
+---
+
+## Geräte, aus denen eine Zelle besteht
+
+- **Knickarmroboter** — fahren einer Bahn folgend in Bearbeitungs-, Mess- und Handhabungsstellungen
+- **Transportroboter** — bringen Teile in die Zelle und aus ihr heraus
+- **3D-Messgeräte und Scanner** — halten eine Messstellung und senden die Messwerte weiter
+- **Laser- und Bearbeitungsanlagen** — das eigene Programm der Steuerung wird als ein Sequenzschritt aufgerufen
+- **Tische und Rundachsen** — ändern die Lage des Teils
+- **Kameras und Sensoren** — kommen für Ausrichtung und Zustandsprüfung hinzu
+
+Wechselt ein Gerät, **bleiben Bildschirm und Bedienschritte für die Fertigung dieselben**. Was sich zwischen Fabrikaten unterscheidet — Achsbenennung, Vorzeichen, Bewegungsgrenzen — nimmt das Produkt auf. Eine Geräteart, die nicht auf der Liste steht, wird über die generische Anbindung angeschlossen.
+
+---
+
+## Anwendungsfelder
+
+- **Bearbeiten und Nachbearbeiten** — Entgraten, Polieren, Auftragen und andere bahngeführte Arbeiten
+- **Messen und Prüfen** — mit einem 3D-Scanner in Messstellungen fahren
+- **Logistik und Handhabung** — Pick-and-place, Verpacken, Etikettieren, Transportieren
+- **Hohe Variantenzahl, kleine Losgrößen** — Fertigung, in der das Teil oft wechselt und Bahnen oft neu erzeugt werden
+
+Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
+
+---
+
+## Für den Maschinenbau
+
+Eine Zelle wird schnell aufgebaut, und ändert sich etwas, wird sie schnell angepasst.
+
+- **Module werden zu einer Zelle zusammengeführt** — Geräteart und Stückzahl wählen, zu einer Zelle zusammenstellen, die Sequenz schreiben und sofort prüfen.
+- **Änderungen werden schnell beantwortet** — ändert sich eine Anforderung, wird die Sequenz angepasst und der nächste Lauf übernimmt sie.
+- **Betriebssoftware wird nicht neu geschrieben** — Bildschirme, Sequenzerstellung, Simulation und Betrieb sind bereits vorhanden.
+
+---
+
+## Wie eingeführt wird
+
+- **Im Browser geöffnet** — auf dem Fertigungs-PC wird nichts installiert. Mit der Adresse allein steht derselbe Bildschirm auch im Büro zur Verfügung.
+- **Auf einem Server im Werk** — das Produkt läuft auf einem Server im Werk. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
+- **Beginnend mit einer Zelle** — ein Roboter und ein Messgerät ergeben bereits eine Zelle. Kommt ein Gerät hinzu, erscheint es daneben.
+
+Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
+
+---
+
+## Anschluss nach vorn und nach hinten
+
+- **[ViaLoom](/services/vialoom/)** — eine aus der Geometrie erzeugte Messbahn wird übernommen und zu Sequenzschritten.
+- **[TSLoom](/services/tsloom/)** — Messwerte werden automatisch abgelegt; Bewertung und Prüfbericht sind Sache von TSLoom.
+
+Alle drei Produkte sind eigene Technik von VCANUS. Zwischen ihnen muss kein Anbindungsprogramm entwickelt werden. Installation, Berechtigungen und das Anlegen der Artikel gehören weiterhin zur Einrichtung.

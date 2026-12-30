@@ -37,7 +37,7 @@ hero:
 
 **Intelligente Bildverarbeitung. Präzise Steuerung. Nahtlose Automatisierung.**
 
-VCANUS liefert End-to-End-Lösungen für die intelligente Fertigung, indem TSLoom, VURT-X, VRCAM, Edge AI und 3D-Messtechnik integriert werden. Unsere Kompetenz umfasst Machine Vision, Roboterautomatisierung und KI-gestützte Prozessoptimierung und ermöglicht Herstellern Echtzeit-Überwachung, vorausschauende Regelung und autonome Produktion.
+VCANUS liefert End-to-End-Lösungen für die intelligente Fertigung, indem TSLoom, VURT-X, ViaLoom, Edge AI und 3D-Messtechnik integriert werden. Unsere Kompetenz umfasst Machine Vision, Roboterautomatisierung und KI-gestützte Prozessoptimierung und ermöglicht Herstellern Echtzeit-Überwachung, vorausschauende Regelung und autonome Produktion.
 Mit nachgewiesener Erfahrung in Rolle-zu-Rolle-Beschichtung, Klassifizierung von Displaydefekten, Maschinenausrichtung, Metall-3D-Druck und laserbasierter Materialbearbeitung helfen wir Unternehmen, durch intelligente Automatisierung die Qualität zu steigern, Ausschuss zu reduzieren und die Effizienz zu optimieren.
 
 ## Warum intelligente Fertigung mit VCANUS?
@@ -100,10 +100,10 @@ Setzen Sie 1D/2D-Wegsensoren für Inline-Prüfung und 3D-Profilierung ein:
 | Maßprüfung in Echtzeit | 3D-Profilierung mit Linearaktoren |
 
 ### 3. Fortschrittliche Roboteranwendungen
-Innovative Präzisionsmaterialbearbeitung mit VRCAM und VURT-X:
+Innovative Präzisionsmaterialbearbeitung mit ViaLoom und VURT-X:
 
 **Laserbasiertes Materialabtragssystem**
-- 3D-Scannen und Bahnplanung: Bauteiloberflächen mit VRCAM erfassen und optimale Werkzeugbahnen erzeugen.
+- 3D-Scannen und Bahnplanung: Bauteiloberflächen mit ViaLoom erfassen und optimale Werkzeugbahnen erzeugen.
 - Adaptiver Materialabtrag: Robotergeführte Laser mit der Echtzeitsteuerung von VURT-X ansteuern, um Material mit Mikrometergenauigkeit abzutragen.
 
 **Strukturierungssystem auf Basis von Lasersintern**
@@ -132,7 +132,7 @@ Laserbeschriftung und -bearbeitung mit einem Scanner, während sich das Werkstü
 |---|---|
 | Machine Vision | Echtzeit-Überwachung, Defektklassifizierung und adaptive Prozessregelung. |
 | Abstands- und Wegsensoren | Hochgeschwindigkeits-Inline-Prüfung, 3D-Profilierung und automatisierte Qualitätskontrolle. |
-| Roboterautomatisierung | Präzisionsmaterialbearbeitung, VRCAM-Bahnplanung und VURT-X Echtzeitsteuerung. |
+| Roboterautomatisierung | Präzisionsmaterialbearbeitung, ViaLoom-Bahnplanung und VURT-X Echtzeitsteuerung. |
 | On-The-Fly-Laserbearbeitung | Kontinuierliche Bearbeitung ohne Anhalten, 3D-Bahnerzeugung und oberflächenfolgende Fokusregelung in Echtzeit. |
 | Edge AI und 3D-Messtechnik | Prädiktive Analysen, statistische Prozesslenkung und geschlossenes Qualitätsmanagement. |
 
@@ -164,7 +164,7 @@ Laserbeschriftung und -bearbeitung mit einem Scanner, während sich das Werkstü
 
 ### Laserbasierter Materialabtrag
 - Herausforderung: Manueller Materialabtrag war ungleichmäßig und zeitaufwendig.
-- Lösung: Einsatz robotergeführter Laserscanner mit VRCAM-Bahnplanung und VURT-X Echtzeitsteuerung.
+- Lösung: Einsatz robotergeführter Laserscanner mit ViaLoom-Bahnplanung und VURT-X Echtzeitsteuerung.
 - Ergebnis: 20 % kürzere Taktzeit und 15 % bessere Oberflächengüte.
 
 ## Warum VCANUS?

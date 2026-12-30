@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 436" role="img" aria-label="将单位动作组合为一个循环" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>将单位动作组合为一个循环</title><rect width="1100" height="436" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">将单位动作组合为一个循环</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#475569">将装置提供的单位动作按顺序与条件加以组合</text>
+<rect x="40" y="80" width="1020" height="74" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
+<text x="64" y="108" font-size="14" font-weight="700" fill="#0b1f3b">VURT-X  —  以一条序列管理顺序、条件与分支</text>
+<text x="64" y="135" font-size="12" fill="#475569">旋转  →  抓取  →  夹紧  →  开门  →  加工程序  →  关门  →  放置  →  测量姿态  →  扫描  →  发送结果</text>
+<path d="M 135.6 160 L 135.6 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 131.6 177 L 135.6 183 L 139.6 177 Z" fill="#1f6feb"/>
+<rect x="40.0" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="135.6" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">加工装置</text>
+<rect x="40.0" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="48.0" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="256" text-anchor="middle" font-size="12" fill="#0f172a">开门</text>
+<rect x="48.0" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="290" text-anchor="middle" font-size="12" fill="#0f172a">调用加工程序</text>
+<rect x="48.0" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="135.6" y="324" text-anchor="middle" font-size="12" fill="#0f172a">关门</text>
+<path d="M 342.79999999999995 160 L 342.79999999999995 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 338.79999999999995 177 L 342.79999999999995 183 L 346.79999999999995 177 Z" fill="#1f6feb"/>
+<rect x="247.2" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="342.79999999999995" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">多轴机器人</text>
+<rect x="247.2" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="255.2" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="256" text-anchor="middle" font-size="12" fill="#0f172a">抓取</text>
+<rect x="255.2" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="290" text-anchor="middle" font-size="12" fill="#0f172a">沿路径移动</text>
+<rect x="255.2" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="342.79999999999995" y="324" text-anchor="middle" font-size="12" fill="#0f172a">放置</text>
+<path d="M 550.0 160 L 550.0 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 546.0 177 L 550.0 183 L 554.0 177 Z" fill="#1f6feb"/>
+<rect x="454.4" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550.0" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">3D 测量机与相机</text>
+<rect x="454.4" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="462.4" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="256" text-anchor="middle" font-size="12" fill="#0f172a">测量姿态</text>
+<rect x="462.4" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="290" text-anchor="middle" font-size="12" fill="#0f172a">扫描与拍摄</text>
+<rect x="462.4" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="550.0" y="324" text-anchor="middle" font-size="12" fill="#0f172a">发送结果</text>
+<path d="M 757.1999999999999 160 L 757.1999999999999 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 753.1999999999999 177 L 757.1999999999999 183 L 761.1999999999999 177 Z" fill="#1f6feb"/>
+<rect x="661.5999999999999" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="757.1999999999999" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">载台</text>
+<rect x="661.5999999999999" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="669.5999999999999" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="256" text-anchor="middle" font-size="12" fill="#0f172a">旋转</text>
+<rect x="669.5999999999999" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="290" text-anchor="middle" font-size="12" fill="#0f172a">回原点</text>
+<rect x="669.5999999999999" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="757.1999999999999" y="324" text-anchor="middle" font-size="12" fill="#0f172a">停止</text>
+<path d="M 964.4 160 L 964.4 182" stroke="#1f6feb" stroke-width="1.4"/>
+<path d="M 960.4 177 L 964.4 183 L 968.4 177 Z" fill="#1f6feb"/>
+<rect x="868.8" y="190" width="191.2" height="30" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="964.4" y="210" text-anchor="middle" font-size="13" font-weight="700" fill="#0b1f3b">夹具与治具</text>
+<rect x="868.8" y="228" width="191.2" height="110" rx="7" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<rect x="876.8" y="238" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="256" text-anchor="middle" font-size="12" fill="#0f172a">写信号</text>
+<rect x="876.8" y="272" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="290" text-anchor="middle" font-size="12" fill="#0f172a">等待确认</text>
+<rect x="876.8" y="306" width="175.2" height="28" rx="14" fill="#eff6ff"/>
+<text x="964.4" y="324" text-anchor="middle" font-size="12" fill="#0f172a">脉冲输出</text>
+<rect x="40" y="356" width="1020" height="46" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="550" y="384" text-anchor="middle" font-size="12.5" fill="#94a3b8">装置控制器  —  单位动作、实时插补、互锁与安全均保持原样。</text>
+</svg>

@@ -44,7 +44,7 @@ VCANUS ist spezialisiert auf Echtzeit-Datenverarbeitung, KI-gestützte Analytik 
 
 ### 3. Intelligente Steuerungs- & Strukturierungssysteme
 - **Hochgeschwindigkeits-Synchronsteuerung**: Mehrachsige, hochdynamische Synchronsteuerung, einschließlich 3D-OTF-Steuerung (On-The-Fly), für Präzisionsaufgaben in Echtzeit.
-- **Intelligente Bahngenerierung**: Automatische Generierung optimaler Bahnen für Roboter, Laser und automatisierte Systeme, validiert mit digitalen Zwillingen. (VRCAM)
+- **Intelligente Bahngenerierung**: Automatische Generierung optimaler Bahnen für Roboter, Laser und automatisierte Systeme, validiert mit digitalen Zwillingen. (ViaLoom)
 - **Laserstrukturierungssysteme**: 2D/3D-Strukturierung sowie Materialabtrag und Leiterbahnstrukturierung für FPD- und Halbleiterfertigung und Bearbeitungsprozesse.
 - **Adaptive Systeme**: Adaptive Echtzeitregelung und hybride Selbstoptimierung aus PID + KI für einen stabilen, effizienten Betrieb. (VURT-X)
 
@@ -62,7 +62,7 @@ VCANUS ist spezialisiert auf Echtzeit-Datenverarbeitung, KI-gestützte Analytik 
 | TSLoom | Echtzeit-Analyse von Zeitreihendaten | Monitoring, vorausschauende Wartung, Qualitätskontrolle |
 | DeepVi | KI-basierte Vision-Analytik | Fehlererkennung & -klassifizierung, Präzisionsprüfung (Messung, Code-Lesen) |
 | VURT-X | Adaptive Regelungs- & Feedbacksysteme | Robotik, Prozessoptimierung |
-| VRCAM | 3D-Scanning & Bahnplanung | Automatisierung, Präzisionsaufgaben |
+| ViaLoom | 3D-Scanning & Bahnplanung | Automatisierung, Präzisionsaufgaben |
 
 
 ## Über die Fertigung hinaus
