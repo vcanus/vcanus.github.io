@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "製品"
-  sub_heading: "当社の製品は、お客様のビジネスの成功を支えます。"
+  sub_heading: "時系列と画像、形状と動作 — 扱う対象ごとに製品があります。同じ構造の上にあるため、必要なだけ組み合わせられます。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

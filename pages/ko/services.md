@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "제품"
-  sub_heading: "우리의 제품은 고객이 비즈니스 성공을 달성할 수 있도록 지원합니다."
+  sub_heading: "시계열과 영상, 형상과 동작 — 다루는 대상마다 제품이 있습니다. 같은 구조 위에 있어 필요한 만큼 함께 씁니다."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

@@ -8,8 +8,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "From Data to Control.<br>Assembled, Not Just Coded."
-  sub_heading: "From data acquisition and analysis to judgment and robot control — we build the software the factory floor needs."
+  heading: "From Data to Control.<br>AI, Assembled to Grow."
+  sub_heading: "From acquisition and analysis to judgment and device control — a product for each kind of data and domain."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -24,7 +24,7 @@ hero:
 services:
   enabled: true
   heading: "Our Products"
-  sub_heading: "Discover our cutting-edge platforms designed to drive innovation and efficiency."
+  sub_heading: "Products that handle data, and products that move equipment. Use one on its own, or use them together."
   limit: 4
   columns: 2
   sort: "weight" # 'date'
@@ -36,22 +36,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "Proven where it matters"
-  sub_heading: "We verified performance on public reference datasets, and we will run that same setup on your data."
+  heading: "Everything you need is already in the product"
+  sub_heading: "Collection, preprocessing, judgment and control come as nodes — you decide the combination. Widening the scope leaves the original setup intact."
   features:
     enabled: true
     list:
-      - text: "Verified on public reference data — every algorithm we used is reproducible as a standard node setup"
-        fa_icon: "fas fa-clipboard-check"
-      - text: "Self-contained on your own network — nothing leaves the plant"
-        fa_icon: "fas fa-shield-halved"
+      - text: "Combine what is already there — nodes from collection through control"
+        fa_icon: "fas fa-cubes"
+      - text: "Widen without rebuilding — a larger scope keeps the original setup"
+        fa_icon: "fas fa-expand"
       - text: "AI is optional — run on rules alone, or add AI where it pays"
         fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "Read the technical write-up"
-        url: "/blog/2026-12-24-tsloom-tech/"
+      - text: "See all products"
+        url: "/services"
         external: false
         fa_icon: ""
         size: large
@@ -78,8 +78,8 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "Let's start with what your floor actually needs"
-  sub_heading: "Which equipment, which signals, how far to automate — we look at where you are and propose the steps."
+  heading: "Let's decide where to start"
+  sub_heading: "What to collect and how far to automate — we look at your current setup and propose the steps."
   features:
     enabled: false
     list: []

@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "产品"
-  sub_heading: "我们的产品助力客户取得商业成功。"
+  sub_heading: "时序数据与图像、形状与动作 — 每类对象都有相应产品。它们构建在同一结构之上，可按需组合。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

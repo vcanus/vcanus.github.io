@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "让数据成为智能。<br>点滴积累，字节为始。"
-  sub_heading: "VCANUS 依托实时分析、Edge AI 与数字孪生技术，助力各行业实现更智能的决策、更高效的自动化与更高的精度。"
+  heading: "从数据到控制。<br>组装 AI，持续扩展。"
+  sub_heading: "从采集、分析、判定到设备控制 — 针对不同数据与领域都有相应产品。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "我们的产品"
-  sub_heading: "探索我们为推动创新与提升效率而打造的前沿平台。"
+  sub_heading: "既有处理数据的产品，也有驱动设备的产品。可以单独使用，也可以组合使用。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'
@@ -37,24 +37,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "数据驱动进步。"
-  sub_heading: "我们的 AI 解决方案将原始数据转化为可执行的洞察，帮助企业优化运营效率、精度与适应能力。"
+  heading: "所需功能已在产品之中"
+  sub_heading: "采集、预处理、判定与控制均以节点形式备齐，只需决定组合方式。扩大范围时也沿用最初的构成。"
   features:
-    enabled: false
+    enabled: true
     list:
-      - text: "在 front matter 中配置首页各版块。"
-        fa_icon: "fas fa-check"
-      - text: "高级首屏图片版块，提供数十种设计选项。"
-        fa_icon: "fas fa-check"
-      - text: "完全响应式，并针对 SEO 优化。"
-        fa_icon: "fas fa-check"
-      - text: "多种内容类型，包括服务、项目、博客等。"
-        fa_icon: "fas fa-check"
+      - text: "组合现成功能 — 从采集到控制都已备好节点"
+        fa_icon: "fas fa-cubes"
+      - text: "扩展不必重做 — 范围变大也不重新搭建最初的构成"
+        fa_icon: "fas fa-expand"
+      - text: "AI 是选项 — 仅用规则也能运行，也可加入 AI"
+        fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "关于我们"
-        url: "/about"
+      - text: "查看全部产品"
+        url: "/services"
         external: false
         fa_icon: ""
         size: large
@@ -81,17 +79,11 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "以数据驱动的专业能力，攻克复杂挑战。"
-  sub_heading: "从概念到部署，我们将您的构想转化为智能解决方案。"
+  heading: "从哪里开始，我们一起定"
+  sub_heading: "采集什么、自动化到什么程度 — 我们查看现有构成并提出步骤建议。"
   features:
     enabled: false
-    list:
-      - text: "实时分析，即时获取洞察。"
-        fa_icon: "fas fa-bolt"
-      - text: "Edge AI，实现低延迟的设备端智能。"
-        fa_icon: "fas fa-microchip"
-      - text: "数字孪生，用于虚拟测试与仿真。"
-        fa_icon: "fas fa-project-diagram"
+    list: []
   buttons:
     enabled: true
     list:

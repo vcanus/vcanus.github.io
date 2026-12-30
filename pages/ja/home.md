@@ -9,8 +9,8 @@ meta_title: "データイノベーター"
 
 hero:
   enabled: true
-  heading: "データをインテリジェンスへ。<br>1バイトずつ確実に。"
-  sub_heading: "VCANUSは、リアルタイム分析、Edge AI、デジタルツインを活用し、あらゆる産業でよりスマートな意思決定、効率的な自動化、高精度化を実現します。"
+  heading: "データから制御まで。<br>AI を組み立て、拡張する。"
+  sub_heading: "収集と分析、判定から装置制御まで — データと分野に合った製品があります。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "製品"
-  sub_heading: "イノベーションと効率化を推進する最先端のプラットフォームをご紹介します。"
+  sub_heading: "データを扱う製品と、装置を動かす製品があります。一つだけでも、組み合わせても使えます。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'
@@ -37,24 +37,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "データが進化を生む場所。"
-  sub_heading: "VCANUSのAIソリューションは、生データを実用的なインサイトへと変換し、業務の効率・精度・適応性の最適化を支援します。"
+  heading: "必要な機能はすでに製品の中にあります"
+  sub_heading: "収集・前処理・判定・制御がノードとして揃っており、組み合わせを決めるだけです。範囲を広げるときも最初の構成をそのまま使います。"
   features:
-    enabled: false
+    enabled: true
     list:
-      - text: "トップページの各セクションはフロントマターで設定できます。"
-        fa_icon: "fas fa-check"
-      - text: "多彩なデザインオプションを備えた高機能なヒーロー画像セクション。"
-        fa_icon: "fas fa-check"
-      - text: "完全レスポンシブ対応、SEO最適化済み。"
-        fa_icon: "fas fa-check"
-      - text: "サービス、プロジェクト、ブログなど複数のコンテンツタイプに対応。"
-        fa_icon: "fas fa-check"
+      - text: "揃った機能を組み合わせる — 収集から制御までノードとして用意されています"
+        fa_icon: "fas fa-cubes"
+      - text: "広げてもそのまま — 範囲が大きくなっても最初の構成を作り直しません"
+        fa_icon: "fas fa-expand"
+      - text: "AI は選択 — ルールだけでも、AI を加えても運用します"
+        fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "会社概要"
-        url: "/about"
+      - text: "すべての製品を見る"
+        url: "/services"
         external: false
         fa_icon: ""
         size: large
@@ -81,17 +79,11 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "データドリブンの専門性で、複雑な課題を解決します。"
-  sub_heading: "構想からデプロイまで、お客様のビジョンをインテリジェントなソリューションへと形にします。"
+  heading: "どこから始めるかを一緒に決めます"
+  sub_heading: "何を集め、どこまで自動化するか — 現在の構成を見て段階をご提案します。"
   features:
     enabled: false
-    list:
-      - text: "リアルタイム分析で即座にインサイトを取得。"
-        fa_icon: "fas fa-bolt"
-      - text: "Edge AIによる低遅延のオンデバイス処理。"
-        fa_icon: "fas fa-microchip"
-      - text: "デジタルツインによる仮想検証とシミュレーション。"
-        fa_icon: "fas fa-project-diagram"
+    list: []
   buttons:
     enabled: true
     list:

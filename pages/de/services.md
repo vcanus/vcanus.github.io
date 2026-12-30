@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Produkte"
-  sub_heading: "Unsere Produkte unterstützen Kunden auf dem Weg zum geschäftlichen Erfolg."
+  sub_heading: "Zeitreihen und Bilder, Geometrie und Bewegung — für jeden Gegenstand ein Produkt. Sie stehen auf derselben Struktur und lassen sich beliebig kombinieren."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

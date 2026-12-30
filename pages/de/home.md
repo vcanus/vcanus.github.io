@@ -9,8 +9,8 @@ meta_title: "Data Innovator"
 
 hero:
   enabled: true
-  heading: "Aus Daten wird Intelligenz.<br>Byte für Byte."
-  sub_heading: "VCANUS nutzt Echtzeit-Analytik, Edge AI und digitale Zwillinge für fundiertere Entscheidungen, effizientere Automatisierung und höhere Präzision – branchenübergreifend."
+  heading: "Von Daten zur Steuerung.<br>KI zusammensetzen und erweitern."
+  sub_heading: "Von Erfassung und Analyse über die Beurteilung bis zur Gerätesteuerung — für jede Art von Daten und Domäne ein Produkt."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "Unsere Produkte"
-  sub_heading: "Entdecken Sie unsere zukunftsweisenden Plattformen für Innovation und Effizienz."
+  sub_heading: "Produkte, die Daten verarbeiten, und Produkte, die Anlagen bewegen. Einzeln nutzbar oder gemeinsam."
   limit: 4
   columns: 2
   sort: "weight" # 'date'
@@ -37,24 +37,22 @@ intro:
   enabled: true
   align: left
   image: "/assets/images/gen/content/where-data-meets-progress-thumbnail.webp"
-  heading: "Wo Daten Fortschritt schaffen."
-  sub_heading: "Unsere KI-gestützten Lösungen machen aus Rohdaten verwertbare Erkenntnisse und helfen Unternehmen, Effizienz, Präzision und Anpassungsfähigkeit ihrer Abläufe zu optimieren."
+  heading: "Was Sie brauchen, steckt bereits im Produkt"
+  sub_heading: "Erfassung, Vorverarbeitung, Beurteilung und Steuerung liegen als Nodes vor — Sie bestimmen nur die Kombination. Auch bei größerem Umfang bleibt die ursprüngliche Konfiguration bestehen."
   features:
-    enabled: false
+    enabled: true
     list:
-      - text: "Die Abschnitte der Startseite im Front Matter konfigurieren."
-        fa_icon: "fas fa-check"
-      - text: "Ein erweiterter Hero-Bildbereich mit zahlreichen Gestaltungsoptionen."
-        fa_icon: "fas fa-check"
-      - text: "Vollständig responsiv und SEO-optimiert."
-        fa_icon: "fas fa-check"
-      - text: "Mehrere Inhaltstypen, darunter Leistungen, Projekte, Blog und mehr."
-        fa_icon: "fas fa-check"
+      - text: "Vorhandenes kombinieren — Nodes von der Erfassung bis zur Steuerung"
+        fa_icon: "fas fa-cubes"
+      - text: "Erweitern ohne Neubau — größerer Umfang, gleiche Konfiguration"
+        fa_icon: "fas fa-expand"
+      - text: "KI ist optional — mit Regeln allein oder mit KI betreiben"
+        fa_icon: "fas fa-sliders"
   buttons:
     enabled: true
     list:
-      - text: "Über uns"
-        url: "/about"
+      - text: "Alle Produkte ansehen"
+        url: "/services"
         external: false
         fa_icon: ""
         size: large
@@ -81,17 +79,11 @@ outro:
   enabled: true
   align: center
   image: false
-  heading: "Lösen Sie komplexe Herausforderungen mit unserer datengetriebenen Expertise."
-  sub_heading: "Wir machen aus Ihrer Vision intelligente Lösungen – vom Konzept bis zum Einsatz."
+  heading: "Gemeinsam festlegen, wo wir anfangen"
+  sub_heading: "Was erfasst wird und wie weit automatisiert — wir sehen uns Ihre Konfiguration an und schlagen die Schritte vor."
   features:
     enabled: false
-    list:
-      - text: "Echtzeit-Analytik für sofortige Erkenntnisse."
-        fa_icon: "fas fa-bolt"
-      - text: "Edge AI für Intelligenz direkt am Gerät mit geringer Latenz."
-        fa_icon: "fas fa-microchip"
-      - text: "Digitale Zwillinge für virtuelle Tests und Simulation."
-        fa_icon: "fas fa-project-diagram"
+    list: []
   buttons:
     enabled: true
     list:
