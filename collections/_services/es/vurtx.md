@@ -131,6 +131,10 @@ El beneficio es mayor donde tanto las trayectorias como los requisitos cambian c
 
 <img src="/assets/images/gen/services/vurtx-applications.webp" alt="Campos de aplicación — trayectorias de desbarbado y pulido, medición, una celda pequeña de dos máquinas y un robot, cuatro robots de fabricantes distintos." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
+**Las piezas grandes que cuesta mover se quedan donde están.** En objetos largos y pesados como palas o alas, un cabezal de medición va sobre un robot móvil que se desplaza junto a la pieza y la mide por tramos. Las posiciones de parada y las poses de medición se comprueban en 3D.
+
+<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="Un robot móvil con cabezal de medición mide una pala eólica por tramos, en la vista 3D" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## Para quien fabrica máquinas

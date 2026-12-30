@@ -131,6 +131,10 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 
 <img src="/assets/images/gen/services/vurtx-applications.webp" alt="適用分野 — バリ取り・研磨の経路、測定、加工機 2 台とロボット 1 台の小さなセル、メーカーの異なるロボット 4 台。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
+**運びにくい大型部品には測定器が出向きます。** ブレードや翼のように長くて重い対象は、動かす代わりに移動ロボットに測定器を載せ、対象の横を移動しながら区間ごとに測定します。停止位置と測定姿勢は 3D で確認します。
+
+<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="風力ブレードの横で、測定器を載せた移動ロボットが区間ごとに測定する 3D 画面" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 装置メーカーの皆様へ

@@ -131,6 +131,10 @@ VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学
 
 <img src="/assets/images/gen/services/vurtx-applications.webp" alt="适用领域 — 去毛刺与研磨路径、测量、两台加工机与一台机器人的小型单元、四台不同厂商的机器人。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
+**难以搬运的大型部件，由测量设备前往。** 叶片或机翼这类又长又重的对象，不必搬动，而是将测量设备装在移动机器人上，沿对象移动并分段测量。停靠位置与测量姿态在 3D 中确认。
+
+<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="在风电叶片旁，载有测量设备的移动机器人分段测量的 3D 画面" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 致装置制造商

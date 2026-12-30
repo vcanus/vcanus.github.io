@@ -131,6 +131,10 @@ VURT-X는 **로봇에 자세와 경로를 직접 보냅니다**. 역기구학을
 
 <img src="/assets/images/gen/services/vurtx-applications.webp" alt="적용 분야 — 디버링 · 연마 경로, 측정, 가공기 2대와 로봇 1대의 작은 셀, 제조사가 다른 로봇 네 대." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
+**옮기기 어려운 대형 부품은 측정기가 찾아갑니다.** 블레이드나 날개처럼 길고 무거운 대상은 옮기는 대신, 이동 로봇에 측정기를 실어 대상 옆으로 이동하며 구간을 나눠 측정합니다. 정차 위치와 측정 자세를 3D에서 확인합니다.
+
+<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="풍력 블레이드 옆에서 측정기를 실은 이동 로봇이 구간을 나눠 측정하는 3D 화면" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 장비 제조사에게

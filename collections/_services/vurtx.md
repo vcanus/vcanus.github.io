@@ -130,6 +130,10 @@ The gain is largest where both the paths and the requirements keep changing.
 
 <img src="/assets/images/gen/services/vurtx-applications.webp" alt="Applications — deburring and polishing paths, measurement, a small cell of two machine tools and one robot, and four robots from different makers." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
+**Large parts that are hard to move stay where they are.** For long, heavy objects such as blades or wings, a measuring head rides on a mobile robot that moves along the part and measures it section by section. Stopping positions and measurement poses are checked in 3D.
+
+<img src="/assets/images/gen/services/vurtx-mobile-measurement.webp" alt="A mobile robot carrying a measuring head alongside a wind turbine blade, measuring it section by section, in the 3D view" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## For machine builders
