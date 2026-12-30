@@ -151,7 +151,7 @@ Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine 
 - **Läuft im Werk** — das Produkt läuft im Werk. Messwerte und Aufzeichnungen verlassen es nicht. Geräten lässt sich je ein Verantwortlicher zuweisen, und die Rollen gibt es in vier Stufen.
 - **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
-Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
+Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Messzellen bauen wir auch selbst auf. Nach Betriebsbeginn werden Sequenzen unabhängig vom Zellentyp vor Ort angepasst. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
 
 ---
 

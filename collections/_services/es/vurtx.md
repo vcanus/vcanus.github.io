@@ -151,7 +151,7 @@ De los módulos a la máquina, y de las máquinas a la celda. Quedarse en una so
 - **Se ejecuta dentro de la fábrica** — el producto corre dentro de la fábrica. Las mediciones y los registros no salen de ella. A cada dispositivo se le puede asignar un responsable, y los roles tienen cuatro niveles.
 - **Se empieza por una sola máquina** — basta con registrar un robot para construir una trayectoria y ejecutarla. Al añadir dispositivos, forman una celda en la misma pantalla.
 
-Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
+Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. En las celdas de medición también montamos la celda. Una vez iniciada la operación, las secuencias se modifican in situ sea cual sea el tipo de celda. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
 
 ---
 

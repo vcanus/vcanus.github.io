@@ -150,7 +150,7 @@ From modules to a machine, from machines to a cell. Stopping at one machine is a
 - **Runs inside the plant** — the product runs inside the plant. Measurements and records do not leave it. Devices can each be assigned an owner, and roles come in four levels.
 - **Starting from a single machine** — register one robot and you can already build a path and run it. Add devices and they join one cell on the same screen.
 
-We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.
+We work alongside you through device selection and layout, 3D model registration and the first sequence. For measurement cells we build the cell itself as well. Once operation begins, sequences are edited on site whatever the type of cell. Scope and licensing are settled in consultation, according to how the cell is built.
 
 ---
 
