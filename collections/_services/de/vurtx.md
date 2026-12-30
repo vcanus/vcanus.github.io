@@ -57,7 +57,7 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 ## Die sechs Kernfunktionen
 
-- **Bahnaufbau und sofortige Ausführung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen. Mehrere Bewegungen lassen sich zu einer Bahn ohne Halt bündeln
+- **Bahnaufbau und direkte Gerätesteuerung** — eine aus der Geometrie erzeugte Messbahn wird übernommen oder am Bildschirm über Posen selbst aufgebaut und ausgeführt, ohne zuvor Code zu erzeugen und zu übertragen. Mehrere Bewegungen lassen sich zu einer Bahn ohne Halt bündeln
 - **Echtzeit-Digitalzwilling** — nicht nur Roboter: Zustand und Ergebnisse von Anlagen, Sensoren und Kameras zeigen die Zelle in Echtzeit
 - **Integrierte Arbeitsumgebung** — 3D-Modelle einpflegen, Szene aufbauen, Sequenz schreiben, simulieren und betreiben in einem Programm
 - **Kombinierbare Einzelbewegungen** — die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung zu einer Sequenz verbunden, sodass Bearbeiten, Messen und Handhaben in denselben Zyklus fallen und die Art des Kombinierens über Fabrikate hinweg gleich bleibt
@@ -68,7 +68,7 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 ---
 
-## Roboter werden direkt bewegt; die Steuerung behält ihre Aufgabe
+## Die Bahn aufbauen und den Roboter direkt bewegen
 
 VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt, je nach Modell über eine SPS. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 

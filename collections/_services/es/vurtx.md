@@ -57,7 +57,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ## Las seis funciones principales
 
-- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Varios movimientos se agrupan en una trayectoria y se recorren sin paradas
+- **Construcción de trayectorias y control directo** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Varios movimientos se agrupan en una trayectoria y se recorren sin paradas
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y los resultados de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — registro de modelos 3D, composición de la escena, creación de secuencias, simulación y operación en un mismo programa
 - **Acciones unitarias combinables** — las acciones unitarias que ofrece cada máquina se combinan por orden y condición en una sola secuencia, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de combinarlas no cambia entre fabricantes
@@ -68,7 +68,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ---
 
-## Los robots se mueven directamente; el controlador conserva lo suyo
+## Construir la trayectoria y mover el robot directamente
 
 VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot, en algunos modelos a través de un PLC. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 

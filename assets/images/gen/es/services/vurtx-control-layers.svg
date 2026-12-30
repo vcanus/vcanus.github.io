@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 486" role="img" aria-label="Los robots se mueven directamente; el controlador conserva lo suyo" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
-<title>Los robots se mueven directamente; el controlador conserva lo suyo</title><rect width="1100" height="486" fill="#ffffff"/>
-<text x="550" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Los robots se mueven directamente; el controlador conserva lo suyo</text>
-<text x="550" y="58" text-anchor="middle" font-size="13" fill="#334155">Lo que asume VURT-X depende del tipo de dispositivo</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 486" role="img" aria-label="Lo que asume VURT-X depende del tipo de dispositivo" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">
+<title>Lo que asume VURT-X depende del tipo de dispositivo</title><rect width="1100" height="486" fill="#ffffff"/>
+<text x="550" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">El movimiento unitario y la seguridad siguen en el controlador</text>
+<text x="550" y="58" text-anchor="middle" font-size="13" fill="#334155">El movimiento unitario y la seguridad siguen en el controlador</text>
 <rect x="40" y="80" width="1020" height="100" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
 <text x="72" y="137" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
 <text x="330" y="108" font-size="14" fill="#334155">Secuencia · condiciones · bifurcación</text>
