@@ -8,7 +8,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Products"
-  sub_heading: "Our products empower customers to achieve business success."
+  sub_heading: "Time series and images, geometry and motion — a product for each. They share one structure, so you can combine as many as you need."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

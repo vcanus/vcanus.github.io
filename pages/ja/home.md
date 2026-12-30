@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "製品"
-  sub_heading: "イノベーションと効率化を推進する最先端のプラットフォームをご紹介します。"
+  sub_heading: "データを扱う製品と、装置を動かす製品があります。一つだけでも、組み合わせても使えます。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'

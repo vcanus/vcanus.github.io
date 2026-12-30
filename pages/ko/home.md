@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "우리의 제품"
-  sub_heading: "혁신과 효율을 이끄는 최첨단 플랫폼을 만나보세요."
+  sub_heading: "데이터를 다루는 제품과 장비를 움직이는 제품을 갖추었습니다. 하나만 쓸 수도, 함께 쓸 수도 있습니다."
   limit: 4
   columns: 2
   sort: "weight" # 'date'

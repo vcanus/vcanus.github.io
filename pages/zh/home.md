@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "我们的产品"
-  sub_heading: "探索我们为推动创新与提升效率而打造的前沿平台。"
+  sub_heading: "既有处理数据的产品，也有驱动设备的产品。可以单独使用，也可以组合使用。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'

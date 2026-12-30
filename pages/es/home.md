@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "Nuestros productos"
-  sub_heading: "Descubra nuestras plataformas de vanguardia, diseñadas para impulsar la innovación y la eficiencia."
+  sub_heading: "Productos que tratan los datos y productos que mueven los equipos. Úselos por separado o en conjunto."
   limit: 4
   columns: 2
   sort: "weight" # 'date'

@@ -24,7 +24,7 @@ hero:
 services:
   enabled: true
   heading: "Our Products"
-  sub_heading: "Discover our cutting-edge platforms designed to drive innovation and efficiency."
+  sub_heading: "Products that handle data, and products that move equipment. Use one on its own, or use them together."
   limit: 4
   columns: 2
   sort: "weight" # 'date'
