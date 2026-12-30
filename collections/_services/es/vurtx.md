@@ -41,7 +41,7 @@ Ya no hace falta ir de un programa a otro para cada dispositivo. Escriba la secu
 
 Mecanizado, medición y manipulación caben en un solo ciclo.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: vista 3D de una celda de once robots con su secuencia." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -74,7 +74,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
-<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="Panel de control de VURT-X — la pose se fija con ángulos de articulación o coordenadas XYZ." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="Panel de control de VURT-X — la pose se fija con ángulos de articulación o coordenadas XYZ." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Movimiento de trayectoria continua** — varios movimientos pueden agruparse en una sola trayectoria y recorrerse sin detenerse entre puntos. Se usa en tramos que deben seguir una trayectoria de forma pareja. El alcance soportado varía según el modelo de robot.
 
@@ -96,7 +96,7 @@ Las acciones unitarias que ofrece cada máquina se combinan por orden y condici�
 
 Contamos con la tecnología para seguir un objeto en movimiento y medirlo o mecanizarlo sin detener la línea.
 
-<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Una secuencia con tres tramos: retirada de rechazos, medición y desbarbado." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Una secuencia con tres tramos: retirada de rechazos, medición y desbarbado." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -118,8 +118,6 @@ Contamos con la tecnología para seguir un objeto en movimiento y medirlo o meca
 
 Cambie el dispositivo que cambie, **la pantalla y el modo de operar siguen siendo los mismos en planta**. Nombres y signos de ejes, límites de movimiento y cuanto difiera según el modelo lo absorbe el producto. Un tipo que no esté en la lista se conecta mediante la integración de uso general.
 
-<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="Cuatro robots de fabricantes distintos moviéndose juntos en una celda." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
-
 ---
 
 ## Campos de aplicación
@@ -131,7 +129,7 @@ Cambie el dispositivo que cambie, **la pantalla y el modo de operar siguen siend
 
 El beneficio es mayor donde tanto las trayectorias como los requisitos cambian con frecuencia.
 
-<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="Trayectorias de desbarbado del contorno de una pieza fundida (azul) y pulido de una superficie curva (naranja)." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Campos de aplicación — trayectorias de desbarbado y pulido, medición, una celda pequeña de dos máquinas y un robot, cuatro robots de fabricantes distintos." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -153,8 +151,6 @@ De los módulos a la máquina, y de las máquinas a la celda. Quedarse en una so
 - **Se empieza por una sola máquina** — basta con registrar un robot para construir una trayectoria y ejecutarla. Al añadir dispositivos, forman una celda en la misma pantalla.
 
 Le acompañamos en la selección y disposición de los dispositivos, el registro de los modelos 3D y la primera secuencia. El alcance y las licencias se acuerdan en la consulta, según cómo esté montada la celda.
-
-<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="Una celda pequeña con dos máquinas y un robot." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 

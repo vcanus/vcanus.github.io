@@ -40,7 +40,7 @@ You no longer move between a separate program for each device. Write the sequenc
 
 Machining, measurement and handling fit into a single cycle.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: the 3D view of an eleven-robot cell with its sequence tree." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -73,7 +73,7 @@ When the part changes the path is generated again; when a new machine is develop
 
 VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
 
-<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X control panel — a pose is set by joint angles or XYZ coordinates." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X control panel — a pose is set by joint angles or XYZ coordinates." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Continuous-path motion** — several moves can be grouped into one path and run without stopping between points. It is used on stretches that have to follow a path evenly. What is supported varies by robot model.
 
@@ -95,7 +95,7 @@ The unit actions each machine offers are composed by order and condition. Rotati
 
 We hold the technology to follow a moving target and measure or machine it without stopping the line.
 
-<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="One sequence holding three stretches — reject removal, measurement and deburring." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="One sequence holding three stretches — reject removal, measurement and deburring." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -117,8 +117,6 @@ We hold the technology to follow a moving target and measure or machine it witho
 
 Whatever the device, **the screen and the way it is operated stay the same on the floor**. Axis names and signs, motion limits and whatever else differs by model are absorbed by the product. A kind not on the list is connected through the general-purpose interface.
 
-<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="Four robots from different makers moving together in one cell." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
-
 ---
 
 ## Applications
@@ -130,7 +128,7 @@ Whatever the device, **the screen and the way it is operated stay the same on th
 
 The gain is largest where both the paths and the requirements keep changing.
 
-<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="Paths for deburring around a casting (blue) and polishing a curved face (orange)." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Applications — deburring and polishing paths, measurement, a small cell of two machine tools and one robot, and four robots from different makers." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -152,8 +150,6 @@ From modules to a machine, from machines to a cell. Stopping at one machine is a
 - **Starting from a single machine** — register one robot and you can already build a path and run it. Add devices and they join one cell on the same screen.
 
 We work alongside you through device selection and layout, 3D model registration and the first sequence. Scope and licensing are settled in consultation, according to how the cell is built.
-
-<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="A small cell of two machine tools and one robot." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 

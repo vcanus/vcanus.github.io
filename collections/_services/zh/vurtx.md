@@ -41,7 +41,7 @@ hero:
 
 加工、测量与搬运收纳于一个循环之内。
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X 画面 — 11 台机器人单元的 3D 视图与序列。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X 画面 — 11 台机器人单元的 3D 视图与序列。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -74,7 +74,7 @@ hero:
 
 VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学后发往机器人控制器。无需生成并上传代码。控制器负责的单位动作实时插补、互锁与安全保持原样。
 
-<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X 控制面板 — 以关节角度与 XYZ 坐标指定姿态。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X 控制面板 — 以关节角度与 XYZ 坐标指定姿态。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **连续路径运动** — 可将多段移动合并为一条路径，在点与点之间不停顿地连续行进。用于需要沿路径匀速行进的区间。支持范围因机器人机型而异。
 
@@ -96,7 +96,7 @@ VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学
 
 本公司掌握在不停线的情况下跟随移动对象进行测量与加工的技术。
 
-<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="一个序列中的三个区间 — 不良剔除、测量与去毛刺。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="一个序列中的三个区间 — 不良剔除、测量与去毛刺。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -118,8 +118,6 @@ VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学
 
 即便装置更换，**现场查看的画面与操作方式保持不变**。轴名称与符号、动作极限等因机型而异的部分由产品吸收。清单之外的种类通过通用对接连接。
 
-<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="同一单元中四台不同厂商的机器人一同运动。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
-
 ---
 
 ## 适用领域
@@ -131,7 +129,7 @@ VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学
 
 在路径与需求都频繁变更的现场，效果尤为显著。
 
-<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="铸件周边去毛刺（蓝）与曲面研磨（橙）的路径。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="适用领域 — 去毛刺与研磨路径、测量、两台加工机与一台机器人的小型单元、四台不同厂商的机器人。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -153,8 +151,6 @@ VURT-X **将姿态与路径直接发送给机器人**。系统计算逆运动学
 - **从一台装置起步** — 仅登记一台机器人即可构建路径并执行。增设装置后，在同一画面中归入一个单元。
 
 从装置选型与布局、3D 模型登记到初期序列构成，我们将全程协同。导入范围与许可将依单元构成在洽谈中确定。
-
-<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="由两台加工机与一台机器人组成的小型单元。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 

@@ -41,7 +41,7 @@ hero:
 
 加工・測定・搬送が一つのサイクルに収まります。
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X の画面 — ロボット 11 台のセルの 3D ビューとシーケンス。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X の画面 — ロボット 11 台のセルの 3D ビューとシーケンス。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -74,7 +74,7 @@ hero:
 
 VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学を計算してロボット制御機器へ送ります。コードを作って上げる工程がありません。制御機器が担う単位動作のリアルタイム補間とインターロック、安全はそのままです。
 
-<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X コントロールパネル — 関節角度と XYZ 座標で姿勢を指定します。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X コントロールパネル — 関節角度と XYZ 座標で姿勢を指定します。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **連続経路モーション** — 複数の移動を一つの経路に束ね、点と点の間で止まらずに繋げます。経路を一定に辿る必要がある区間に使います。対応範囲はロボット機種によって異なります。
 
@@ -96,7 +96,7 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 
 ラインを停止させることなく、移動中の対象を追従しながら測定・加工する技術を保有しています。
 
-<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="一つのシーケンスに入った不良除去・測定・バリ取りの三区間。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="一つのシーケンスに入った不良除去・測定・バリ取りの三区間。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -118,8 +118,6 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 
 装置が変わっても、**現場で確認する画面と操作方法は同じです**。軸の名称と符号、動作限界のように機種ごとに異なる部分は製品が吸収します。一覧にない種類は汎用連携で接続します。
 
-<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="同じセルでメーカーの異なるロボット 4 台が一緒に動きます。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
-
 ---
 
 ## 適用分野
@@ -131,7 +129,7 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 
 経路も要求仕様も頻繁に変わる現場で効果が大きくなります。
 
-<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="鋳物の周囲のバリ取り（青）と曲面研磨（オレンジ）の経路。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="適用分野 — バリ取り・研磨の経路、測定、加工機 2 台とロボット 1 台の小さなセル、メーカーの異なるロボット 4 台。" style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -153,8 +151,6 @@ VURT-X は**ロボットに姿勢と経路を直接送ります**。逆運動学
 - **装置 1 台から** — ロボット 1 台を登録するだけで経路を構成して実行できます。装置を追加すれば同じ画面で一つのセルにまとまります。
 
 装置の選定と配置、3D モデル登録、初期シーケンスの構成までご一緒します。導入範囲とライセンスは、セルの構成に応じてご相談のうえ決定します。
-
-<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="加工機 2 台とロボット 1 台の小さなセル。" style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 

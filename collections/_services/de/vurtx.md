@@ -41,7 +41,7 @@ Sie wechseln nicht mehr zwischen einem eigenen Programm je Gerät. Sequenz schre
 
 Bearbeiten, Messen und Handhaben liegen in einem Zyklus.
 
-<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-screen.webp" alt="VURT-X: 3D-Ansicht einer Zelle mit elf Robotern samt Sequenzbaum." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -74,7 +74,7 @@ Dieselbe Arbeit wiederholt sich dort, wo Zellen betrieben werden, und dort, wo s
 
 VURT-X **sendet Posen und Bahnen direkt an den Roboter**. Die Rückwärtskinematik wird berechnet und an die Robotersteuerung geschickt. Es entsteht kein Code zum Erzeugen und Hochladen. Echtzeitinterpolation der Einzelbewegung, Verriegelung und Sicherheit bleiben bei der Steuerung.
 
-<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X Bedienfeld — die Pose wird über Gelenkwinkel oder XYZ-Koordinaten gesetzt." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-robot-control.webp" alt="VURT-X Bedienfeld — die Pose wird über Gelenkwinkel oder XYZ-Koordinaten gesetzt." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 **Durchgehende Bahnbewegung** — mehrere Bewegungen lassen sich zu einer Bahn bündeln und ohne Halt zwischen den Punkten fahren. Gebraucht wird das auf Abschnitten, die einer Bahn gleichmäßig folgen müssen. Der unterstützte Umfang hängt vom Robotermodell ab.
 
@@ -96,7 +96,7 @@ Die Einzelbewegungen jeder Maschine werden nach Reihenfolge und Bedingung verbun
 
 Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messen oder zu bearbeiten, ohne die Linie anzuhalten.
 
-<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Eine Sequenz mit drei Abschnitten — Ausschleusen, Messen und Entgraten." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-sequence.webp" alt="Eine Sequenz mit drei Abschnitten — Ausschleusen, Messen und Entgraten." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -118,8 +118,6 @@ Wir verfügen über die Technik, einem bewegten Objekt zu folgen und es zu messe
 
 Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigung dieselben**. Achsnamen und Vorzeichen, Bewegungsgrenzen und was sonst je Typ abweicht, nimmt das Produkt auf. Eine Art, die nicht aufgeführt ist, wird über die allgemeine Anbindung verbunden.
 
-<img src="/assets/images/gen/services/vurtx-mixed-vendors.webp" alt="Vier Roboter verschiedener Hersteller bewegen sich in einer Zelle gemeinsam." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
-
 ---
 
 ## Anwendungsfelder
@@ -131,7 +129,7 @@ Welches Gerät es auch ist — **Bildschirm und Bedienung bleiben in der Fertigu
 
 Am größten ist der Nutzen dort, wo sich Bahnen und Anforderungen laufend ändern.
 
-<img src="/assets/images/gen/services/vurtx-deburring-path.webp" alt="Bahnen für das Entgraten einer Gusskante (blau) und das Polieren einer Freiform (orange)." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+<img src="/assets/images/gen/services/vurtx-applications.webp" alt="Anwendungsfelder — Entgrat- und Polierbahnen, Messen, eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter, vier Roboter verschiedener Hersteller." style="display:block; width:100%; height:auto; max-width:820px; border-radius:6px; margin:0 auto;">
 
 ---
 
@@ -153,8 +151,6 @@ Von Modulen zur Maschine, von Maschinen zur Zelle. Bei einer einzelnen Maschine 
 - **Beginnend mit einer einzelnen Maschine** — ein eingetragener Roboter genügt, um eine Bahn aufzubauen und auszuführen. Kommen Geräte hinzu, bilden sie auf demselben Bildschirm eine Zelle.
 
 Bei Geräteauswahl und Anordnung, beim Einpflegen der 3D-Modelle und bei der ersten Sequenz arbeiten wir mit Ihnen zusammen. Umfang und Lizenzierung werden im Gespräch nach dem Aufbau der Zelle festgelegt.
-
-<img src="/assets/images/gen/services/vurtx-small-cell.webp" alt="Eine kleine Zelle aus zwei Werkzeugmaschinen und einem Roboter." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
 
 ---
 
