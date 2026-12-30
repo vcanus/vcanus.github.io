@@ -131,6 +131,11 @@
   // Tweaks for dark mode
   html[data-bs-theme="dark"] & {
     background-color: var(--color-base-bg);
+    // 다크에서는 카드에 배경색이 생기므로 글이 카드 경계에 붙지 않도록 여백을 준다.
+    // 라이트에서는 카드가 투명이라 패딩을 주면 썸네일·그리드와 어긋나므로 여기서만 준다.
+    .card-content {
+      padding: $card-content-padding;
+    }
     .card-icon {
       img {
         filter: invert(1);
