@@ -57,7 +57,7 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ## Las seis funciones principales
 
-- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Recorre la trayectoria de forma continua, sin detenerse entre puntos
+- **Construcción de trayectorias y ejecución inmediata** — se importa una trayectoria de medición generada a partir de la geometría o se construye en pantalla fijando poses, y se ejecuta sin generar ni cargar código antes. Varios movimientos se agrupan en una trayectoria y se recorren sin paradas
 - **Gemelo digital en tiempo real** — no solo los robots: el estado y los resultados de equipos, sensores y cámaras muestran la celda en tiempo real
 - **Entorno de trabajo integrado** — registro de modelos 3D, composición de la escena, creación de secuencias, simulación y operación en un mismo programa
 - **Acciones unitarias combinables** — las acciones unitarias que ofrece cada máquina se combinan por orden y condición en una sola secuencia, de modo que mecanizado, medición y manipulación quedan en el mismo ciclo, y la forma de combinarlas no cambia entre fabricantes
@@ -70,11 +70,11 @@ Si cambia la referencia, la trayectoria se genera de nuevo; si se desarrolla una
 
 ## Los robots se mueven directamente; el controlador conserva lo suyo
 
-VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador, así que no hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
+VURT-X **envía poses y trayectorias directamente al robot**. Calcula la cinemática inversa y la envía al controlador del robot, en algunos modelos a través de un PLC. No hay código que generar ni subir. La interpolación en tiempo real del movimiento unitario, los enclavamientos y la seguridad siguen en el controlador.
 
 <img src="/assets/images/gen/es/services/vurtx-control-layers.svg" alt="Lo que asume VURT-X según el tipo de dispositivo" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-**Movimiento de trayectoria continua** — una trayectoria de medición creada en ViaLoom se recorre sin detenerse entre puntos. El trabajo que debe seguir una trayectoria de forma pareja, como el escaneo, lo necesita.
+**Movimiento de trayectoria continua** — varios movimientos pueden agruparse en una sola trayectoria y recorrerse sin detenerse entre puntos. Se usa en tramos que deben seguir una trayectoria de forma pareja. El alcance soportado varía según el modelo de robot.
 
 Una máquina de mecanizado o medición con programa propio lo invoca como un solo paso de la secuencia, y los amarres y utillajes sin controlador los acciona VURT-X. Los tres conviven dentro de una misma celda.
 

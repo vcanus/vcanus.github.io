@@ -5,7 +5,7 @@
 <rect x="40" y="80" width="1020" height="100" rx="10" fill="#eff6ff" stroke="#1f6feb" stroke-width="1.5"/>
 <text x="72" y="137" font-size="21" font-weight="700" fill="#0b1f3b">VURT-X</text>
 <text x="330" y="108" font-size="14" fill="#334155">Sequenz · Bedingungen · Verzweigung</text>
-<text x="330" y="133" font-size="14" fill="#334155">Pose- und Bahnberechnung — Rückwärtskinematik, herstellerunabhängig</text>
+<text x="330" y="133" font-size="14" fill="#334155">Pose- und Bahnberechnung — Rückwärtskinematik</text>
 <text x="330" y="158" font-size="14" fill="#334155">Messung · Aufzeichnung · 3D-Prüfung</text>
 <text x="1028" y="137" text-anchor="end" font-size="12.5" font-weight="700" fill="#1f6feb">Zellbetrieb</text>
 <rect x="40" y="194" width="1020" height="76" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
@@ -16,9 +16,9 @@
 <rect x="40.0" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="60.0" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Roboter und Bewegungsgeräte</text>
 <text x="60.0" y="346" font-size="12.5" fill="#334155">VURT-X berechnet Pose und Bahn und</text>
-<text x="60.0" y="367" font-size="12.5" fill="#334155">sendet sie direkt an die Steuerung.</text>
-<text x="60.0" y="388" font-size="12.5" fill="#334155">Die Bahn wird durchgehend gefahren,</text>
-<text x="60.0" y="409" font-size="12.5" fill="#334155">ohne Halt zwischen den Punkten.</text>
+<text x="60.0" y="367" font-size="12.5" fill="#334155">sendet sie an die Robotersteuerung,</text>
+<text x="60.0" y="388" font-size="12.5" fill="#334155">direkt oder über eine SPS. Bewegungen</text>
+<text x="60.0" y="409" font-size="12.5" fill="#334155">lassen sich zu einer Bahn bündeln.</text>
 <rect x="385.3333333333333" y="288" width="329.3333333333333" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
 <text x="405.3333333333333" y="318" font-size="14.5" font-weight="700" fill="#0b1f3b">Geräte mit eigenem Programm</text>
 <text x="405.3333333333333" y="346" font-size="12.5" fill="#334155">Ein Programm der Bearbeitungs- oder</text>

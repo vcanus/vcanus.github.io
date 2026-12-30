@@ -56,7 +56,7 @@ When the part changes the path is generated again; when a new machine is develop
 
 ## Six core capabilities
 
-- **Path Building & Instant Execution** — bring in a measurement path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first. It runs continuous-path motion, without stopping between points
+- **Path Building & Instant Execution** — bring in a measurement path generated from the geometry, or build one on screen by setting poses, and run it with no code generated and uploaded first. Several moves can be grouped into one path and run without stops
 - **Real-Time Digital Twin** — not robots alone: the state and readings of equipment, sensors and cameras show the cell in real time
 - **Integrated Workspace** — 3D model registration, scene composition, sequence authoring, simulation and operation in one program
 - **Composable Unit Actions** — the unit actions each machine offers are composed into one sequence of order and conditions, so machining, measurement and handling sit within the same cycle, and the way they are composed stays the same across makes
@@ -69,11 +69,11 @@ When the part changes the path is generated again; when a new machine is develop
 
 ## Robots are moved directly; the controller's own work stays with it
 
-VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the controller, so there is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
+VURT-X **sends poses and paths straight to the robot**. It computes the inverse kinematics and sends the result to the robot controller — on some models by way of a PLC. There is no code to generate and upload. The real-time interpolation of unit motion, the interlocks and the safety stay with the controller.
 
 <img src="/assets/images/gen/services/vurtx-control-layers.svg" alt="What VURT-X takes on, by kind of device" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
 
-**Continuous-path motion** — a measurement path from ViaLoom is run through without stopping between points. Work that has to follow a path evenly, such as scanning, needs this.
+**Continuous-path motion** — several moves can be grouped into one path and run without stopping between points. It is used on stretches that have to follow a path evenly. What is supported varies by robot model.
 
 A machining or metrology machine with its own program has that program called as a single sequence step, and clamps and fixtures without a controller are driven by VURT-X itself. All three are used inside one cell.
 
