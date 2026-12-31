@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Lösungen"
-  sub_heading: "Was wir in jedem Bereich behandeln und wie es angewendet wird."
+  sub_heading: "Wir liefern Lösungen für die Probleme, die in der Fertigung auftreten."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

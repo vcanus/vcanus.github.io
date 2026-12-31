@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Solutions"
-  sub_heading: "What we handle in each field, and how it is applied."
+  sub_heading: "We provide solutions to the problems that arise on the floor."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "解决方案"
-  sub_heading: "各领域处理什么、如何应用，在此整理。"
+  sub_heading: "为现场出现的问题提供解决方案。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

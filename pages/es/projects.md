@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Soluciones"
-  sub_heading: "Qué abordamos en cada campo y cómo se aplica."
+  sub_heading: "Ofrecemos soluciones a los problemas que surgen en planta."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true

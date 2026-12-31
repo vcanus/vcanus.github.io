@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "ソリューション"
-  sub_heading: "分野ごとに何を扱い、どのように適用するかをまとめました。"
+  sub_heading: "現場で発生する課題の解決方法をご提供します。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
