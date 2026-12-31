@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="100%" role="img"
+     aria-label="A form is built from measured points, and the path is generated on that form">
+  <rect width="880" height="280" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .st{font-size:13.5px;font-weight:700;fill:#10151f}
+ .num{font-size:12px;font-weight:700;fill:#1d4ed8}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">From measured points to the path</text>
+ <text x="292" y="26" class="lbl">The path comes from the form in front of you, drawing or not</text>
+
+ <g fill="#1d6fe0"><circle cx="55" cy="160" r="2.6"/> <circle cx="73" cy="142" r="2.6"/> <circle cx="92" cy="132" r="2.6"/> <circle cx="110" cy="116" r="2.6"/> <circle cx="128" cy="112" r="2.6"/> <circle cx="147" cy="102" r="2.6"/> <circle cx="165" cy="102" r="2.6"/> <circle cx="183" cy="105" r="2.6"/> <circle cx="202" cy="106" r="2.6"/> <circle cx="220" cy="119" r="2.6"/> <circle cx="238" cy="128" r="2.6"/> <circle cx="257" cy="147" r="2.6"/> <circle cx="275" cy="160" r="2.6"/><circle cx="55" cy="171" r="2.6"/> <circle cx="73" cy="153" r="2.6"/> <circle cx="92" cy="142" r="2.6"/> <circle cx="110" cy="128" r="2.6"/> <circle cx="128" cy="116" r="2.6"/> <circle cx="147" cy="114" r="2.6"/> <circle cx="165" cy="107" r="2.6"/> <circle cx="183" cy="113" r="2.6"/> <circle cx="202" cy="120" r="2.6"/> <circle cx="220" cy="126" r="2.6"/> <circle cx="238" cy="142" r="2.6"/> <circle cx="257" cy="152" r="2.6"/> <circle cx="275" cy="170" r="2.6"/></g>
+ <text x="55" y="206" class="num">01</text>
+ <text x="55" y="228" class="st">Measured points</text>
+ <text x="55" y="250" class="sm">Exactly what the sensor returned</text>
+
+ <path d="M335 160 L353 145 L372 130 L390 118 L408 109 L427 103 L445 101 L463 103 L482 109 L500 118 L518 131 L537 145 L555 160 L555 190 L335 190 Z" fill="#dbeafe"/>
+ <polyline fill="none" stroke="#1d6fe0" stroke-width="2.2" points="335,160 353,145 372,130 390,118 408,109 427,103 445,101 463,103 482,109 500,118 518,131 537,145 555,160"/>
+ <text x="335" y="206" class="num">02</text>
+ <text x="335" y="228" class="st">Generated form</text>
+ <text x="335" y="250" class="sm">With a design, deviation too</text>
+
+ <path d="M615 160 L633 145 L652 131 L670 118 L688 109 L707 103 L725 101 L743 103 L762 109 L780 118 L798 131 L817 145 L835 160 L835 190 L615 190 Z" fill="#eef3fa"/>
+ <polyline fill="none" stroke="#9aa5b5" stroke-width="1.4" points="615,160 633,145 652,131 670,118 688,109 707,103 725,101 743,103 762,109 780,118 798,131 817,145 835,160"/>
+ <polyline fill="none" stroke="#1d6fe0" stroke-width="1.6" points="615,153 633,138 652,124 670,111 688,102 707,96 725,94 743,96 762,102 780,111 798,124 817,138 835,153"/><polyline fill="none" stroke="#1d6fe0" stroke-width="1.6" points="615,162 633,147 652,133 670,120 688,111 707,105 725,103 743,105 762,111 780,120 798,133 817,147 835,162"/><polyline fill="none" stroke="#1d6fe0" stroke-width="1.6" points="615,171 633,156 652,142 670,129 688,120 707,114 725,112 743,114 762,120 780,129 798,142 817,156 835,171"/>
+ <text x="615" y="206" class="num">03</text>
+ <text x="615" y="228" class="st">Path on the form</text>
+ <text x="615" y="250" class="sm">Machining · measuring paths and poses</text>
+
+ <g fill="none" stroke="#1d6fe0" stroke-width="2">
+  <path d="M288 130 H312"/><path d="M568 130 H592"/>
+ </g>
+ <g fill="#1d6fe0">
+  <path d="M319 130 l-7 -4.5 v9 z"/><path d="M599 130 l-7 -4.5 v9 z"/>
+ </g>
+</g>
+</svg>

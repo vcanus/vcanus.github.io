@@ -67,9 +67,9 @@ partners:
 projects:
   enabled: true
   heading: "Unsere Lösungen"
-  sub_heading: "Erfahren Sie, wie wir reale Herausforderungen mit Daten und KI lösen."
-  limit: 3
-  columns: 3
+  sub_heading: "Vier Bereiche — was wir darin übernehmen und wie es angewendet wird."
+  limit: 4
+  columns: 2
   sort: "weight" # 'date'
   view_more_button_text: "Alle Lösungen ansehen"
   view_more_button_link: "/projects"

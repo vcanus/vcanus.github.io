@@ -66,9 +66,9 @@ partners:
 projects:
   enabled: true
   heading: "Our Solutions"
-  sub_heading: "Explore how we solve real-world challenges with data and AI."
-  limit: 3
-  columns: 3
+  sub_heading: "Four fields — what we take on in each, and how it is applied."
+  limit: 4
+  columns: 2
   sort: "weight" # 'date'
   view_more_button_text: "View All Solutions"
   view_more_button_link: "/projects"

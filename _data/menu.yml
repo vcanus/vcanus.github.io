@@ -18,10 +18,14 @@ main:
     url: /projects/
     weight: 2
     child:
-      - name: "3D Measurement"
-        url: /projects/3d-measurement/
-      - name: "Intelligent Manufacturing"
-        url: /projects/intelligent-manufacturing/
+      - name: "Anomaly Detection & Forecasting"
+        url: /projects/anomaly-forecasting/
+      - name: "Inspection & Assessment"
+        url: /projects/inspection-assessment/
+      - name: "Robotics & Control"
+        url: /projects/robotics-control/
+      - name: "Solutions by Process Type"
+        url: /projects/process-types/
   - name: Blog
     url: /blog/
     weight: 4

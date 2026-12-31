@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" role="img"
+     aria-label="형상을 측정하고 형상을 생성하고 경로를 만들어 로봇이 수행하거나 가공 장비에 전달하는 네 단계">
+  <rect width="880" height="300" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .step{font-size:13.5px;font-weight:700;fill:#10151f}
+ .num{font-size:12px;font-weight:700;fill:#1d4ed8}
+ .badge{font-size:11.5px;font-weight:700;fill:#1d4ed8}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">형상을 측정해 경로를 생성하고 수행합니다</text>
+ <text x="326" y="26" class="lbl">설계 도면이 없거나 개체마다 형상이 다른 대상도 다룹니다</text>
+
+ <g fill="#ffffff" stroke="#d6deea">
+  <rect x="25" y="62" width="186" height="128" rx="10"/>
+  <rect x="236" y="62" width="186" height="128" rx="10"/>
+  <rect x="447" y="62" width="186" height="128" rx="10"/>
+  <rect x="658" y="62" width="186" height="128" rx="10"/>
+ </g>
+
+ <text x="40" y="84" class="num">01</text>
+ <text x="40" y="106" class="step">형상을 측정합니다</text>
+ <text x="40" y="129" class="sm">3차원 측정기</text>
+ <text x="40" y="148" class="sm">로봇에 단 센서</text>
+ <text x="40" y="167" class="sm">레이저 스캐너</text>
+
+ <text x="251" y="84" class="num">02</text>
+ <text x="251" y="106" class="step">형상을 생성합니다</text>
+ <text x="251" y="129" class="sm">측정한 점에서</text>
+ <text x="251" y="148" class="sm">3차원 형상으로</text>
+ <text x="251" y="167" class="sm">설계와의 차이까지</text>
+
+ <text x="462" y="84" class="num">03</text>
+ <text x="462" y="106" class="step">경로를 생성합니다</text>
+ <text x="462" y="129" class="sm">가공 · 측정 경로</text>
+ <text x="462" y="148" class="sm">공구를 기울이는 다축 자세</text>
+ <text x="462" y="167" class="sm">생산 전 화면에서 검증</text>
+
+ <text x="673" y="84" class="num">04</text>
+ <text x="673" y="106" class="step">수행합니다</text>
+ <text x="673" y="129" class="sm">로봇에 단 툴로 직접</text>
+ <text x="673" y="148" class="sm">또는 G코드로 내보내</text>
+ <text x="673" y="167" class="sm">가공 · DED 장비가 받음</text>
+
+ <g fill="none" stroke="#1d6fe0" stroke-width="2">
+  <path d="M215 126 h17"/><path d="M426 126 h17"/><path d="M637 126 h17"/>
+ </g>
+ <g fill="#1d6fe0">
+  <path d="M232 126 l-7 -4.5 v9 z"/><path d="M443 126 l-7 -4.5 v9 z"/><path d="M654 126 l-7 -4.5 v9 z"/>
+ </g>
+
+ <text x="118" y="217" text-anchor="middle" class="badge">RoboScan250 · VURT-X</text>
+ <text x="329" y="217" text-anchor="middle" class="badge">ViaLoom</text>
+ <text x="540" y="217" text-anchor="middle" class="badge">ViaLoom</text>
+ <text x="751" y="217" text-anchor="middle" class="badge">VURT-X</text>
+
+ <rect x="25" y="238" width="819" height="38" rx="8" fill="#eff6ff"/>
+ <text x="40" y="262" class="lbl">같은 작업 트리에서 이어집니다 — 좌표계와 공구 · 센서 라이브러리를 네 단계가 공유합니다</text>
+</g>
+</svg>

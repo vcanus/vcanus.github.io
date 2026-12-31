@@ -67,9 +67,9 @@ partners:
 projects:
   enabled: true
   heading: "우리의 솔루션"
-  sub_heading: "데이터와 AI로 실제 문제를 어떻게 해결하는지 살펴보세요."
-  limit: 3
-  columns: 3
+  sub_heading: "네 분야에서 저희가 맡는 자리와 적용 방식입니다."
+  limit: 4
+  columns: 2
   sort: "weight" # 'date'
   view_more_button_text: "전체 솔루션 보기"
   view_more_button_link: "/projects"

@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Lösungen"
-  sub_heading: "Wir liefern zukunftsweisende Lösungen, gestützt auf jahrzehntelange industrielle Erfahrung."
+  sub_heading: "Was wir in jedem Bereich behandeln und wie es angewendet wird."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

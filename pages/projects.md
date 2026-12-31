@@ -9,7 +9,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "Solutions"
-  sub_heading: "We deliver cutting-edge solutions backed by decades of industrial expertise."
+  sub_heading: "What we handle in each field, and how it is applied."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -32,7 +32,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="100%" role="img"
+     aria-label="정상품 이미지만으로 정상 범위를 세우고 그 범위를 벗어나는 것을 찾는다">
+  <rect width="880" height="250" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .key{font-size:13px;font-weight:700;fill:#1d4ed8}
+ .warn{font-size:12.5px;font-weight:700;fill:#c2410c}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">결함 사례 없이 시작합니다</text>
+ <text x="228" y="26" class="lbl">정상품으로 범위를 세우고, 벗어나는 것을 찾습니다</text>
+
+ <g fill="#ffffff" stroke="#9aa5b5" stroke-width="1.4">
+  <rect x="38" y="82" width="56" height="46" rx="5"/>
+  <rect x="54" y="98" width="56" height="46" rx="5"/>
+  <rect x="70" y="114" width="56" height="46" rx="5"/>
+ </g>
+ <text x="38" y="190" class="key">정상품 이미지만</text>
+ <text x="38" y="209" class="sm">결함 사례를 모으지 않습니다</text>
+
+ <g fill="none" stroke="#1d6fe0" stroke-width="2"><path d="M196 120 H232"/></g>
+ <path d="M239 120 l-7 -4.5 v9 z" fill="#1d6fe0"/>
+
+ <ellipse cx="470" cy="122" rx="150" ry="62" fill="#eff6ff" stroke="#9ec0ea" stroke-dasharray="6 4"/>
+ <g fill="#1d6fe0">
+  <circle cx="398" cy="106" r="4.5"/><circle cx="436" cy="128" r="4.5"/>
+  <circle cx="470" cy="100" r="4.5"/><circle cx="502" cy="134" r="4.5"/>
+  <circle cx="540" cy="112" r="4.5"/><circle cx="418" cy="148" r="4.5"/>
+  <circle cx="488" cy="158" r="4.5"/><circle cx="556" cy="140" r="4.5"/>
+  <circle cx="378" cy="130" r="4.5"/><circle cx="520" cy="86" r="4.5"/>
+ </g>
+ <text x="470" y="200" text-anchor="middle" class="key">정상 범위</text>
+
+ <g fill="#c2410c">
+  <circle cx="686" cy="88" r="5.5"/><circle cx="724" cy="152" r="5.5"/>
+ </g>
+ <g stroke="#e8a37c" stroke-width="1.3" stroke-dasharray="4 3">
+  <path d="M624 112 H678"/><path d="M628 136 H716"/>
+ </g>
+ <text x="700" y="68" text-anchor="middle" class="warn">범위를 벗어남</text>
+ <text x="760" y="180" text-anchor="middle" class="sm">판정 대상으로 올립니다</text>
+
+ <text x="20" y="236" class="lbl">신제품이나 초기 물량 단계에서도 감시를 시작할 수 있습니다</text>
+</g>
+</svg>

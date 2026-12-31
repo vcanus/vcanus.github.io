@@ -10,7 +10,7 @@ header_transparent: true
 hero:
   enabled: true
   heading: "ソリューション"
-  sub_heading: "長年培ってきた産業分野の専門知識に裏打ちされた、最先端のソリューションを提供します。"
+  sub_heading: "分野ごとに何を扱い、どのように適用するかをまとめました。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

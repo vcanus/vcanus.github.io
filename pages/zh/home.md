@@ -67,9 +67,9 @@ partners:
 projects:
   enabled: true
   heading: "我们的解决方案"
-  sub_heading: "了解我们如何运用数据与 AI 解决实际难题。"
-  limit: 3
-  columns: 3
+  sub_heading: "四个领域中我们承担的工作与应用方式。"
+  limit: 4
+  columns: 2
   sort: "weight" # 'date'
   view_more_button_text: "查看全部解决方案"
   view_more_button_link: "/projects"

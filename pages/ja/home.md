@@ -67,9 +67,9 @@ partners:
 projects:
   enabled: true
   heading: "ソリューション"
-  sub_heading: "データとAIで現場の課題をどのように解決しているかをご覧ください。"
-  limit: 3
-  columns: 3
+  sub_heading: "4つの分野で当社が担う領域と適用方法です。"
+  limit: 4
+  columns: 2
   sort: "weight" # 'date'
   view_more_button_text: "すべてのソリューションを見る"
   view_more_button_link: "/projects"
