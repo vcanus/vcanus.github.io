@@ -10,7 +10,7 @@ meta_title: "Data Innovator"
 hero:
   enabled: true
   heading: "从数据到控制。<br>组装 AI，持续扩展。"
-  sub_heading: "从采集、分析、判定到设备控制 — 针对不同数据与领域都有相应产品。"
+  sub_heading: "从采集、分析、判定到设备控制 — 针对不同数据与领域提供相应产品。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "我们的产品"
-  sub_heading: "既有处理数据的产品，也有驱动设备的产品。可以单独使用，也可以组合使用。"
+  sub_heading: "我们备有处理数据的产品与驱动设备的产品。可以单独使用，也可以组合使用。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'

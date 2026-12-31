@@ -9,7 +9,7 @@ meta_title: "Data Innovator"
 hero:
   enabled: true
   heading: "From Data to Control.<br>AI, Assembled to Grow."
-  sub_heading: "From acquisition and analysis to judgment and device control — a product for each kind of data and domain."
+  sub_heading: "From acquisition and analysis to judgment and device control — we provide a product for each kind of data and domain."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

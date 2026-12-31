@@ -10,7 +10,7 @@ meta_title: "データイノベーター"
 hero:
   enabled: true
   heading: "データから制御まで。<br>AI を組み立て、拡張する。"
-  sub_heading: "収集と分析、判定から装置制御まで — データと分野に合った製品があります。"
+  sub_heading: "収集と分析、判定から装置制御まで — データと分野に合った製品を提供します。"
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
@@ -25,7 +25,7 @@ hero:
 services:
   enabled: true
   heading: "製品"
-  sub_heading: "データを扱う製品と、装置を動かす製品があります。一つだけでも、組み合わせても使えます。"
+  sub_heading: "データを扱う製品と、装置を動かす製品を取り揃えています。一つだけでも、組み合わせても使えます。"
   limit: 4
   columns: 2
   sort: "weight" # 'date'

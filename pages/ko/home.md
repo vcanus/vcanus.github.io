@@ -10,7 +10,7 @@ meta_title: "Data Innovator"
 hero:
   enabled: true
   heading: "데이터에서 제어까지.<br>AI 를 조립해 확장합니다."
-  sub_heading: "수집과 분석, 판정에서 장비 제어까지 — 데이터와 분야에 맞는 제품이 있습니다."
+  sub_heading: "수집과 분석, 판정에서 장비 제어까지 — 데이터와 분야에 맞는 제품을 제공합니다."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

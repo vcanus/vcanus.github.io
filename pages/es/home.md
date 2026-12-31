@@ -10,7 +10,7 @@ meta_title: "Data Innovator"
 hero:
   enabled: true
   heading: "De los datos al control.<br>IA que se ensambla y crece."
-  sub_heading: "De la adquisición y el análisis a la evaluación y el control de equipos — un producto para cada tipo de dato y dominio."
+  sub_heading: "De la adquisición y el análisis a la evaluación y el control de equipos — ofrecemos un producto para cada tipo de dato y dominio."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true

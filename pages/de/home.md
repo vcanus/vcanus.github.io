@@ -10,7 +10,7 @@ meta_title: "Data Innovator"
 hero:
   enabled: true
   heading: "Von Daten zur Steuerung.<br>KI zusammensetzen und erweitern."
-  sub_heading: "Von Erfassung und Analyse über die Beurteilung bis zur Gerätesteuerung — für jede Art von Daten und Domäne ein Produkt."
+  sub_heading: "Von Erfassung und Analyse über die Beurteilung bis zur Gerätesteuerung — für jede Art von Daten und Domäne bieten wir ein Produkt."
   text_color: "#FFFFFF"
   background_color: "#1d2830"
   background_gradient: true
