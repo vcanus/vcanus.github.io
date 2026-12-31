@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Machine Vision"
 description: "FPGA-based machine vision solutions from Gidel — VCANUS Official Korean distributor"
 date: 2019-10-03

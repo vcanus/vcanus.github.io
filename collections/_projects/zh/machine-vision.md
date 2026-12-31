@@ -1,4 +1,5 @@
 ---
+published: false
 lang: zh
 title: "机器视觉"
 description: "Gidel 基于 FPGA 的机器视觉解决方案 — VCANUS 为韩国官方代理商"

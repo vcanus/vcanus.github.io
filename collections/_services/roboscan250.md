@@ -1,4 +1,5 @@
 ---
+published: false
 title: "RoboScan250"
 description: "Mobile robot-based 3D shape & deformation measurement automation system"
 date: 2025-06-10

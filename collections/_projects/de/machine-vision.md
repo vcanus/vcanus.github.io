@@ -1,4 +1,5 @@
 ---
+published: false
 lang: de
 title: "Machine Vision"
 description: "FPGA-basierte Machine-Vision-Lösungen von Gidel – VCANUS, offizieller Distributor in Korea"

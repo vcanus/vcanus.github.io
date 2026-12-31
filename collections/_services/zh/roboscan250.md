@@ -1,4 +1,5 @@
 ---
+published: false
 lang: zh
 title: "RoboScan250"
 description: "基于移动机器人的 3D 形貌与变形测量自动化系统"

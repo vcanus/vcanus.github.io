@@ -1,4 +1,5 @@
 ---
+published: false
 lang: es
 title: "Visión artificial"
 description: "Soluciones de visión artificial basadas en FPGA de Gidel — VCANUS, distribuidor oficial en Corea"
