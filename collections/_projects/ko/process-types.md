@@ -5,8 +5,8 @@ description: "공정이 무엇을 하나로 세는지, 그 단위를 그대로 �
 date: 2026-12-31
 weight: 4
 header_transparent: false
-thumbnail: "/assets/images/gen/services/tsloom-workflow-canvas.jpg"
-image: "/assets/images/gen/services/tsloom-workflow-canvas.jpg"
+thumbnail: "/assets/images/gen/solutions/thumb-process-types.svg"
+image: "/assets/images/gen/solutions/hero-process-types.svg"
 client: ""
 
 hero:
@@ -16,7 +16,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/services/tsloom-workflow-canvas.jpg"
+  background_image: "/assets/images/gen/solutions/hero-process-types.svg"
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false

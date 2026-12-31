@@ -5,8 +5,8 @@ description: "영상과 형상으로 결함을 찾고 판정 근거를 남깁니
 date: 2026-12-31
 weight: 2
 header_transparent: false
-thumbnail: "/assets/images/gen/services/deepvi-thumb.webp"
-image: "/assets/images/gen/services/deepvi-hero.webp"
+thumbnail: "/assets/images/gen/solutions/thumb-inspection-assessment.svg"
+image: "/assets/images/gen/solutions/hero-inspection-assessment.svg"
 client: ""
 
 hero:
@@ -16,7 +16,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/services/deepvi-hero.webp"
+  background_image: "/assets/images/gen/solutions/hero-inspection-assessment.svg"
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false

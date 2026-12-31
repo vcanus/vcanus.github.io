@@ -4,8 +4,8 @@ description: "See changes in equipment and quality in the data first — ingesti
 date: 2026-12-31
 weight: 1
 header_transparent: false
-thumbnail: "/assets/images/gen/services/tsloom-thumb.webp"
-image: "/assets/images/gen/services/tsloom-hero.webp"
+thumbnail: "/assets/images/gen/solutions/thumb-anomaly-forecasting.svg"
+image: "/assets/images/gen/solutions/hero-anomaly-forecasting.svg"
 client: ""
 
 hero:
@@ -15,7 +15,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/services/tsloom-hero.webp"
+  background_image: "/assets/images/gen/solutions/hero-anomaly-forecasting.svg"
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false
