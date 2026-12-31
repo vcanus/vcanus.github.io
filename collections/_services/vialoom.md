@@ -1,7 +1,7 @@
 ---
 title: "ViaLoom"
-description: "Robot CAM for Smart Manufacturing"
-date: 2019-10-03
+description: "VCANUS Integrated Machining & Measurement CAM Platform"
+date: 2026-12-31
 weight: 4
 header_transparent: false
 fa_icon: false
@@ -12,7 +12,7 @@ image: "/assets/images/gen/services/vialoom-hero.webp"
 hero:
   enabled: true
   heading: "ViaLoom"
-  sub_heading: "Precision Redefined. Manufacture with Intelligence."
+  sub_heading: "From Geometry to Path. From Measurement to Geometry."
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -23,72 +23,78 @@ hero:
   height: 660px
   buttons:
     enabled: false
-    list:
-      - text: "Buy Now"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-        outline: false
-        style: "primary"
+    list: []
+---
+## ViaLoom — Integrated Machining & Measurement CAM Platform
+
+**ViaLoom** generates machining paths and measurement paths from the design geometry, and computes geometry and deviation back from the measured points. Generating the path and carrying out the measurement sit inside one program.
+
 ---
 
-## VCANUS Robot CAM for Smart Manufacturing
+## The work that keeps repeating
 
-ViaLoom is a Computer-Aided Manufacturing (CAM) solution tailored for robot-based applications, including additive manufacturing, welding, coating, dispensing, and machining. It optimizes part designs, simulates processes, and generates high-precision toolpaths to ensure quality, efficiency, and flexibility in production. By combining intelligent automation, real-time simulation, and deep integration with VURT-X, ViaLoom empowers manufacturers to reduce lead times, minimize errors, and improve productivity from design to production.
+The machining path is written in CAM, the measurement in the metrology software, and the robot motion in yet another program. The same design model is prepared three times, and the coordinate system is aligned three times.
 
-## Why ViaLoom?
+Comparing a measured result against the design is mostly done by hand. Collecting the measured points into a geometry, overlaying it on the original and computing where and by how much it deviates is repeated at every measurement.
 
-ViaLoom enables users to:
-- Optimize designs for robot-based manufacturing, improving machinability, material efficiency, and process stability.
-- Generate tailored toolpaths that enhance accuracy, surface quality, and cycle time.
-- Simulate manufacturing processes to identify and resolve potential issues before production.
-- Automate workflows from design to production, reducing setup time and manual effort.
+Mounting a sensor on a robot makes the path harder to build. A sensor only returns values within its measuring range, and it has to face a defined direction relative to the surface. Which surfaces have to be passed, in what pose and how many times, to cover all of them differs with every geometry.
 
-Unlike conventional CAM tools, ViaLoom is purpose-built for robot-based manufacturing, delivering superior precision, adaptability, and efficiency—all while seamlessly integrating with VURT-X for end-to-end automation.
+And before anything is actually machined or measured, it is hard to confirm whether the tool gouges the design surface or the robot arm touches a fixture.
 
-## Key Features
+---
 
-### Design Optimization
-- Geometry Optimization: 
-Refine part geometry for improved performance, manufacturability, and material savings.
-- Topology Optimization: 
-Use generative design algorithms to optimize part structures for weight reduction, strength, and manufacturability without compromising functionality.
+## Six core capabilities
 
-### Toolpath Generation
-- Adaptive Toolpath Strategies
-<br>: Generate optimized paths for manufacturing complex parts with high precision and repeatability.
-- Process-Optimized Custom Paths
-<br>: Create custom toolpaths tailored to specific process requirements, ensuring optimal performance, efficiency, and quality.
-- Multi-Axis Robot Paths
-<br>: Enable high-precision operations—including 3D printing, welding, dispensing, machining, and surface finishing—using industrial 6-axis robots, cobots, or hybrid systems for maximum versatility.
+- **Machining Path Generation** — generates the cutting tool's path from the design geometry. From roughing through finishing, including the 5-axis poses where the tool has to be tilted. Laser machining paths sit on the same path structure
+- **Measurement Path Generation** — generates the path from the surfaces to be measured, and sets the direction the sensor faces and the spacing to suit the sensing method. The sensor pose is computed from the surface normal, and where the sensor is mounted on a robot or a multi-axis machine, that pose is computed along with it
+- **Simulation Verification** — the material being removed along the path is shown on screen. Sections where the tool gouges the design surface or meets an obstacle, and poses the robot cannot reach, are found before production
+- **From Measurement to Geometry** — generates a three-dimensional geometry from the points collected by the sensor. Where the original design is available, the difference from it is computed as well, showing where and by how much the part deviates
+- **Pose Determination** — computes unknown values back from the difference between the measured result and the design geometry: how the sensor is mounted, how the cell actually stands, or — with those known — the pose the measured object is in right now. Path computation takes these values as given, so values that differ from reality throw the whole measurement off with them
+- **One Workspace** — machining and measurement are handled on the same screen and in the same work tree. Model import (STEP · IGES · STL · CATPart), coordinate system setup, and the tool and sensor libraries are common to both
 
-### On The Fly Control (VURT-X Integration)
-- Real-Time Path Adjustment
-<br>: Dynamically modify toolpaths during operation using sensor feedback (e.g., force, vision, or laser sensors) for adaptive manufacturing.
-- Closed-Loop Optimization
-<br>: Continuously optimize process parameters (e.g., speed, feed, or power) based on live sensor data for consistent quality.
+---
 
-### Process Simulation (VURT-X Integration)
-- Path and Motion Simulation
-<br>: Detect potential collisions, singularities, reachability issues, and tool interference before production begins.
-- Kinematic Validation
-<br>: Verify robot motion feasibility and optimize tool orientation and axis limits for complex tasks.
+## From geometry to path
 
-### Workflow Automation  (VURT-X Integration)
-- Seamless Workflow Automation
-<br>: Automate the entire process—from design import to production execution—with an intuitive, user-friendly interface.
-- One-Click Execution
-<br>: Directly export optimized toolpaths to VURT-X for immediate robot execution, reducing programming time.
+The cutting path runs from roughing through finishing. It is generated against a tolerance so the tool does not gouge the design surface, and surfaces the tool can only reach when tilted are computed as 5-axis poses. Laser machining paths sit on the same path structure.
 
-### Monitoring & Validation (VURT-X Integration)
-- Live Process Monitoring
-<br>: Track path accuracy, speed, force, and other critical parameters in real time to detect and correct anomalies.
-- Automated Quality Assurance
-<br>: Compare finished parts against design specifications using in-process inspections and post-process analysis for traceability and compliance.
+A measurement path is different in nature. A sensor only returns values when it measures a surface from a defined distance and direction, so the sensor pose is computed from the surface normal and the distance is set to place the surface within the measuring range. A sensor that measures a line travels along the surface; one that measures an area stops at each position. Where the sensor is mounted on a robot or a multi-axis machine, that pose is computed along with it.
 
-### Integrated Solutions (VURT-X Integration)
-- Direct Robot Control
-<br>: Integrate seamlessly with VURT-X for real-time simulation, path execution, and monitoring of robot programs.
-- Collaborative Robotics
-<br>: Coordinate multiple robots and external axes for synchronized tasks such as multi-robot welding, precision assembly, or hybrid additive-subtractive manufacturing.
+---
+
+## Confirm on screen before production
+
+The material being removed along the path is replayed on screen. Sections where the tool gouges the design surface, sections where the robot arm touches a fixture or a jig, and poses the robot cannot reach are found before production.
+
+For a measurement path, how much is covered is confirmed as well. Surfaces the sensor cannot measure and surfaces that are occluded are shown in distinct colors.
+
+---
+
+## From measured points to geometry
+
+A three-dimensional geometry is generated from the points collected by the sensor. Where the original design is available, the difference from it is computed as well, showing where and by how much the part deviates. Measurements taken in several passes are aligned on their overlapping regions and merged into a single geometry.
+
+---
+
+## Measurement settles the unknown values
+
+To compute a path you have to know how the sensor is mounted and how the cell actually stands. Where the drawing and reality differ, the whole path is off.
+
+ViaLoom computes these values back from the difference between the measured result and the design geometry. Conversely, with those values known, it determines the pose the measured object is in right now. What is determined here becomes the basis of the next path computation.
+
+---
+
+## Machining and measurement on one workspace
+
+The model is imported once and the coordinate system is set once. The tool and sensor libraries, the work tree and the display of computed results are common to machining and measurement.
+
+The geometry and deviation produced by measurement become the input to a machining path in turn. The direction from geometry to path and the direction from measurement to geometry meet in one place.
+
+---
+
+## Where it pays off most
+
+- When machining and measurement are carried out in the same cell
+- When a sensor or tool is mounted on a robot or multi-axis machine, so path and pose have to be computed together
+- When measured results are compared against the design again and again
+- When the geometry is complex enough to make building a path by hand difficult
