@@ -17,6 +17,12 @@
   --color-base-text: {{ site.colors.base_text | default: "#202020" }};
   --color-base-text-2: {{ site.colors.base_text_2 | default: "#4b5563" }};
   --color-header-text:  {{ site.colors.header_text | default: "#111827" }};
+  --color-logo-text: {{ site.colors.logo_text | default: site.colors.header_text | default: "#111827" }};
+
+  // 테마(framework/zerostatic)가 쓰는 이름. 정의가 없으면 그 자리의 색이 상속값으로 떨어진다.
+  --color-menu-text: var(--color-header-text);
+  --color-base-2: var(--color-base-bg-2);
+  --color-base-200: var(--color-base-bg-3);
   
   --logo-text-font-size: {{ site.logo.logo_text_font_size | default: "28px" }};
   --logo-text-font-weight: {{ site.logo.logo_text_font_weight | default: "500" }};
