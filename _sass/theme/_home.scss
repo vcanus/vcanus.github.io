@@ -1,0 +1,771 @@
+// 홈 — 노선도 안 (2027-01-01). 부품과 색은 _tokens.scss, 구조는 _layouts/home.html
+//
+// 카드 · 그림자 없이, 먹색 실선과 여백으로 구역을 나눈다. 색이 넓게 깔리는 자리는 둘뿐이다:
+// 옅은 회색 띠(조합 설명)와 붉은 주황 띠(문의).
+
+.page-home {
+  background-color: var(--vc-bg);
+
+  .wrapper {
+    padding-top: var(--header-height);
+    font-family: var(--vc-font);
+    color: var(--vc-ink);
+    -webkit-font-smoothing: antialiased;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p {
+      font-family: inherit;
+    }
+    a:focus-visible {
+      outline: 3px solid var(--vc-link);
+      outline-offset: 4px;
+      border-radius: 3px;
+    }
+  }
+
+  .header .container,
+  .footer .container,
+  .bottom .container {
+    max-width: 1376px;
+    padding-left: 32px;
+    padding-right: 32px;
+    @media (max-width: 599px) {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+  .footer {
+    border-top: 0;
+  }
+}
+
+.home-wrap {
+  max-width: 1376px;
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+  @media (max-width: 599px) {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+.home-sec {
+  padding-top: 112px;
+  @media (max-width: 899px) {
+    padding-top: 76px;
+  }
+}
+.home-h2 {
+  margin: 0;
+  font-size: clamp(2rem, 1.2rem + 2.2vw, 2.875rem);
+  font-weight: 780;
+  line-height: 1.2;
+  letter-spacing: -0.032em;
+  text-wrap: balance;
+  color: var(--vc-ink);
+}
+.home-h2--wide {
+  max-width: 980px;
+}
+.home-lead {
+  max-width: 62ch;
+  margin: 16px 0 0;
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--vc-ink-2);
+  @media (max-width: 599px) {
+    font-size: 18px;
+  }
+}
+.home-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+// ── 첫 화면 ────────────────────────────────────────────────────
+// 넓은 화면: 노선도가 무대 전체를 채우고, 제목은 선이 비워 둔 왼쪽 아래에 놓인다.
+// 좁은 화면: 제목 · 버튼이 먼저, 그 아래 세로 노선도.
+.home-hero {
+  position: relative;
+  overflow: hidden;
+}
+.home-hero__stage {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+  container-type: inline-size;
+}
+.home-hero__title {
+  h1 {
+    margin: 0;
+    font-size: clamp(2.25rem, 9.4vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+    color: var(--vc-ink);
+  }
+}
+// 제목의 각 문장은 한 줄씩. 좁은 화면에서 줄이 넘어가면 문장 안에서 고르게 나뉜다.
+.home-hero__line {
+  display: block;
+  text-wrap: balance;
+}
+@media (max-width: 599px) {
+  html:lang(en) .home-hero__title h1 {
+    font-size: clamp(1.75rem, 8.3vw, 3rem);
+  }
+}
+.home-hero__sub {
+  max-width: 34em;
+  margin: 20px 0 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--vc-ink-2);
+}
+.home-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+.home-hero__key {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14.5px;
+  font-weight: 550;
+  line-height: 1.35;
+  color: var(--vc-ink-2);
+  li {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+  }
+  .vc-st {
+    justify-self: center;
+    width: 14px;
+    height: 14px;
+    border-width: 3px;
+  }
+  .vc-st--shared {
+    height: 26px;
+  }
+  .vc-st--add {
+    border-width: 2px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .home-hero__stage {
+    display: flex;
+    flex-direction: column;
+  }
+  .home-hero__title {
+    order: -1;
+    padding: 44px 32px 20px;
+  }
+  .linemap--wide {
+    display: none;
+  }
+  .home-hero__map {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .home-hero__key {
+    align-self: center;
+    width: 100%;
+    max-width: 520px;
+    padding: 22px 32px 0;
+  }
+}
+// 태블릿 가로: 제목은 왼쪽, 세로 노선도는 오른쪽 — 오른쪽으로 나가는 선이 화면 끝까지 간다
+@media (min-width: 900px) and (max-width: 1199px) {
+  .home-hero__stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(44vw, 470px);
+    grid-template-rows: auto 1fr;
+    column-gap: 24px;
+  }
+  .home-hero__title {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 64px 0 0 32px;
+    h1 {
+      font-size: clamp(2.5rem, 4.3vw, 3.25rem);
+    }
+  }
+  .home-hero__key {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+    width: auto;
+    max-width: none;
+    padding: 32px 0 28px 32px;
+  }
+  .home-hero__map {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    max-width: none;
+    margin: 0;
+    padding-top: 28px;
+  }
+}
+@media (max-width: 599px) {
+  .home-hero__title {
+    padding: 28px 20px 12px;
+  }
+  .home-hero__key {
+    padding: 18px 20px 0;
+  }
+  .home-hero__actions .vc-btn {
+    padding: 14px 24px;
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .home-hero__map,
+  .home-hero__title,
+  .home-hero__key {
+    // 노선도의 실제 폭. 화면이 낮으면 높이에 맞춰 그림을 줄여, 노선도 전체와 제목 · 버튼이
+    // 잘리지 않고 첫 화면에 들어오게 한다. 제목 · 범례의 크기와 자리도 이 값을 따른다.
+    --map-w: clamp(1040px, calc((100svh - var(--header-height)) * 2.1176), 100cqw);
+  }
+  .linemap--tall {
+    display: none;
+  }
+  .linemap--wide {
+    width: var(--map-w);
+  }
+  .home-hero__title {
+    --h1-scale: 0.0528;
+    --h1-max: 4.75rem;
+    position: absolute;
+    left: max(32px, calc(50% - 656px));
+    bottom: calc(var(--map-w) * 0.03);
+    max-width: calc(var(--map-w) * 0.6);
+    h1 {
+      font-size: clamp(2.375rem, calc(var(--map-w) * var(--h1-scale)), var(--h1-max));
+      line-height: 1.12;
+    }
+  }
+  .home-hero__sub {
+    max-width: 30em;
+    font-size: clamp(1.0625rem, calc(var(--map-w) * 0.0139), 1.25rem);
+  }
+  // 범례 — 초록 선과 노란 선 사이, 노선이 비워 둔 오른쪽 자리
+  .home-hero__key {
+    position: absolute;
+    top: calc(var(--map-w) * 0.222);
+    left: calc(var(--map-w) * 0.79);
+    width: max-content;
+    max-width: calc(var(--map-w) * 0.195);
+  }
+  .home-hero__key-add {
+    display: none !important;
+  }
+
+  // 글자가 넓은 언어는 제목이 선과 겹치지 않도록 한 단계 줄인다
+  html:lang(en) .home-hero__title {
+    --h1-scale: 0.0445;
+    --h1-max: 4rem;
+  }
+  html:lang(es) .home-hero__title {
+    --h1-scale: 0.04;
+    --h1-max: 3.625rem;
+  }
+  html:lang(de) .home-hero__title {
+    --h1-scale: 0.035;
+    --h1-max: 3.125rem;
+  }
+}
+
+// ── 제품 = 노선 ────────────────────────────────────────────────
+.home-lines {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 64px;
+  margin-top: 20px;
+  @media (max-width: 899px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 44px;
+  }
+}
+// 제품 묶음 — 먹색 실선 위에 놓인 소제목
+.home-lines__group {
+  grid-column: 1 / -1;
+  margin: 40px 0 -24px;
+  padding-top: 16px;
+  border-top: 1.5px solid var(--vc-ink);
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+  color: var(--vc-ink);
+  @media (max-width: 899px) {
+    margin: 32px 0 -12px;
+  }
+}
+.home-line {
+  position: relative;
+  // 옆 제품과 노선 · 이름 · 설명의 높이를 맞춘다
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 3;
+  row-gap: 0;
+  min-width: 0;
+  p {
+    max-width: 520px;
+    margin: 10px 0 0;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--vc-ink-2);
+  }
+  &:hover .vc-arrow,
+  &:focus-within .vc-arrow {
+    transform: translateX(8px);
+  }
+  &:hover .miniline::before {
+    transform: scaleY(1.5);
+  }
+}
+.home-line__name {
+  margin: 18px 0 0;
+  font-size: clamp(2.125rem, 1.6rem + 1.6vw, 2.625rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--vc-ink);
+    text-decoration: none;
+    // 줄 전체가 눌리도록 링크 영역을 넓힌다
+    &::after {
+      content: "";
+      position: absolute;
+      inset: -12px;
+    }
+  }
+}
+
+// 작은 노선 — 그 제품이 지나는 노드를 순서대로
+.miniline {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0 0 30px;
+  list-style: none;
+  &::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 8px;
+    right: 8px;
+    height: 8px;
+    border-radius: 4px;
+    background-color: var(--line);
+    transition: transform 0.25s var(--vc-ease);
+  }
+}
+.miniline__stop {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 16px;
+  height: 32px;
+  i {
+    box-sizing: border-box;
+    display: block;
+    width: 16px;
+    height: 16px;
+    border: 3px solid var(--vc-ink);
+    border-radius: 8px;
+    background-color: var(--vc-bg);
+  }
+  &.is-shared i {
+    height: 32px;
+  }
+  span {
+    position: absolute;
+    top: 42px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 15px;
+    font-weight: 550;
+    line-height: 1.25;
+    white-space: nowrap;
+    color: var(--vc-ink);
+  }
+  &.is-shared span {
+    font-weight: 750;
+  }
+  &:first-child span {
+    left: 0;
+    transform: none;
+  }
+  &:last-child span {
+    left: auto;
+    right: 0;
+    transform: none;
+  }
+}
+// 역이 많고 이름이 긴 언어(라틴 문자)는 이름을 두 줄로 엇갈려 놓는다
+@mixin miniline-stagger {
+  padding-bottom: 54px;
+  .miniline__stop:nth-child(even) span {
+    top: 66px;
+  }
+}
+html:lang(en),
+html:lang(de),
+html:lang(es) {
+  .miniline--long {
+    @include miniline-stagger;
+  }
+}
+@media (max-width: 599px) {
+  .miniline__stop span {
+    font-size: 13.5px;
+  }
+}
+// 아래 규칙은 화면이 아니라 제품 칸의 폭을 기준으로 한다 — 두 칸으로 놓이는 태블릿에서도 같게 동작한다.
+.home-line__map {
+  min-width: 0;
+  container-type: inline-size;
+}
+@container (max-width: 520px) {
+  .miniline--long,
+  html:lang(en) .miniline--mid,
+  html:lang(de) .miniline--mid,
+  html:lang(es) .miniline--mid {
+    @include miniline-stagger;
+  }
+}
+// 아주 좁은 휴대폰에서는 역이 셋뿐인 노선도 이름이 맞닿는다
+@container (max-width: 300px) {
+  html:lang(en) .miniline,
+  html:lang(de) .miniline,
+  html:lang(es) .miniline {
+    @include miniline-stagger;
+  }
+}
+// 긴 끝 역 이름(「Machining · Measurement」)이 옆 역 이름과 겹치지 않게:
+// 칸이 좁아지면 두 줄로, 더 좁으면 셋째 줄로 내린다.
+@container (max-width: 620px) {
+  html:lang(en),
+  html:lang(de),
+  html:lang(es) {
+    .miniline--long {
+      padding-bottom: 74px;
+      .miniline__stop:last-child span {
+        width: max-content;
+        max-width: 7.5em;
+        white-space: normal;
+        text-align: right;
+      }
+    }
+  }
+}
+@container (max-width: 430px) {
+  html:lang(en),
+  html:lang(de),
+  html:lang(es) {
+    .miniline--long {
+      padding-bottom: 78px;
+      .miniline__stop:last-child span {
+        top: 90px;
+        max-width: none;
+        white-space: nowrap;
+      }
+    }
+  }
+}
+
+// ── 조합 설명 띠 ───────────────────────────────────────────────
+.home-band {
+  margin-top: 112px;
+  background-color: var(--vc-tint);
+  @media (max-width: 899px) {
+    margin-top: 76px;
+  }
+}
+.home-band__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  gap: 64px;
+  padding-top: 88px;
+  padding-bottom: 88px;
+  .vc-more {
+    margin-top: 30px;
+  }
+  @media (max-width: 899px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}
+.home-claims {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    // 설명이 두 줄로 넘어가도 제목은 행의 세로 가운데에 둔다.
+    align-items: center;
+    gap: 6px 20px;
+    padding: 22px 0;
+    border-top: 1.5px solid var(--vc-ink);
+  }
+  li:last-child {
+    border-bottom: 1.5px solid var(--vc-ink);
+  }
+  .vc-st {
+    align-self: center;
+    width: 14px;
+    height: 14px;
+  }
+  strong {
+    flex: 0 0 240px;
+    font-size: 25px;
+    font-weight: 780;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+  span {
+    flex: 1 1 280px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--vc-ink-2);
+    text-wrap: balance;
+  }
+  @media (max-width: 599px) {
+    strong {
+      flex: 1 1 200px;
+      font-size: 22px;
+    }
+    span {
+      flex-basis: 100%;
+      padding-left: 34px;
+    }
+  }
+}
+
+// ── 솔루션 = 역 ────────────────────────────────────────────────
+.home-stations {
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.home-station {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 28px;
+  // 화살표는 흐름에서 빼 오른쪽 끝에 고정한다 — 폭이 좁아져도 다음 줄로 떨어지지 않는다.
+  padding: 26px 54px 26px 0;
+  border-top: 1.5px solid var(--vc-ink);
+  &:last-child {
+    border-bottom: 1.5px solid var(--vc-ink);
+  }
+  > .vc-arrow {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    margin-top: -13px;
+  }
+  h3 {
+    flex: 0 1 330px;
+    margin: 0;
+    font-size: 30px;
+    font-weight: 780;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    a {
+      color: var(--vc-ink);
+      text-decoration: none;
+      transition: color 0.18s ease-out;
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  p {
+    flex: 1 1 320px;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--vc-ink-2);
+  }
+  &:hover h3 a {
+    color: var(--vc-link);
+  }
+  &:hover .vc-arrow,
+  &:focus-within .vc-arrow {
+    transform: translateX(8px);
+  }
+  // 넓은 화면은 칸을 고정한다 — 이름 · 설명 · 제품 표시가 행마다 같은 자리에서 시작하고,
+  // 폭이 줄어도 한 칸이 다음 줄로 떨어지지 않는다.
+  @media (min-width: 900px) {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 330px) minmax(0, 1fr) 300px;
+    column-gap: 24px;
+  }
+  @media (min-width: 1100px) and (max-width: 1279px) {
+    grid-template-columns: 56px minmax(0, 260px) minmax(0, 1fr) 300px;
+  }
+  @media (min-width: 900px) and (max-width: 1099px) {
+    grid-template-columns: 56px minmax(0, 280px) minmax(0, 1fr);
+    .home-station__lines {
+      grid-column: 3;
+    }
+  }
+  @media (max-width: 899px) {
+    column-gap: 16px;
+    padding: 22px 0;
+    > .vc-mark {
+      width: 48px;
+      height: 48px;
+    }
+    h3 {
+      flex: 1 1 calc(100% - 120px);
+      font-size: 26px;
+    }
+    p {
+      flex-basis: 100%;
+    }
+    > .vc-arrow {
+      top: 33px;
+      margin-top: 0;
+    }
+  }
+}
+.home-station__lines {
+  display: flex;
+  flex: 0 0 300px;
+  flex-wrap: wrap;
+  gap: 8px;
+  @media (max-width: 899px) {
+    flex: 1 1 100%;
+  }
+}
+
+// ── 글 ─────────────────────────────────────────────────────────
+.home-posts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+  @media (max-width: 899px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+}
+.home-post {
+  position: relative;
+  padding-top: 18px;
+  border-top: 1.5px solid var(--vc-ink);
+  time {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--vc-ink-2);
+  }
+  h3 {
+    margin: 10px 0 0;
+    font-size: 22px;
+    font-weight: 680;
+    line-height: 1.45;
+    letter-spacing: -0.012em;
+    a {
+      color: var(--vc-ink);
+      text-decoration: none;
+      transition: color 0.18s ease-out;
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  &:hover h3 a {
+    color: var(--vc-link);
+  }
+}
+
+// ── 문의 띠 ────────────────────────────────────────────────────
+.home-close {
+  margin-top: 120px;
+  background-color: var(--vc-flame);
+  color: #ffffff;
+  h2 {
+    max-width: 15em;
+    margin: 0;
+    font-size: clamp(2.25rem, 1.3rem + 3.2vw, 3.625rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.036em;
+    text-wrap: balance;
+    color: inherit;
+  }
+  p {
+    max-width: 580px;
+    margin: 20px 0 0;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: inherit;
+  }
+  ::selection {
+    background-color: #ffffff;
+    color: #15171c;
+  }
+  @media (max-width: 899px) {
+    margin-top: 76px;
+    p {
+      font-size: 18px;
+    }
+  }
+}
+.home-close__grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 36px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  @media (max-width: 899px) {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vc-arrow,
+  .miniline::before {
+    transition: none;
+  }
+}

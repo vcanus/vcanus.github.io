@@ -14,6 +14,7 @@ en:
     page: "Page"
     menu: "Menu"
     language: "Language"
+    contact: "Contact us"
   footer:
     description: "See beyond the data—with AI-driven intelligence."
     product: "Product"
@@ -37,6 +38,27 @@ en:
     message_placeholder: "Tell us briefly about your project or inquiry. We typically respond within 1–2 business days."
     subject: "[VCANUS Website] New Contact Inquiry"
     submit: "Send Message"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Collection"
+    preprocess: "Preprocessing"
+    judge: "Judgment"
+    predict: "Forecasting"
+    interpret: "Interpretation"
+    path: "Path generation"
+    control: "Control"
+    simulate: "Simulation"
+    machining: "Machining · Measurement"
+    equipment: "Equipment · Robots"
+  kinds:
+    timeseries: "Time series"
+    image: "Images"
+    shape: "Shape · Motion"
+  linemap:
+    label: "The product range drawn as a line map: each product is a line, each node is a station."
+    extend: "To widen the scope, add a node"
+    key_node: "Node"
+    key_shared: "Node shared by several products"
 
 ko:
   menu:
@@ -62,6 +84,7 @@ ko:
     page: "페이지"
     menu: "메뉴"
     language: "언어"
+    contact: "문의하기"
   footer:
     description: "AI 기반 인텔리전스로 데이터 너머를 봅니다."
     product: "제품"
@@ -85,6 +108,27 @@ ko:
     message_placeholder: "문의하실 내용을 자유롭게 작성해 주세요. 영업일 기준 1~2일 내에 회신드리겠습니다."
     subject: "[VCANUS 홈페이지] 신규 문의가 접수되었습니다"
     submit: "문의 보내기"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "수집"
+    preprocess: "전처리"
+    judge: "판정"
+    predict: "예측"
+    interpret: "해석"
+    path: "경로 생성"
+    control: "제어"
+    simulate: "시뮬레이션"
+    machining: "가공 · 측정"
+    equipment: "장비 · 로봇"
+  kinds:
+    timeseries: "시계열"
+    image: "영상"
+    shape: "형상 · 동작"
+  linemap:
+    label: "제품을 노선으로, 노드를 역으로 그린 노선도입니다."
+    extend: "넓힐 때는 노드를 더합니다"
+    key_node: "노드"
+    key_shared: "여러 제품이 함께 쓰는 노드"
 
 de:
   menu:
@@ -110,6 +154,7 @@ de:
     page: "Seite"
     menu: "Menü"
     language: "Sprache"
+    contact: "Kontakt"
   footer:
     description: "Mehr sehen als die Daten – mit KI-gestützter Intelligenz."
     product: "Produkte"
@@ -133,6 +178,27 @@ de:
     message_placeholder: "Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage. Wir antworten in der Regel innerhalb von 1–2 Werktagen."
     subject: "[VCANUS Website] Neue Kontaktanfrage"
     submit: "Nachricht senden"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Erfassung"
+    preprocess: "Vorverarbeitung"
+    judge: "Beurteilung"
+    predict: "Prognose"
+    interpret: "Interpretation"
+    path: "Bahngenerierung"
+    control: "Steuerung"
+    simulate: "Simulation"
+    machining: "Bearbeitung · Messung"
+    equipment: "Anlagen · Roboter"
+  kinds:
+    timeseries: "Zeitreihen"
+    image: "Bild"
+    shape: "Form · Bewegung"
+  linemap:
+    label: "Das Produktangebot als Linienplan: Jedes Produkt ist eine Linie, jeder Node eine Station."
+    extend: "Für mehr Umfang kommt ein Node hinzu"
+    key_node: "Node"
+    key_shared: "Node, den mehrere Produkte nutzen"
 
 ja:
   menu:
@@ -158,6 +224,7 @@ ja:
     page: "ページ"
     menu: "メニュー"
     language: "言語"
+    contact: "お問い合わせ"
   footer:
     description: "AIによるインテリジェンスで、データの先を見通す。"
     product: "製品"
@@ -181,6 +248,27 @@ ja:
     message_placeholder: "プロジェクトやご質問の内容を簡単にご記入ください。通常1〜2営業日以内にご返信いたします。"
     subject: "[VCANUS ウェブサイト] 新しいお問い合わせ"
     submit: "送信する"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "収集"
+    preprocess: "前処理"
+    judge: "判定"
+    predict: "予測"
+    interpret: "解釈"
+    path: "経路生成"
+    control: "制御"
+    simulate: "シミュレーション"
+    machining: "加工 · 測定"
+    equipment: "装置 · ロボット"
+  kinds:
+    timeseries: "時系列"
+    image: "画像"
+    shape: "形状 · 動作"
+  linemap:
+    label: "製品を路線、ノードを駅として描いた路線図です。"
+    extend: "広げるときはノードを足します"
+    key_node: "ノード"
+    key_shared: "複数の製品が共有するノード"
 
 zh:
   menu:
@@ -206,6 +294,7 @@ zh:
     page: "页"
     menu: "菜单"
     language: "语言"
+    contact: "联系我们"
   footer:
     description: "以 AI 驱动的智能，洞见数据之外。"
     product: "产品"
@@ -229,6 +318,27 @@ zh:
     message_placeholder: "请简要描述您的项目或咨询内容。我们通常会在 1–2 个工作日内回复。"
     subject: "[VCANUS 官网] 新的咨询"
     submit: "提交咨询"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "采集"
+    preprocess: "预处理"
+    judge: "判定"
+    predict: "预测"
+    interpret: "解释"
+    path: "路径生成"
+    control: "控制"
+    simulate: "仿真"
+    machining: "加工 · 测量"
+    equipment: "设备 · 机器人"
+  kinds:
+    timeseries: "时序"
+    image: "图像"
+    shape: "形状 · 动作"
+  linemap:
+    label: "以线路表示产品、以站点表示节点的线路图。"
+    extend: "扩展时增加节点"
+    key_node: "节点"
+    key_shared: "多个产品共用的节点"
 
 es:
   menu:
@@ -254,6 +364,7 @@ es:
     page: "Página"
     menu: "Menú"
     language: "Idioma"
+    contact: "Contacto"
   footer:
     description: "Vea más allá de los datos, con inteligencia impulsada por IA."
     product: "Productos"
@@ -277,3 +388,24 @@ es:
     message_placeholder: "Cuéntenos brevemente sobre su proyecto o consulta. Normalmente respondemos en 1–2 días hábiles."
     subject: "[Sitio web VCANUS] Nueva consulta"
     submit: "Enviar mensaje"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Adquisición"
+    preprocess: "Preprocesado"
+    judge: "Evaluación"
+    predict: "Previsión"
+    interpret: "Interpretación"
+    path: "Generar trayectoria"
+    control: "Control"
+    simulate: "Simulación"
+    machining: "Mecanizado · Medición"
+    equipment: "Equipos · Robots"
+  kinds:
+    timeseries: "Series temporales"
+    image: "Imagen"
+    shape: "Forma · Movimiento"
+  linemap:
+    label: "La gama de productos como un plano de líneas: cada producto es una línea y cada nodo, una estación."
+    extend: "Para ampliar, se añade un nodo"
+    key_node: "Nodo"
+    key_shared: "Nodo compartido por varios productos"
