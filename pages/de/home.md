@@ -8,7 +8,7 @@ header_transparent: false
 meta_title: "Data Innovator"
 
 hero:
-  heading: "Von Daten zur Steuerung.<br>KI zusammensetzen und erweitern."
+  heading: "Von Daten zur Steuerung.<br>Funktionen zusammensetzen und erweitern."
   sub_heading: "Von Erfassung und Analyse über die Beurteilung bis zur Gerätesteuerung — für jede Art von Daten und Domäne bieten wir ein Produkt."
   buttons:
     - text: "Kontaktieren Sie uns"

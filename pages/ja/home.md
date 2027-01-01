@@ -8,7 +8,7 @@ header_transparent: false
 meta_title: "データイノベーター"
 
 hero:
-  heading: "データから制御まで。<br>AI を組み立て、拡張する。"
+  heading: "データから制御まで。<br>機能を組み立て、拡張する。"
   sub_heading: "収集と分析、判定から装置制御まで — データと分野に合った製品を提供します。"
   buttons:
     - text: "お問い合わせはこちら"

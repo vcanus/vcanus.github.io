@@ -106,8 +106,14 @@
   display: block;
   text-wrap: balance;
 }
+// 일본어는 글자 사이 어디서나 줄이 넘어가므로, 낱말 중간이 아니라 쉼표 뒤에서 나뉘게 한다.
+html:lang(ja) .home-hero__line {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 @media (max-width: 599px) {
-  html:lang(en) .home-hero__title h1 {
+  html:lang(en) .home-hero__title h1,
+  html:lang(ja) .home-hero__title h1 {
     font-size: clamp(1.75rem, 8.3vw, 3rem);
   }
 }
@@ -268,12 +274,16 @@
 
   // 글자가 넓은 언어는 제목이 선과 겹치지 않도록 한 단계 줄인다
   html:lang(en) .home-hero__title {
-    --h1-scale: 0.0445;
-    --h1-max: 4rem;
+    --h1-scale: 0.0415;
+    --h1-max: 3.75rem;
+  }
+  html:lang(ja) .home-hero__title {
+    --h1-scale: 0.047;
+    --h1-max: 4.25rem;
   }
   html:lang(es) .home-hero__title {
-    --h1-scale: 0.04;
-    --h1-max: 3.625rem;
+    --h1-scale: 0.036;
+    --h1-max: 3.25rem;
   }
   html:lang(de) .home-hero__title {
     --h1-scale: 0.035;
