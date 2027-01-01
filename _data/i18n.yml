@@ -16,7 +16,7 @@ en:
     language: "Language"
     contact: "Contact us"
   footer:
-    description: "See beyond the data—with AI-driven intelligence."
+    description: "Widening the path from data to judgment, and from judgment to action."
     product: "Product"
     company: "Company"
     other: "Other"
@@ -97,7 +97,7 @@ ko:
     language: "언어"
     contact: "문의하기"
   footer:
-    description: "AI 기반 인텔리전스로 데이터 너머를 봅니다."
+    description: "데이터가 판단이 되고, 판단이 행동이 되는 길을 넓혀 갑니다."
     product: "제품"
     company: "회사"
     other: "기타"
@@ -178,7 +178,7 @@ de:
     language: "Sprache"
     contact: "Kontakt"
   footer:
-    description: "Mehr sehen als die Daten – mit KI-gestützter Intelligenz."
+    description: "Wir erweitern den Weg von Daten zur Entscheidung und von der Entscheidung zum Handeln."
     product: "Produkte"
     company: "Unternehmen"
     other: "Sonstiges"
@@ -259,7 +259,7 @@ ja:
     language: "言語"
     contact: "お問い合わせ"
   footer:
-    description: "AIによるインテリジェンスで、データの先を見通す。"
+    description: "データが判断になり、判断が行動になる道を広げていきます。"
     product: "製品"
     company: "会社"
     other: "その他"
@@ -340,7 +340,7 @@ zh:
     language: "语言"
     contact: "联系我们"
   footer:
-    description: "以 AI 驱动的智能，洞见数据之外。"
+    description: "不断拓宽从数据到判断、从判断到行动的道路。"
     product: "产品"
     company: "公司"
     other: "其他"
@@ -421,7 +421,7 @@ es:
     language: "Idioma"
     contact: "Contacto"
   footer:
-    description: "Vea más allá de los datos, con inteligencia impulsada por IA."
+    description: "Ampliamos el camino que va de los datos a la decisión, y de la decisión a la acción."
     product: "Productos"
     company: "Empresa"
     other: "Otros"
