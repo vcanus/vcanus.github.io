@@ -1,8 +1,8 @@
 ---
 lang: es
 layout: list
-title: Servicios
-description: "Una selección de nuestros servicios digitales"
+title: "Productos"
+description: "Series temporales e imágenes, geometría y movimiento — un producto para cada objeto. Comparten una misma estructura, de modo que se combinan según haga falta."
 permalink: "/services/"
 header_transparent: false
 

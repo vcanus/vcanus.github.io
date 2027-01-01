@@ -1,0 +1,57 @@
+---
+layout: default
+body_classes: page-basic page-message
+---
+{%- comment -%}
+  소개말 페이지(CEO 소개말) — 공통 머리, 글, 그 옆의 사진 · 이름 · 약력.
+  좁은 화면에서는 사진 → 글 → 약력 순으로 한 단.
+  front matter:
+    up: {name, url}   머리의 윗 단계 링크 (name 은 _data/menu.yml 의 name)
+    profile: {image, image_alt, name, role, groups: [{label, items: []}]}
+    outro: {heading, sub_heading, button_text, button_url}  끝의 문의 띠
+  모습은 _sass/theme/_message.scss.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign who = page.profile %}
+{% include theme/page-head.html title=page.title up_name=page.up.name up_url=page.up.url %}
+
+<div class="page-body page-body--lead{% if page.outro %} page-body--flush{% endif %}">
+  <div class="home-wrap message">
+    {%- if who.image %}
+    <figure class="message__photo">
+      <img src="{{ who.image | relative_url }}" alt="{{ who.image_alt }}" width="640" height="854" decoding="async">
+      {%- if who.name %}
+      <figcaption>
+        <strong>{{ who.name }}</strong>
+        {%- if who.role %}<span>{{ who.role }}</span>{% endif %}
+      </figcaption>
+      {%- endif %}
+    </figure>
+    {%- endif %}
+    <div class="message__text">
+      {% include theme/prose.html body=content %}
+    </div>
+    {%- if who.groups %}
+    <dl class="message__profile">
+      {%- for g in who.groups %}
+      <div>
+        <dt>{{ g.label }}</dt>
+        {%- for item in g.items %}
+        <dd>{{ item }}</dd>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
+    </dl>
+    {%- endif %}
+  </div>
+</div>
+
+{%- if page.outro %}
+{%- assign outro_button = page.outro.button_text | default: T.ui.contact %}
+{% include theme/close-band.html
+  heading=page.outro.heading
+  text=page.outro.sub_heading
+  button_text=outro_button
+  button_url=page.outro.button_url
+%}
+{%- endif %}

@@ -1,8 +1,8 @@
 ---
 layout: list
 collection: "projects"
-title: Projects
-description: "A selection of our work and projects."
+title: "Solutions"
+description: "We provide solutions to the problems that arise on the floor."
 permalink: "/projects/"
 header_transparent: false
 

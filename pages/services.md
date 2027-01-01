@@ -1,7 +1,7 @@
 ---
 layout: list
-title: Services
-description: "A selection of our digital services"
+title: "Products"
+description: "Time series and images, geometry and motion — a product for each. They share one structure, so you can combine as many as you need."
 permalink: "/services/"
 header_transparent: false
 

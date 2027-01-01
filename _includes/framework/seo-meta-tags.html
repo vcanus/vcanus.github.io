@@ -1,9 +1,16 @@
-<title>{% if page.meta_title %}{{ page.meta_title }}{% elsif page.title %}{{ page.title }} - {{ site.title}}{% else %}{{ site.title }}{% endif %}</title>
+{%- comment -%}
+  여러 언어가 파일 하나를 함께 쓰는 페이지(블로그 목록)는 front matter 의 i18n_title(menu 의 키) ·
+  i18n_lead(lead 를 가진 묶음의 키)로 _data/i18n.yml 의 문구를 제목 · 설명에 쓴다.
+{%- endcomment -%}
+{%- assign seo_T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign seo_title = page.title -%}
+{%- if page.i18n_title -%}{%- assign seo_title = seo_T.menu[page.i18n_title] | default: page.title -%}{%- endif -%}
+{%- assign seo_desc = page.meta_description | default: page.description -%}
+{%- if page.i18n_lead -%}{%- assign seo_desc = seo_T[page.i18n_lead].lead | default: seo_desc -%}{%- endif %}
+<title>{% if page.meta_title %}{{ page.meta_title }}{% elsif seo_title %}{{ seo_title }} - {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
 
-{% if page.meta_description %}
-  <meta name="description" content="{{ page.meta_description }}"/>
-{% elsif page.description %}
-  <meta name="description" content="{{ page.description }}"/>
+{% if seo_desc and seo_desc != "" %}
+  <meta name="description" content="{{ seo_desc }}"/>
 {% endif %}
 
 {% if page.meta_keywords %}

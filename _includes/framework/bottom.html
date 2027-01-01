@@ -10,7 +10,8 @@
           <a href="#" data-cc="c-settings">Cookies</a>
         {% endif %}
         {% if site.bottom.copyright_text and site.bottom.copyright_text != "" %}
-          <div class="copyright">{{ site.bottom.copyright_text }}</div>
+          {%- assign build_year = site.time | date: "%Y" -%}
+          <div class="copyright">{{ site.bottom.copyright_text | replace: "[year]", build_year }}</div>
         {% endif %}
         
         {% if site.bottom.show_rss_icon %}

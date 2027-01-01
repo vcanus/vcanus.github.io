@@ -1,8 +1,8 @@
 ---
 lang: zh
 layout: list
-title: 产品
-description: "我们的部分数字化服务"
+title: "产品"
+description: "时序数据与图像、形状与动作 — 每类对象都有相应产品。它们构建在同一结构之上，可按需组合。"
 permalink: "/services/"
 header_transparent: false
 

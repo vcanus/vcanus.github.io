@@ -1,16 +1,18 @@
 <meta property="og:type" content="{{ site.open_graph.meta_opengraph_type }}"/>
 <meta property="og:url" content="{{ page.url | absolute_url }}"/>
 
-{% if page.meta_title %}
-  <meta property="og:title" content="{{ page.meta_title }}"/>
-{% elsif page.title %}
-  <meta property="og:title" content="{{ page.title }}"/>
+{%- comment -%} 제목 · 설명은 seo-meta-tags.html 과 같은 규칙 (i18n_title · i18n_lead) {%- endcomment -%}
+{%- assign og_T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign og_title = page.meta_title | default: page.title -%}
+{%- if page.i18n_title -%}{%- assign og_title = og_T.menu[page.i18n_title] | default: og_title -%}{%- endif -%}
+{%- assign og_desc = page.meta_description | default: page.description -%}
+{%- if page.i18n_lead -%}{%- assign og_desc = og_T[page.i18n_lead].lead | default: og_desc -%}{%- endif %}
+{% if og_title and og_title != "" %}
+  <meta property="og:title" content="{{ og_title }}"/>
 {% endif %}
 
-{% if page.meta_description %}
-  <meta property="og:description" content="{{ page.meta_description }}"/>
-{% elsif page.description %}
-  <meta property="og:description" content="{{ page.description }}"/>
+{% if og_desc and og_desc != "" %}
+  <meta property="og:description" content="{{ og_desc }}"/>
 {% endif %}
 
 {% if page.meta_image %}

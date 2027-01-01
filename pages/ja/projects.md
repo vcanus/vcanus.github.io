@@ -2,8 +2,8 @@
 lang: ja
 layout: list
 collection: "projects"
-title: プロジェクト
-description: "当社の実績とプロジェクトのご紹介。"
+title: "ソリューション"
+description: "現場で発生する課題の解決方法をご提供します。"
 permalink: "/projects/"
 header_transparent: false
 

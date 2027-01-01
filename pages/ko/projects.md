@@ -2,8 +2,8 @@
 lang: ko
 layout: list
 collection: "projects"
-title: Projects
-description: "A selection of our work and projects."
+title: "솔루션"
+description: "현장에서 발생하는 문제의 해결 방안을 제공합니다."
 permalink: "/projects/"
 header_transparent: false
 

@@ -1,8 +1,8 @@
 ---
 lang: de
 layout: list
-title: Leistungen
-description: "Eine Auswahl unserer digitalen Leistungen"
+title: "Produkte"
+description: "Zeitreihen und Bilder, Geometrie und Bewegung — für jeden Gegenstand ein Produkt. Sie stehen auf derselben Struktur und lassen sich beliebig kombinieren."
 permalink: "/services/"
 header_transparent: false
 
