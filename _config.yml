@@ -45,9 +45,6 @@ collections:
   projects:
     output: true
     permalink: /:collection/:name/
-  team:
-    output: true
-    permalink: /:collection/:name/
   posts:
     output: true
     permalink: /blog/:path/
@@ -64,11 +61,6 @@ defaults:
       type: projects
     values:
       layout: project
-  - scope:
-      path: ""
-      type: team
-    values:
-      layout: team
   - scope:
       path: ""
       type: posts
@@ -207,13 +199,13 @@ contact_form:
 
 menu: 
   show_dropdown_items_in_mobile_menu: false
-  show_social_media_in_mobile_menu: true
+  show_social_media_in_mobile_menu: false
 
 footer:
   enable_footer: true # show/hide the entire footer
   footer_title: "VCANUS"
   footer_description: "Widening the path from data to judgment, and from judgment to action."
-  enable_social_media_icons: true
+  enable_social_media_icons: false
   enable_contact_details: true
   enable_menu_footer_primary: true
   enable_menu_footer_secondary: true
@@ -225,7 +217,7 @@ footer:
 bottom:
   enable_bottom: true # show/hide the entire bottom (below the footer)
   enable_bottom_menu: true # if enabled, the bottom menu can be edited in `_data/menu.yml`
-  copyright_text: "© 2025 VCANUS"
+  copyright_text: "© [year] VCANUS" # [year] 는 빌드한 해로 바뀐다 (_includes/framework/bottom.html)
   show_rss_icon: true
 
 sidebar:
