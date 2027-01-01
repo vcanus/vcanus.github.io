@@ -163,6 +163,7 @@ logo:
 
 header: 
   fixed: true
+  header_height: "68px"
 
 open_graph:
   meta_opengraph_type: "website"

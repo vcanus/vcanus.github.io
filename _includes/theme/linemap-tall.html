@@ -1,0 +1,68 @@
+{%- comment -%}
+  첫 화면 노선도 — 세로형 (좁은 화면). linemap-wide.html 과 같은 구성을 위에서 아래로 다시 그린 것.
+  역 이름이 긴 언어도 들어가도록 이름은 선의 오른쪽에 둔다. 「넓힐 때는…」 문장은 그림 밖 범례에 있다.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign N = T.nodes | default: site.data.i18n.en.nodes -%}
+{%- assign K = T.kinds | default: site.data.i18n.en.kinds -%}
+{%- assign L = T.linemap | default: site.data.i18n.en.linemap -%}
+<svg class="linemap linemap--tall" viewBox="0 0 390 752" role="group" aria-label="{{ L.label }}" focusable="false">
+  <g class="lm-lines">
+    <path class="lm-ext" d="M296 412H341"/>
+    <path class="lm-ext" d="M359 412H1400"/>
+    <path class="lm-line lm-line--tsloom" d="M112 30H186L206 50V372L246 412H296"/>
+    <path class="lm-line lm-line--deepvi" d="M112 86H158L178 106V450L218 490H1400"/>
+    <path class="lm-line lm-line--vialoom" d="M112 142H130L150 162V556L222 628V728"/>
+    <path class="lm-line lm-line--vurtx" d="M112 660H1400"/>
+    <circle class="lm-run lm-run--tsloom" r="4"/>
+    <circle class="lm-run lm-run--deepvi" r="4"/>
+    <circle class="lm-run lm-run--vialoom" r="4"/>
+    <circle class="lm-run lm-run--vurtx" r="4"/>
+  </g>
+
+  <g class="lm-stops">
+    <rect class="lm-hub" x="135" y="201" width="86" height="26" rx="13"/>
+    <rect class="lm-hub" x="135" y="265" width="86" height="26" rx="13"/>
+    <rect class="lm-hub" x="135" y="329" width="86" height="26" rx="13"/>
+    <rect class="lm-hub" x="196" y="646" width="52" height="28" rx="14"/>
+    <circle class="lm-st" cx="296" cy="412" r="8"/>
+    <circle class="lm-st" cx="306" cy="490" r="8"/>
+    <circle class="lm-st" cx="150" cy="536" r="8"/>
+    <circle class="lm-st" cx="144" cy="660" r="8"/>
+    <circle class="lm-st" cx="314" cy="660" r="8"/>
+    <circle class="lm-st" cx="222" cy="728" r="8"/>
+    <circle class="lm-st lm-st--add" cx="350" cy="412" r="8"/>
+    <path class="lm-plus" d="M346 412h8M350 408v8"/>
+  </g>
+
+  <g class="lm-text">
+    <text class="lm-label lm-label--hub" x="236" y="220.5">{{ N.collect }}</text>
+    <text class="lm-label lm-label--hub" x="236" y="284.5">{{ N.preprocess }}</text>
+    <text class="lm-label lm-label--hub" x="236" y="348.5">{{ N.judge }}</text>
+    <text class="lm-label" x="296" y="392" text-anchor="middle">{{ N.predict }}</text>
+    <text class="lm-label" x="306" y="470" text-anchor="middle">{{ N.interpret }}</text>
+    <text class="lm-label" x="168" y="541.5">{{ N.path }}</text>
+    <text class="lm-label" x="144" y="695" text-anchor="middle">{{ N.simulate }}</text>
+    <text class="lm-label lm-label--hub" x="258" y="640">{{ N.control }}</text>
+    <text class="lm-label" x="314" y="695" text-anchor="middle">{{ N.equipment }}</text>
+    <text class="lm-label" x="204" y="733.5" text-anchor="end">{{ N.machining }}</text>
+    <text class="lm-kind" x="18" y="62">{{ K.timeseries }}</text>
+    <text class="lm-kind" x="18" y="118">{{ K.image }}</text>
+    <text class="lm-kind" x="18" y="174">{{ K.shape }}</text>
+  </g>
+
+  <g class="lm-bullets">
+    <a class="lm-bullet lm-bullet--tsloom" href="{{ '/services/tsloom/' | relative_url }}" aria-label="TSLoom — {{ K.timeseries }}">
+      <rect x="14" y="14" width="98" height="32" rx="16"/><text x="63" y="35.5" text-anchor="middle">TSLoom</text>
+    </a>
+    <a class="lm-bullet lm-bullet--deepvi" href="{{ '/services/deepvi/' | relative_url }}" aria-label="DeepVi — {{ K.image }}">
+      <rect x="14" y="70" width="98" height="32" rx="16"/><text x="63" y="91.5" text-anchor="middle">DeepVi</text>
+    </a>
+    <a class="lm-bullet lm-bullet--vialoom" href="{{ '/services/vialoom/' | relative_url }}" aria-label="ViaLoom — {{ K.shape }}">
+      <rect x="14" y="126" width="98" height="32" rx="16"/><text x="63" y="147.5" text-anchor="middle">ViaLoom</text>
+    </a>
+    <a class="lm-bullet lm-bullet--vurtx" href="{{ '/services/vurtx/' | relative_url }}" aria-label="VURT-X — {{ N.control }}">
+      <rect x="14" y="644" width="98" height="32" rx="16"/><text x="63" y="665.5" text-anchor="middle">VURT-X</text>
+    </a>
+  </g>
+</svg>

@@ -8,18 +8,6 @@
   }
 }
 
-.footer {
-  background-color: var(--color-primary-bg);
-  color: var(--color-primary-text);
-  
-  .menu-footer {
-    font-size: 16px;
-    a {
-      color: var(--color-primary-text);
-    }
-  }
-}
-
 .grid-footer {
   .grid-view-more-button {
     text-transform: uppercase;
@@ -39,45 +27,6 @@
   }
 }
 
-.bottom {
-  background-color: var(--color-primary-bg-2);
-  color: var(--color-primary-text);
-}
-
-.page.page-home {
-  .card-services {
-    padding: 25px;
-    background-color: var(--color-base-bg-3);
-  }
-}
-// 본문 표 — 마크다운 테이블은 클래스 없는 <table> 로 나와 Bootstrap 의 .table
-// 패딩을 받지 못한다. 셀 패딩이 없어 열끼리 글자가 붙어 보이던 문제를 고친다.
-// 블로그 글(layout: post)과 제품 페이지(layout: service)가 같은 .content 를 쓴다.
-.content {
-  table {
-    font-size: 16px;
-    margin: 24px auto;
-
-    th,
-    td {
-      padding: 10px 16px;
-      text-align: left;
-      vertical-align: top;
-      border-bottom: 1px solid var(--bs-border-color);
-    }
-
-    th {
-      font-weight: 600;
-      color: var(--color-base-text);
-      background-color: var(--color-base-bg-3);
-    }
-
-    tbody tr:last-child td {
-      border-bottom: none;
-    }
-  }
-}
-
 // 본문 캡처 사진 — 마크다운 이미지는 폭 지정이 없어 본문 폭(약 1,100px)을 다 채운다.
 // 도식(SVG)은 가로로 길어 전폭이 맞지만, 화면 캡처는 그 폭이면 과하게 커 보인다.
 // 인라인 style 로 폭을 정한 이미지(제품 페이지 일부)는 그 지정을 따르므로 건드리지 않는다.
@@ -89,7 +38,7 @@
     display: block;
     width: 100%;
     max-width: 760px;
-    margin: 1.5rem auto;
+    margin: 1.5rem 0;
   }
 }
 

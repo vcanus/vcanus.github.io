@@ -1,0 +1,413 @@
+// 목록 페이지 — 제품 · 솔루션 · 블로그 (2027-01-01, 노선도 디자인)
+//
+// 구조: _layouts/list.html(제품 · 솔루션), blog/index.html · _layouts/category.html(글).
+// 머리는 공통 페이지 머리(_page.scss), 작은 노선 · 분야 그림 · 알약은 홈과 같은 부품(_tokens.scss · _home.scss).
+// 카드 · 썸네일 격자 대신, 먹색 실선으로 나눈 줄이 한 줄에 하나씩 놓인다.
+
+.list-body {
+  --rule-soft: color-mix(in srgb, var(--vc-ink) 16%, transparent);
+  padding: 56px 0 0;
+  font-family: var(--vc-font);
+  color: var(--vc-ink);
+  -webkit-font-smoothing: antialiased;
+  @media (max-width: 899px) {
+    padding-top: 40px;
+  }
+  h2,
+  h3,
+  p {
+    font-family: inherit;
+  }
+  a:focus-visible {
+    outline: 3px solid var(--vc-link);
+    outline-offset: 4px;
+    border-radius: 3px;
+  }
+  // 문의 띠가 없는 목록(블로그)은 바닥글과 붙지 않게
+  &:last-child {
+    padding-bottom: 128px;
+    @media (max-width: 899px) {
+      padding-bottom: 88px;
+    }
+  }
+}
+
+// 묶음 제목 — 먹색 실선 위에 놓인 소제목 (제품 묶음 · 글 분류)
+.list-group {
+  margin: 72px 0 0;
+  padding-top: 16px;
+  border-top: 1.5px solid var(--vc-ink);
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+  color: var(--vc-ink);
+  &:first-child {
+    margin-top: 0;
+  }
+  @media (max-width: 899px) {
+    margin-top: 48px;
+  }
+}
+
+// ── 제품 = 노선 ────────────────────────────────────────────────
+// 왼쪽에 이름 · 설명, 오른쪽에 그 제품이 지나는 노드. 줄마다 노선이 같은 자리에서 시작한다.
+.list-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: 72px;
+  align-items: center;
+  padding: 48px 0;
+  & + & {
+    border-top: 1px solid var(--rule-soft);
+  }
+  h3 {
+    margin: 0;
+    font-size: clamp(2.25rem, 1.5rem + 2.2vw, 3.25rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.034em;
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--vc-ink);
+      text-decoration: none;
+      // 줄 전체가 눌리도록 링크 영역을 넓힌다
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  p {
+    max-width: 30em;
+    margin: 14px 0 0;
+    font-size: 19px;
+    line-height: 1.6;
+    text-wrap: pretty;
+    color: var(--vc-ink-2);
+  }
+  .vc-bullet {
+    margin-top: 18px;
+  }
+  &:hover .vc-arrow,
+  &:focus-within .vc-arrow {
+    transform: translateX(8px);
+  }
+  &:hover .miniline::before {
+    transform: scaleY(1.5);
+  }
+  @media (max-width: 1099px) {
+    column-gap: 48px;
+  }
+  @media (max-width: 899px) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 30px;
+    padding: 36px 0;
+    p {
+      font-size: 18px;
+    }
+  }
+}
+// 목록의 노선은 홈보다 조금 굵게
+.list-line__map {
+  .miniline::before {
+    top: 11px;
+    height: 10px;
+  }
+  .miniline__stop span {
+    font-size: 16px;
+  }
+  @media (max-width: 599px) {
+    .miniline__stop span {
+      font-size: 13.5px;
+    }
+  }
+}
+
+// ── 솔루션 = 분야 ──────────────────────────────────────────────
+.list-stations {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list-station {
+  position: relative;
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 440px);
+  column-gap: 32px;
+  align-items: center;
+  padding: 40px 0;
+  border-top: 1.5px solid var(--vc-ink);
+  &:last-child {
+    border-bottom: 1.5px solid var(--vc-ink);
+  }
+  > .vc-mark {
+    width: 72px;
+    height: 72px;
+  }
+  h2 {
+    margin: 0;
+    font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.5rem);
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.03em;
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--vc-ink);
+      text-decoration: none;
+      transition: color 0.18s ease-out;
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  p {
+    max-width: 34em;
+    margin: 12px 0 0;
+    font-size: 19px;
+    line-height: 1.6;
+    text-wrap: pretty;
+    color: var(--vc-ink-2);
+  }
+  &:hover h2 a {
+    color: var(--vc-link);
+  }
+  &:hover .vc-arrow,
+  &:focus-within .vc-arrow {
+    transform: translateX(8px);
+  }
+  @media (max-width: 1099px) {
+    grid-template-columns: 64px minmax(0, 1fr) minmax(0, 320px);
+    column-gap: 24px;
+    > .vc-mark {
+      width: 64px;
+      height: 64px;
+    }
+  }
+  @media (max-width: 799px) {
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 16px;
+    align-items: start;
+    padding: 30px 0;
+    > .vc-mark {
+      width: 52px;
+      height: 52px;
+    }
+    p {
+      font-size: 18px;
+    }
+  }
+}
+.list-station__lines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+.list-station__figure {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  object-fit: cover;
+  @media (max-width: 799px) {
+    grid-column: 1 / -1;
+    margin-top: 24px;
+    aspect-ratio: 2 / 1;
+    object-position: 100% 50%;
+    border-radius: 14px;
+  }
+}
+
+// ── 글 ─────────────────────────────────────────────────────────
+// 분류 알약 — 공통 페이지 머리 안에 놓인다
+.list-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+  a {
+    padding: 7px 16px;
+    border: 1.5px solid var(--vc-ink);
+    border-radius: 999px;
+    font-size: 15.5px;
+    font-weight: 650;
+    line-height: 1.3;
+    color: var(--vc-ink);
+    text-decoration: none;
+    transition: background-color 0.18s ease-out, color 0.18s ease-out;
+    &:hover,
+    &[aria-current="page"] {
+      background-color: var(--vc-ink);
+      color: var(--vc-bg);
+    }
+    &:focus-visible {
+      outline: 3px solid var(--vc-link);
+      outline-offset: 3px;
+    }
+  }
+}
+.list-posts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1.5px solid var(--vc-ink);
+  border-bottom: 1.5px solid var(--vc-ink);
+  // 묶음 제목 아래에서는 제목의 실선이 윗선 노릇을 한다
+  .list-group + & {
+    margin-top: 6px;
+    border-top: 0;
+  }
+}
+.list-post {
+  position: relative;
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr) minmax(72px, auto) 26px;
+  column-gap: 32px;
+  align-items: baseline;
+  padding: 28px 0;
+  & + & {
+    border-top: 1px solid var(--rule-soft);
+  }
+  time {
+    font-size: 16px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--vc-ink-2);
+  }
+  h2 {
+    margin: 0;
+    font-size: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem);
+    font-weight: 740;
+    line-height: 1.38;
+    letter-spacing: -0.02em;
+    overflow-wrap: anywhere;
+    a {
+      color: var(--vc-ink);
+      text-decoration: none;
+      transition: color 0.18s ease-out;
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
+    }
+  }
+  p {
+    max-width: 44em;
+    margin: 8px 0 0;
+    font-size: 17.5px;
+    line-height: 1.6;
+    color: var(--vc-ink-2);
+  }
+  > .vc-arrow {
+    align-self: center;
+  }
+  &:hover h2 a {
+    color: var(--vc-link);
+  }
+  &:hover .vc-arrow,
+  &:focus-within .vc-arrow {
+    transform: translateX(6px);
+  }
+  // 좁은 화면: 첫 줄에 날짜 · 분류, 그 아래 제목
+  @media (max-width: 799px) {
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 12px;
+    row-gap: 8px;
+    padding: 22px 0;
+    .list-post__text {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    > .vc-arrow {
+      display: none;
+    }
+    p {
+      font-size: 17px;
+    }
+  }
+}
+.list-post__cat {
+  font-size: 15.5px;
+  font-weight: 650;
+  color: var(--vc-ink-2);
+}
+.list-empty {
+  margin: 0;
+  padding: 40px 0;
+  border-top: 1.5px solid var(--vc-ink);
+}
+
+// 쪽 넘김 — 양 끝에 앞 · 뒤, 가운데에 쪽 번호
+.vc-pager {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  margin-top: 36px;
+  font-size: 16px;
+  font-weight: 650;
+  ol {
+    display: flex;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li a,
+  li span {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 8px;
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    font-variant-numeric: tabular-nums;
+    color: var(--vc-ink);
+    text-decoration: none;
+    transition: border-color 0.18s ease-out;
+  }
+  li a:hover {
+    border-color: var(--vc-ink);
+  }
+  li span[aria-current] {
+    background-color: var(--vc-ink);
+    color: var(--vc-bg);
+  }
+}
+.vc-pager__step {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--vc-ink);
+  text-decoration: none;
+  transition: color 0.18s ease-out;
+  .vc-arrow {
+    width: 22px;
+    height: 22px;
+  }
+  &:hover {
+    color: var(--vc-link);
+  }
+  &:hover .vc-arrow {
+    transform: translateX(-4px);
+  }
+}
+.vc-pager__step--next {
+  justify-self: end;
+  &:hover .vc-arrow {
+    transform: translateX(4px);
+  }
+}

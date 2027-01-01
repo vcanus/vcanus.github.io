@@ -5,7 +5,7 @@ collection: "projects"
 title: プロジェクト
 description: "当社の実績とプロジェクトのご紹介。"
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true

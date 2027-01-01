@@ -4,7 +4,7 @@ title: "Career"
 date: 2018-11-28T15:15:34+10:00
 header_transparent: false
 permalink: "/career/"
-description: "Build the Future with Data & AI"
+description: "Where data becomes action — we invite you to join VCANUS."
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
 hero:
@@ -22,74 +22,71 @@ hero:
         external: true
         fa_icon: false
         size: large
+
+# 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
+outro:
+  heading: "We look forward to hearing from those who wish to turn data into action with us."
+  button_url: "/contact/"
 ---
 
-
-# Join VCANUS: Where Data Meets Action
-
-
-## Our Vision
+## Vision
 
 >   **Data into Intelligence, Intelligence into Action**
 
-We transform raw data into practical solutions, helping **people and industries** make smarter, data-driven decisions.
+VCANUS develops products that carry data through to judgment, and judgment through to action on site. We support **people and industries** in making better decisions on the basis of data.
 
 
-## Our Objective
+## Objective
 
-- **Develop AI-driven systems** that convert complex data into **actionable insights** for manufacturing, healthcare, education, and other industries.
-- **Innovate at the intersection** of data science, automation, and human expertise.
+- To complete **products that are extended by assembling the functions required**, with collection, preprocessing, judgment and control provided as nodes.
+- To turn complex data into **a basis for judgment** in manufacturing and in fields such as healthcare and safety.
+
+
+## The Products We Develop
+
+Members of the company take part in the development of the following four products.
+
+- **[TSLoom](/services/tsloom/)** — An industrial workflow platform that receives and judges time series at 700,000 points per second or more, and in which the assembled workflow runs on the line as it is.
+- **[DeepVi](/services/deepvi/)** — An industrial vision platform that combines measurement, trained models and vision-language models, from judgment through to interpretation.
+- **[VURT-X](/services/vurtx/)** — An integrated manufacturing cell control platform that controls robots, measuring instruments and motion devices directly from a 3D view and verifies sequences with a digital twin.
+- **[ViaLoom](/services/vialoom/)** — A CAM platform that generates machining paths and measurement paths from the design geometry with an engine developed in-house.
 
 
 ## How We Work
 
-- **Agile & Iterative**: We move fast, adapt quickly, and continuously improve.
-- **Solution-Oriented**: We see challenges as opportunities and approach them with a proactive mindset.
-- **Tech-Driven**: We’re passionate about code, algorithms, and modern tools.
-- **Collaborative**: We believe the best ideas come from teamwork and open communication.
+- **We extend by assembling completed functions**: Rather than developing from the beginning each time, we accumulate verified nodes and apply them again to the next task.
+- **We take responsibility through to operation on site**: Our work does not end with the delivery of a model or a screen; it is complete when the product is connected to equipment and records are kept.
+- **People decide, and the basis is recorded**: We aim for products in which it can be confirmed what was judged and by which criteria.
+- **We respect open communication and collaboration**: We discuss matters transparently and honestly, and give priority to the success of our customers.
 
 
-## Our Values
+## Joining VCANUS
 
-- **Customer-First**: We prioritize the success of our users and clients.
-- **Integrity**: We uphold transparency, honesty, and ethical practices in all we do.
-- **Innovation**: We push boundaries to create practical and creative solutions.
+VCANUS wishes to welcome **developers who find purpose in solving problems in the field with technology**.
 
-
-## Why Join VCANUS?
-
-We’re looking for **developers who enjoy solving real-world problems with technology**. At VCANUS, you will:
-- Work on **AI models, real-time analytics, and adaptive control systems** that connect digital and physical processes.
-- Contribute to **meaningful projects** in smart manufacturing, automation, and other fields.
-- Grow in an environment that encourages **learning, experimentation, and innovation**.
+- You will work directly across **the entire process**, from data collection and AI judgment to equipment control.
+- You will take part in **actual tasks** in manufacturing and in other fields.
+- You will grow in an environment that encourages **learning, experimentation and new approaches**.
 
 
 ## Benefits
 
-We support our team with a great work environment and benefits, including:
+VCANUS provides the following benefits so that members can devote themselves to their work.
 
-✅ Flexible Paid Time Off: Use your vacation days as needed.   
-✅ Retirement Pension Plan: Secure your future with our pension program.   
-✅ Performance Bonuses: Rewarded for your contributions.   
-✅ Celebration & Condolence Support: Financial assistance for life events.   
-✅ Education Support: Continuous learning and skill development.   
-✅ Invention Rewards: Recognition and compensation for job-related innovations.   
-✅ Long-Term Service Awards: Rewards for loyalty and dedication.   
-✅ Housing Assistance: Support for accommodation.   
-✅ Travel & Transportation Allowances: Coverage for business trips and commuting costs.   
-✅ Parking & Fuel Allowances: Support for your daily commute.   
-✅ Communication Allowances: Reimbursement for phone and internet expenses.   
-
-(For details, reach out to our Management Support Team!)
+- **Flexible paid leave**: Leave may be taken at your discretion, as required.
+- **Retirement pension**: A retirement pension plan is in operation.
+- **Performance bonus**: Contributions are rewarded accordingly.
+- **Congratulatory and condolence support**: Financial support is provided for family events.
+- **Education support**: Continuous learning and the development of skills are supported.
+- **Invention rewards**: Inventions related to your duties are rewarded.
+- **Long-service awards**: Long service is recognized with an award.
+- **Housing support**: Support related to accommodation is provided.
+- **Business travel and transportation allowance**: The costs of business travel and commuting are supported.
+- **Parking and fuel allowance**: The costs of the daily commute are supported.
+- **Communication allowance**: Telephone and internet expenses are supported.
 
 
-## Contact Us
-<br>
-📞 Phone: +82-31-888-5293
-<br>
-📧 Email: sales@vcanus.com
+## Enquiries on Applications
 
-**Ready to turn data into action?**
-<br>
-We look forward to meeting **talented developers** who share our passion for technology and innovation. We’d love to hear from you. Let’s create impact together! 🚀
-
+- Phone: +82-31-888-5293
+- Email: <sales@vcanus.com>

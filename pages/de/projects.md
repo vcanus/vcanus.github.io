@@ -5,7 +5,7 @@ collection: "projects"
 title: Projekte
 description: "Eine Auswahl unserer Arbeiten und Projekte."
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true

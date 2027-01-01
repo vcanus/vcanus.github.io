@@ -7,6 +7,8 @@
     {% include framework/logo.html %}
     {% include framework/menu-main.html %}
     {% include framework/lang-switcher.html %}
+    {%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en %}
+    <a class="header-cta" href="{{ '/contact/' | relative_url }}">{{ T.ui.contact | default: "Contact us" }}</a>
     {% if site.darkmode.enable_dark_mode and site.darkmode.show_dark_mode_toggle_in_header %}
       {% include framework/dark-mode-switcher.html %}
     {% endif %}

@@ -5,7 +5,7 @@ title: "Karriere"
 date: 2018-11-28T15:15:34+10:00
 header_transparent: false
 permalink: "/career/"
-description: "Gestalten Sie die Zukunft mit Daten & KI"
+description: "Wo aus Daten Handeln wird – wir laden Sie ein, Teil von VCANUS zu werden."
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
 hero:
@@ -23,74 +23,71 @@ hero:
         external: true
         fa_icon: false
         size: large
+
+# 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
+outro:
+  heading: "Wir freuen uns auf Ihre Nachricht, wenn Sie mit uns Daten in Handeln überführen möchten."
+  button_url: "/contact/"
 ---
 
-
-# Werden Sie Teil von VCANUS: Wo Daten zu Taten werden
-
-
-## Unsere Vision
+## Vision
 
 >   **Aus Daten wird Intelligenz, aus Intelligenz wird Handeln**
 
-Wir verwandeln Rohdaten in praxistaugliche Lösungen und helfen **Menschen und Industrien**, fundiertere, datenbasierte Entscheidungen zu treffen.
+VCANUS entwickelt Produkte, die Daten bis zur Beurteilung und die Beurteilung bis zur Ausführung im Betrieb führen. Wir unterstützen **Menschen und Branchen** dabei, auf der Grundlage von Daten bessere Entscheidungen zu treffen.
 
 
-## Unser Ziel
+## Ziel
 
-- **KI-gestützte Systeme entwickeln**, die komplexe Daten in **verwertbare Erkenntnisse** für Fertigung, Gesundheitswesen, Bildung und weitere Branchen verwandeln.
-- **Innovation an der Schnittstelle** von Data Science, Automatisierung und menschlicher Expertise.
+- **Produkte zu vollenden, die durch das Zusammensetzen der benötigten Funktionen erweitert werden** – mit Erfassung, Vorverarbeitung, Beurteilung und Steuerung als Nodes.
+- Komplexe Daten in der Fertigung sowie in Bereichen wie Gesundheitswesen und Sicherheit in **eine Grundlage für Entscheidungen** zu überführen.
+
+
+## Die Produkte, die wir entwickeln
+
+Unsere Mitarbeiterinnen und Mitarbeiter wirken an der Entwicklung der folgenden vier Produkte mit.
+
+- **[TSLoom](/services/tsloom/)** – Eine industrielle Workflow-Plattform, die Zeitreihen mit 700.000 Punkten pro Sekunde oder mehr aufnimmt und beurteilt und in der der zusammengesetzte Workflow unverändert an der Linie läuft.
+- **[DeepVi](/services/deepvi/)** – Eine industrielle Vision-Plattform, die Messung, trainierte Modelle und Vision-Language-Modelle kombiniert – von der Beurteilung bis zur Interpretation.
+- **[VURT-X](/services/vurtx/)** – Eine Plattform zur integrierten Steuerung von Fertigungszellen, die Roboter, Messgeräte und Bewegungseinheiten unmittelbar aus der 3D-Ansicht steuert und Sequenzen mit einem digitalen Zwilling prüft.
+- **[ViaLoom](/services/vialoom/)** – Eine CAM-Plattform, die mit einer selbst entwickelten Engine Bearbeitungs- und Messbahnen aus der Konstruktionsgeometrie erzeugt.
 
 
 ## Wie wir arbeiten
 
-- **Agil & iterativ**: Wir handeln schnell, passen uns rasch an und verbessern uns kontinuierlich.
-- **Lösungsorientiert**: Wir sehen Herausforderungen als Chancen und gehen sie proaktiv an.
-- **Technologiegetrieben**: Wir begeistern uns für Code, Algorithmen und moderne Werkzeuge.
-- **Kooperativ**: Wir sind überzeugt, dass die besten Ideen aus Teamarbeit und offener Kommunikation entstehen.
+- **Wir erweitern, indem wir fertige Funktionen zusammensetzen**: Statt jedes Mal von Grund auf zu entwickeln, sammeln wir geprüfte Nodes und setzen sie bei der nächsten Aufgabe erneut ein.
+- **Wir übernehmen Verantwortung bis zum Betrieb vor Ort**: Unsere Arbeit endet nicht mit der Übergabe eines Modells oder einer Oberfläche; sie ist abgeschlossen, wenn das Produkt an die Anlage angebunden ist und Aufzeichnungen entstehen.
+- **Menschen entscheiden, die Grundlage wird dokumentiert**: Wir streben Produkte an, bei denen nachvollziehbar ist, was nach welchen Kriterien beurteilt wurde.
+- **Wir achten offene Kommunikation und Zusammenarbeit**: Wir besprechen Sachverhalte transparent und aufrichtig und stellen den Erfolg unserer Kunden in den Vordergrund.
 
 
-## Unsere Werte
+## Ihr Einstieg bei VCANUS
 
-- **Kunde zuerst**: Der Erfolg unserer Anwender und Kunden hat für uns Priorität.
-- **Integrität**: Wir stehen für Transparenz, Ehrlichkeit und ethisches Handeln in allem, was wir tun.
-- **Innovation**: Wir überschreiten Grenzen, um praxistaugliche und kreative Lösungen zu schaffen.
+VCANUS möchte **Entwicklerinnen und Entwickler gewinnen, die Erfüllung darin finden, Aufgaben aus der Praxis mit Technologie zu lösen**.
 
-
-## Warum VCANUS?
-
-Wir suchen **Entwicklerinnen und Entwickler, die gerne reale Probleme mit Technologie lösen**. Bei VCANUS werden Sie:
-- an **KI-Modellen, Echtzeit-Analytik und adaptiven Regelungssystemen** arbeiten, die digitale und physische Prozesse verbinden.
-- zu **sinnvollen Projekten** in den Bereichen Smart Manufacturing, Automatisierung und weiteren Feldern beitragen.
-- sich in einem Umfeld weiterentwickeln, das **Lernen, Experimentieren und Innovation** fördert.
+- Sie arbeiten unmittelbar am **gesamten Ablauf** – von der Datenerfassung über die KI-Beurteilung bis zur Gerätesteuerung.
+- Sie wirken an **konkreten Aufgaben** aus der Fertigung und aus weiteren Bereichen mit.
+- Sie entwickeln sich in einem Umfeld weiter, das **Lernen, Erproben und neue Ansätze** fördert.
 
 
 ## Leistungen
 
-Wir unterstützen unser Team mit einem attraktiven Arbeitsumfeld und Zusatzleistungen, darunter:
+VCANUS bietet die folgenden Leistungen, damit sich unsere Mitarbeiterinnen und Mitarbeiter ihrer Arbeit widmen können.
 
-✅ Flexibler bezahlter Urlaub: Nutzen Sie Ihre Urlaubstage nach Bedarf.   
-✅ Betriebliche Altersvorsorge: Sichern Sie Ihre Zukunft mit unserem Rentenprogramm.   
-✅ Leistungsprämien: Anerkennung für Ihren Beitrag.   
-✅ Unterstützung bei freudigen und traurigen Anlässen: Finanzielle Hilfe bei besonderen Lebensereignissen.   
-✅ Weiterbildungsförderung: Kontinuierliches Lernen und Kompetenzentwicklung.   
-✅ Erfindervergütung: Anerkennung und Vergütung für dienstliche Erfindungen.   
-✅ Jubiläumsprämien: Belohnung für Treue und Engagement.   
-✅ Wohnkostenzuschuss: Unterstützung bei der Unterkunft.   
-✅ Reise- und Fahrtkostenzuschüsse: Übernahme von Dienstreise- und Pendelkosten.   
-✅ Park- und Kraftstoffzuschüsse: Unterstützung für Ihren täglichen Arbeitsweg.   
-✅ Kommunikationszuschuss: Erstattung von Telefon- und Internetkosten.   
-
-(Für Details wenden Sie sich bitte an unser Management-Support-Team!)
+- **Flexibler bezahlter Urlaub**: Urlaub kann nach Bedarf eigenverantwortlich genommen werden.
+- **Betriebliche Altersvorsorge**: Es besteht ein betrieblicher Altersvorsorgeplan.
+- **Leistungsprämie**: Beiträge werden entsprechend vergütet.
+- **Unterstützung bei familiären Anlässen**: Bei freudigen und traurigen Anlässen wird eine finanzielle Unterstützung gewährt.
+- **Weiterbildungsförderung**: Kontinuierliches Lernen und der Ausbau von Kompetenzen werden gefördert.
+- **Erfindervergütung**: Diensterfindungen werden vergütet.
+- **Jubiläumsprämie**: Langjährige Betriebszugehörigkeit wird mit einer Prämie gewürdigt.
+- **Wohnkostenzuschuss**: Es wird eine Unterstützung für die Unterkunft gewährt.
+- **Reise- und Fahrtkostenzuschuss**: Die Kosten für Dienstreisen und den Arbeitsweg werden bezuschusst.
+- **Park- und Kraftstoffzuschuss**: Die Kosten des täglichen Arbeitswegs werden bezuschusst.
+- **Kommunikationszuschuss**: Telefon- und Internetkosten werden bezuschusst.
 
 
-## Kontakt
-<br>
-📞 Telefon: +82-31-888-5293
-<br>
-📧 E-Mail: sales@vcanus.com
+## Anfragen zur Bewerbung
 
-**Bereit, Daten in Handeln zu verwandeln?**
-<br>
-Wir freuen uns darauf, **talentierte Entwicklerinnen und Entwickler** kennenzulernen, die unsere Leidenschaft für Technologie und Innovation teilen. Wir freuen uns auf Ihre Nachricht. Lassen Sie uns gemeinsam etwas bewirken! 🚀
-
+- Telefon: +82-31-888-5293
+- E-Mail: <sales@vcanus.com>

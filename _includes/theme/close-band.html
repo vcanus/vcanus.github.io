@@ -1,0 +1,15 @@
+{%- comment -%}
+  문의 띠 — 페이지 끝의 붉은 주황 띠. 모습은 _sass/theme/_home.scss 의 .home-close.
+  받는 값: heading(제목) · text(설명) · button_text · button_url(없으면 /contact/)
+{%- endcomment -%}
+<section class="home-close">
+  <div class="home-wrap home-close__grid">
+    <div>
+      <h2>{{ include.heading }}</h2>
+      {%- if include.text %}<p>{{ include.text }}</p>{% endif %}
+    </div>
+    {%- if include.button_text %}
+    <a class="vc-btn vc-btn--paper" href="{{ include.button_url | default: '/contact/' | relative_url }}">{{ include.button_text }}</a>
+    {%- endif %}
+  </div>
+</section>

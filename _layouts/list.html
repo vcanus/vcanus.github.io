@@ -2,136 +2,136 @@
 layout: default
 body_classes: page-list
 ---
+{%- comment -%}
+  목록 페이지 — 제품(services) · 솔루션(projects). 그 밖의 묶음(team)은 예전 카드 격자를 그대로 쓴다.
+  문구는 각 언어 pages/<lang>/services.md · projects.md 의 front matter(hero · groups · outro),
+  노선 구성은 _data/lines.yml, 역 · 데이터 종류 이름은 _data/i18n.yml. 모습은 _sass/theme/_lists.scss.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign N = T.nodes | default: site.data.i18n.en.nodes -%}
+{%- assign K = T.kinds | default: site.data.i18n.en.kinds -%}
+{%- assign P = site.data.lines -%}
+{%- capture arrow -%}<svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>{%- endcapture -%}
+{%- assign head_title = page.hero.heading | default: page.title -%}
+{%- assign head_lead = page.hero.sub_heading | default: page.description -%}
+{%- assign kind = page.grid.collection -%}
+{%- assign cards = site[kind] | sort: "date" | reverse -%}
+{%- if page.grid.sort_by == "weight" %}{% assign cards = cards | sort: "weight" %}{% endif %}
 
-{% if page.hero.enabled %}
-  {% include framework/hero.html 
-    heading=page.hero.heading
-    sub_heading=page.hero.sub_heading
-    background_image=page.hero.background_image
-    background_image_blend_mode=page.hero.background_image_blend_mode
-    background_color=page.hero.background_color
-    background_gradient=page.hero.background_gradient
-    text_color=page.hero.text_color
-    fullscreen_mobile=page.hero.fullscreen_mobile
-    fullscreen_desktop=page.hero.fullscreen_desktop
-    height=page.hero.height
-    buttons=page.hero.buttons
-  %}
-{% else %}
-  {% include framework/title.html 
-    fa_icon=page.fa_icon
-    icon=page.icon
-    title=page.title
-    description=page.description
-    image=page.image
-  %}
-{% endif %}
+{% include theme/page-head.html title=head_title lead=head_lead bare=true %}
 
-{% if page.intro.enabled == true %}
-  <div class="section section-base-bg-2 strip-border-top">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          {% include framework/info.html 
-            heading=page.intro.heading
-            sub_heading=page.intro.sub_heading
-            align=page.intro.align
-            buttons=page.intro.buttons
-            features=page.intro.features
-            image=page.intro.image 
-          %}
-        </div>
+{%- if kind == "services" %}
+<div class="list-body">
+  <div class="home-wrap">
+    {%- assign group = "" -%}
+    {%- assign line_keys = P.products | map: "key" -%}
+    {%- for p in P.products -%}
+      {%- assign doc = cards | where: "slug", p.key | first -%}
+      {%- unless doc -%}{%- continue -%}{%- endunless -%}
+      {%- if p.group != group -%}
+        {%- assign group = p.group %}
+    <h2 class="list-group">{{ page.groups[group] }}</h2>
+      {%- endif %}
+    <article class="list-line vc-line--{{ p.key }}">
+      <div class="list-line__text">
+        <h3><a href="{{ doc.url | relative_url }}">{{ doc.title }}{{ arrow }}</a></h3>
+        <p>{{ doc.description | remove_first: "VCANUS " }}</p>
+        {%- if p.kind %}
+        <span class="vc-bullet">{{ K[p.kind] }}</span>
+        {%- endif %}
       </div>
-    </div>
+      <div class="home-line__map list-line__map">
+        <ol class="miniline{% if p.stops.size > 4 %} miniline--long{% elsif p.stops.size == 4 %} miniline--mid{% endif %}">
+          {%- for s in p.stops %}
+          <li class="miniline__stop{% if P.shared contains s %} is-shared{% endif %}"><i aria-hidden="true"></i><span>{{ N[s] }}</span></li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </article>
+    {%- endfor %}
+    {%- comment -%} 노선도(_data/lines.yml)에 아직 없는 제품은 노선 없이 이름과 설명만 {%- endcomment -%}
+    {%- for doc in cards -%}
+      {%- if line_keys contains doc.slug %}{% continue %}{% endif %}
+    <article class="list-line">
+      <div class="list-line__text">
+        <h3><a href="{{ doc.url | relative_url }}">{{ doc.title }}{{ arrow }}</a></h3>
+        <p>{{ doc.description }}</p>
+      </div>
+    </article>
+    {%- endfor %}
   </div>
-{% endif %}
+</div>
 
-{% assign cards = site[page.grid.collection] | sort: 'date' | reverse %}
-{% assign limit = page.grid.limit | default: nil %}
-{% assign sort_by = page.grid.sort_by | default: 'date' %}
-{% assign columns =  page.grid.columns | default: 3 %}
-{% capture columns %}col-lg-{{ 12 | divided_by:columns }}{% endcapture %}
-{% if sort_by == 'weight' %}
-  {% assign cards = cards | sort: 'weight' %}
-{% endif %}
-{% assign card_type = page.grid.collection %}
+{%- elsif kind == "projects" %}
+<div class="list-body">
+  <div class="home-wrap">
+    <ul class="list-stations">
+      {%- for card in cards -%}
+        {%- assign keys = P.solutions[card.slug] %}
+      <li class="list-station">
+        {% include theme/solution-mark.html slug=card.slug %}
+        <div class="list-station__text">
+          <h2><a href="{{ card.url | relative_url }}">{{ card.title }}{{ arrow }}</a></h2>
+          <p>{{ card.description }}</p>
+          {%- if keys %}
+          <span class="list-station__lines">
+            {%- for k in keys -%}
+              {%- assign prod = P.products | where: "key", k | first %}
+            <span class="vc-bullet vc-line--{{ k }}">{{ prod.name }}</span>
+            {%- endfor %}
+          </span>
+          {%- endif %}
+        </div>
+        {%- if card.thumbnail %}
+        <img class="list-station__figure" src="{{ card.thumbnail | relative_url }}" alt="" loading="lazy">
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</div>
 
-{% if cards.size > 0 %}
+{%- elsif cards.size > 0 %}
+{%- capture columns %}col-lg-{{ 12 | divided_by: page.grid.columns | default: 4 }}{% endcapture %}
 <div class="section">
   <div class="container">
     <div class="row">
-
-      {% include framework/grid-header.html
-        heading=page.grid.heading
-        sub_heading=page.grid.sub_heading
-        align="center"
-      %}
-      
-      {% for card in cards limit: limit %}
-
-        {% assign url = card.url %}
-        {% if page.grid.prevent_click %}
-          {% assign url = null %}
-        {% endif %}
-        
-        <div class="col-12 col-md-4 {{ columns }} {% if forloop.first %}mt-0{% endif %} {% if forloop.last %}mb-0{% endif %} mb-3 mb-md-6">
-          {% include theme/cards/card-{{ card_type | strip }}.html
-            title=card.title 
+      {% for card in cards limit: page.grid.limit %}
+        <div class="col-12 col-md-4 {{ columns }} mb-3 mb-md-6">
+          {% include theme/cards/card-{{ kind | strip }}.html
+            title=card.title
             description=card.description
             fa_icon=card.fa_icon
             icon=card.icon
             thumbnail=card.thumbnail
             image=card.image
-            url=url 
+            url=card.url
             weight=card.weight
             jobtitle=card.jobtitle
             links=card.links
           %}
         </div>
       {% endfor %}
-
-      {% include framework/grid-footer.html 
-        view_more_button_text=page.grid.view_more_button_text
-        view_more_button_link=page.grid.view_more_button_link
-        align="right"
-      %}
-
     </div>
   </div>
 </div>
-{% endif %}
+{%- endif %}
 
-{% if page.outro.enabled == true %}
-  <div class="section section-base-bg-2 strip-border-bottom">
-    <div class="container">
-      <div class="row">
-        <div class="col-12">
-          {% include framework/info.html 
-            heading=page.outro.heading
-            sub_heading=page.outro.sub_heading
-            description=page.outro.description 
-            align=page.outro.align
-            buttons=page.outro.buttons
-            features=page.outro.features
-            image=page.outro.image 
-          %}
-        </div>
-      </div>
-    </div>
+{%- assign body = content | strip_newlines -%}
+{%- if body != "" %}
+<div class="page-body">
+  <div class="home-wrap">
+    {% include theme/prose.html body=content %}
   </div>
-{% endif %}
+</div>
+{%- endif %}
 
-{% assign content = content | strip_newlines %}
-{% if content != ""  %}
-  <div class="section strip-border-top">
-    <div class="container">
-      <div class="row">
-        <div class="col-12 col-md-8">
-          <div class="content">
-            {{ content }}
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-{% endif %} 
+{%- if page.outro.enabled %}
+{%- assign outro_button = page.outro.buttons.list | first %}
+{% include theme/close-band.html
+  heading=page.outro.heading
+  text=page.outro.sub_heading
+  button_text=outro_button.text
+  button_url=outro_button.url
+%}
+{%- endif %}

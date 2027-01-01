@@ -1,0 +1,41 @@
+# 노선도 — 제품을 노선, 노드를 역으로 본 구성 (2027-01-01)
+#
+# 언어와 무관한 구조만 둔다. 화면에 보이는 이름은 _data/i18n.yml 에서 찾는다.
+#   nodes.<key>  역(노드) 이름      kinds.<key>  노선이 다루는 데이터 종류
+# 색은 _sass/theme/_tokens.scss 의 --line-<key>.
+#
+# 여기를 고치면 홈의 제품 줄(작은 노선)과 솔루션 줄의 제품 표시가 함께 바뀐다.
+# 첫 화면의 큰 노선도(_includes/theme/linemap-wide.html · linemap-tall.html)는
+# 선의 모양이 그림으로 고정돼 있으므로, 역의 순서나 갈래를 바꿀 때는 그 두 파일도 함께 고친다.
+# 역 이름만 바꿀 때는 i18n.yml 만 고치면 된다.
+
+# 여러 제품이 함께 쓰는 노드 (환승역)
+shared: [collect, preprocess, judge, control]
+
+products:
+  - key: tsloom
+    name: "TSLoom"
+    group: data
+    kind: timeseries
+    stops: [collect, preprocess, judge, predict]
+  - key: deepvi
+    name: "DeepVi"
+    group: data
+    kind: image
+    stops: [collect, preprocess, judge, interpret]
+  - key: vurtx
+    name: "VURT-X"
+    group: motion
+    stops: [simulate, control, equipment]
+  - key: vialoom
+    name: "ViaLoom"
+    group: motion
+    kind: shape
+    stops: [collect, preprocess, judge, path, control, machining]
+
+# 솔루션 페이지(파일 이름)별로 본문이 「담당한다」고 적은 제품
+solutions:
+  anomaly-forecasting: [tsloom]
+  inspection-assessment: [deepvi, vialoom, tsloom]
+  robotics-control: [vialoom, vurtx]
+  process-types: [tsloom, deepvi, vialoom]
