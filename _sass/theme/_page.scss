@@ -180,6 +180,39 @@
   }
 }
 
+// 본문 · 연혁 아래의 작은 링크 한 줄 — 메뉴에 없는 페이지로 가는 조용한 길 (front matter 의 related)
+.page-related {
+  margin-top: 56px;
+  margin-bottom: 0;
+  font-family: var(--vc-font);
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 650;
+    color: var(--vc-ink-2);
+    text-decoration: none;
+    transition: color 0.18s ease-out;
+    &:hover {
+      color: var(--vc-link);
+      text-decoration: none;
+      .vc-arrow {
+        transform: translateX(4px);
+      }
+    }
+    &:focus-visible {
+      outline: 3px solid var(--vc-link);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+  }
+  .vc-arrow {
+    width: 20px;
+    height: 20px;
+  }
+}
+
 // ── 본문 ───────────────────────────────────────────────────────
 .page-body {
   padding: 56px 0 128px;

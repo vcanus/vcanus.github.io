@@ -7,6 +7,7 @@ body_classes: page-basic
   front matter 로 켜는 것:
     lead_paragraph: true        본문 첫 문단을 큰 글씨로 (소개)
     history: {enabled, heading} 연혁 노선 (_data/history.yml)
+    related: {text, url}        연혁 아래의 작은 링크 한 줄 (소개 → CEO 소개말)
     outro: {heading, sub_heading, button_text, button_url}  끝의 문의 띠
 {%- endcomment -%}
 {%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
@@ -29,6 +30,10 @@ body_classes: page-basic
 
 {%- if page.history.enabled %}
 {% include theme/history-line.html heading=page.history.heading %}
+{%- endif %}
+
+{%- if page.related %}
+<p class="home-wrap page-related"><a href="{{ page.related.url | relative_url }}">{{ page.related.text }}<svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 {%- endif %}
 
 {%- if page.outro %}
