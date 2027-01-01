@@ -1,0 +1,142 @@
+// 솔루션 대표 그림 — 노선도와 같은 선 · 역 · 점선으로 그린 분야의 장면 (2027-01-01, 노선도 디자인)
+//
+// 그림은 _includes/theme/solution-figure.html. 쓰는 곳: 솔루션 상세 머리(_page.scss), 솔루션 목록(_lists.scss).
+// 판 없이 종이 위에 바로 놓이고, 색은 먹색과 제품의 노선 색뿐이라 밝은 · 어두운 화면을 그대로 따른다.
+.sol-fig {
+  --sf-ink: var(--vc-ink);
+  --sf-soft: color-mix(in srgb, var(--vc-ink) 26%, transparent);
+  --sf-bg: var(--vc-bg);
+  display: block;
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .sol-fig__defs {
+    position: absolute;
+    width: 0;
+    height: 0;
+  }
+  // 넓은 화면은 그림 전체, 좁은 화면과 목록은 가운데 구간
+  .sol-fig__crop {
+    display: none;
+  }
+  @media (max-width: 699px) {
+    .sol-fig__wide {
+      display: none;
+    }
+    .sol-fig__crop {
+      display: block;
+    }
+  }
+}
+.sol-fig--compact .sol-fig__crop {
+  display: block;
+}
+
+// 노선 색 — 그 그림에서 일을 맡는 제품
+.sf-c1 {
+  --sf-c: var(--line-tsloom);
+}
+.sf-c2 {
+  --sf-c: var(--line-deepvi);
+}
+.sf-c3 {
+  --sf-c: var(--line-vurtx);
+}
+.sf-c4 {
+  --sf-c: var(--line-vialoom);
+}
+// 노선
+.sf-line {
+  fill: none;
+  stroke: var(--sf-c);
+  stroke-width: 13;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sf-thin {
+  stroke-width: 7;
+}
+// 앞으로 이어질 자리 — 둥근 점선
+.sf-next {
+  stroke-dasharray: 2 28;
+}
+.sf-band {
+  fill: var(--sf-c);
+  opacity: 0.16;
+}
+// 곁의 신호 · 기준 형상
+.sf-soft {
+  fill: none;
+  stroke: var(--sf-soft);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sf-hair {
+  fill: none;
+  stroke: var(--sf-soft);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+// 먹색 가는 선 — 표시선 · 잇는 선 · 시간 선
+.sf-rule {
+  fill: none;
+  stroke: var(--sf-ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.sf-dots {
+  stroke-dasharray: 1 12;
+}
+.sf-feed {
+  fill: none;
+  stroke: var(--sf-ink);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sf-track {
+  fill: none;
+  stroke: var(--sf-ink);
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+.sf-next2 {
+  stroke-dasharray: 1 22;
+}
+// 역
+.sf-st {
+  fill: var(--sf-bg);
+  stroke: var(--sf-ink);
+  stroke-width: 7;
+}
+.sf-st--on {
+  fill: var(--sf-c);
+}
+.sf-st--fill {
+  fill: var(--sf-ink);
+}
+.sf-st--big {
+  stroke-width: 9;
+}
+// 대상 — 영상 틀 · 공정의 단위
+.sf-box {
+  fill: none;
+  stroke: var(--sf-ink);
+  stroke-width: 6;
+}
+.sf-glyph {
+  fill: none;
+  stroke: var(--sf-ink);
+  stroke-width: 9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sf-pt {
+  fill: var(--sf-ink);
+}
+.sf-pt--soft {
+  fill: var(--sf-soft);
+}

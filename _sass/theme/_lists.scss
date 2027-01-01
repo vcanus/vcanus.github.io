@@ -212,6 +212,13 @@
   gap: 8px;
   margin-top: 20px;
 }
+// 대표 그림(가운데 구간) — 판 없이 글 옆에 바로
+.list-station__fig {
+  @media (max-width: 799px) {
+    grid-column: 1 / -1;
+    margin-top: 24px;
+  }
+}
 .list-station__figure {
   display: block;
   width: 100%;

@@ -5,8 +5,6 @@ description: "형상을 측정해 경로를 생성하고 수행합니다 — 도
 date: 2026-12-31
 weight: 3
 header_transparent: false
-thumbnail: "/assets/images/gen/solutions/thumb-robotics-control.svg"
-image: "/assets/images/gen/solutions/hero-robotics-control.svg"
 client: ""
 
 hero:
@@ -16,7 +14,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/solutions/hero-robotics-control.svg"
+  background_image: false
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false

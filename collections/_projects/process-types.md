@@ -4,8 +4,6 @@ description: "Whatever the process counts as one, we take that unit as it is —
 date: 2026-12-31
 weight: 4
 header_transparent: false
-thumbnail: "/assets/images/gen/solutions/thumb-process-types.svg"
-image: "/assets/images/gen/solutions/hero-process-types.svg"
 client: ""
 
 hero:
@@ -15,7 +13,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/solutions/hero-process-types.svg"
+  background_image: false
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false
