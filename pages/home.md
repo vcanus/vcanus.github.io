@@ -8,7 +8,7 @@ meta_title: "Data Innovator"
 
 # 첫 화면 — 노선도 위에 놓이는 제목과 두 버튼. 노선도의 역 이름은 _data/i18n.yml, 구성은 _data/lines.yml
 hero:
-  heading: "From Data to Control.<br>AI, Assembled to Grow."
+  heading: "From Data to Control.<br>Functions, Assembled to Grow."
   sub_heading: "From acquisition and analysis to judgment and device control — we provide a product for each kind of data and domain."
   buttons:
     - text: "Talk to us"

@@ -8,7 +8,7 @@ header_transparent: false
 meta_title: "Data Innovator"
 
 hero:
-  heading: "从数据到控制。<br>组装 AI，持续扩展。"
+  heading: "从数据到控制。<br>组装功能，持续扩展。"
   sub_heading: "从采集、分析、判定到设备控制 — 针对不同数据与领域提供相应产品。"
   buttons:
     - text: "立即联系我们"

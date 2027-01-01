@@ -8,22 +8,6 @@ permalink: "/career/"
 description: "データが行動につながる場所、VCANUS でともに働く方をお待ちしております。"
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
-hero:
-  enabled: false
-  heading: "VCANUSの採用情報"
-  sub_heading: "データとAIで未来をつくる"
-  background_image: false
-  background_image_blend_mode: false
-  full_height_mobile: false
-  buttons:
-    enabled: false
-    list:
-      - text: "今すぐ購入"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "データを行動へとつなげる仕事に、ともに取り組んでくださる方をお待ちしております。"

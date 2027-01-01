@@ -8,7 +8,7 @@ header_transparent: false
 meta_title: "Data Innovator"
 
 hero:
-  heading: "De los datos al control.<br>IA que se ensambla y crece."
+  heading: "De los datos al control.<br>Funciones que se ensamblan y crecen."
   sub_heading: "De la adquisición y el análisis a la evaluación y el control de equipos — ofrecemos un producto para cada tipo de dato y dominio."
   buttons:
     - text: "Contáctenos hoy"
