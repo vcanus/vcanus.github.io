@@ -3,8 +3,8 @@
     <link href="{{ site.fonts.google_fonts_url }}" rel="stylesheet">
 {% endif %}
 {% if site.fonts.use_self_hosted_fonts %}
-    <link href="{{ '/assets/css/fonts.css' | relative_url }}" rel="stylesheet">
-    <link href="{{ '/assets/css/pretendard.css' | relative_url }}" rel="stylesheet">
+    <link href="{{ '/assets/css/fonts.css' | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" rel="stylesheet">
+    <link href="{{ '/assets/css/pretendard.css' | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" rel="stylesheet">
 {% endif %}
 
 

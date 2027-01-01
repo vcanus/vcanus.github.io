@@ -12,7 +12,8 @@
     {% comment %} 언어별 대체 페이지 (hreflang · x-default) — jekyll-polyglot {% endcomment %}
     {% I18n_Headers %}
 
-    <link href="{{ '/assets/css/main.css' | relative_url }}" rel="stylesheet">
+    {% comment %} 주소 끝의 ?v= 는 빌드 시각(분 단위 — 언어별 빌드가 같은 값을 쓰도록). 배포 때마다 주소가 달라져 브라우저가 옛 스타일을 캐시에서 꺼내 쓰지 않는다 {% endcomment %}
+    <link href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%y%m%d%H%M' }}" rel="stylesheet">
 
     {% if site.darkmode.enable_dark_mode != false %}
       <script>
