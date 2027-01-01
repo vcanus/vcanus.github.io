@@ -1,4 +1,5 @@
 ---
+published: false
 lang: ko
 title: "RoboScan250"
 description: "이동형 로봇 기반 3차원 형상·변형 측정 자동화 시스템"

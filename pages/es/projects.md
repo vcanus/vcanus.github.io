@@ -5,12 +5,12 @@ collection: "projects"
 title: Proyectos
 description: "Una selección de nuestros trabajos y proyectos."
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
   heading: "Soluciones"
-  sub_heading: "Ofrecemos soluciones de vanguardia respaldadas por décadas de experiencia industrial."
+  sub_heading: "Ofrecemos soluciones a los problemas que surgen en planta."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

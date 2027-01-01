@@ -14,6 +14,7 @@ en:
     page: "Page"
     menu: "Menu"
     language: "Language"
+    contact: "Contact us"
   footer:
     description: "See beyond the data—with AI-driven intelligence."
     product: "Product"
@@ -37,6 +38,38 @@ en:
     message_placeholder: "Tell us briefly about your project or inquiry. We typically respond within 1–2 business days."
     subject: "[VCANUS Website] New Contact Inquiry"
     submit: "Send Message"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "News and technical notes"
+    all: "All"
+    categories: "Categories"
+  categories:
+    "News": "News"
+    "Development": "Development"
+    "Product": "Product"
+    "Solution": "Solution"
+    "Marketing": "Marketing"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Collection"
+    preprocess: "Preprocessing"
+    judge: "Judgment"
+    predict: "Forecasting"
+    interpret: "Interpretation"
+    path: "Path generation"
+    control: "Control"
+    simulate: "Simulation"
+    machining: "Machining · Measurement"
+    equipment: "Equipment · Robots"
+  kinds:
+    timeseries: "Time series"
+    image: "Images"
+    shape: "Shape · Motion"
+  linemap:
+    label: "The product range drawn as a line map: each product is a line, each node is a station."
+    extend: "To widen the scope, add a node"
+    key_node: "Node"
+    key_shared: "Node shared by several products"
 
 ko:
   menu:
@@ -50,9 +83,10 @@ ko:
     "Contact": "문의"
     "Privacy Policy": "개인정보처리방침"
     "Terms and Conditions": "이용약관"
-    "3D Measurement": "3D 측정"
-    "Machine Vision (Frame Grabber)": "머신 비전 (프레임 그래버)"
-    "Intelligent Manufacturing": "지능형 제조"
+    "Anomaly Detection & Forecasting": "이상 감지·예측"
+    "Inspection & Assessment": "검사·판정"
+    "Robotics & Control": "로봇·제어"
+    "Solutions by Process Type": "공정 형태별 대응"
   ui:
     home: "홈"
     read_more: "더 보기"
@@ -61,6 +95,7 @@ ko:
     page: "페이지"
     menu: "메뉴"
     language: "언어"
+    contact: "문의하기"
   footer:
     description: "AI 기반 인텔리전스로 데이터 너머를 봅니다."
     product: "제품"
@@ -84,6 +119,38 @@ ko:
     message_placeholder: "문의하실 내용을 자유롭게 작성해 주세요. 영업일 기준 1~2일 내에 회신드리겠습니다."
     subject: "[VCANUS 홈페이지] 신규 문의가 접수되었습니다"
     submit: "문의 보내기"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "소식과 기술 글"
+    all: "전체"
+    categories: "분류"
+  categories:
+    "News": "소식"
+    "Development": "개발"
+    "Product": "제품"
+    "Solution": "솔루션"
+    "Marketing": "마케팅"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "수집"
+    preprocess: "전처리"
+    judge: "판정"
+    predict: "예측"
+    interpret: "해석"
+    path: "경로 생성"
+    control: "제어"
+    simulate: "시뮬레이션"
+    machining: "가공 · 측정"
+    equipment: "장비 · 로봇"
+  kinds:
+    timeseries: "시계열"
+    image: "영상"
+    shape: "형상 · 동작"
+  linemap:
+    label: "제품을 노선으로, 노드를 역으로 그린 노선도입니다."
+    extend: "넓힐 때는 노드를 더합니다"
+    key_node: "노드"
+    key_shared: "여러 제품이 함께 쓰는 노드"
 
 de:
   menu:
@@ -97,9 +164,10 @@ de:
     "Contact": "Kontakt"
     "Privacy Policy": "Datenschutz"
     "Terms and Conditions": "Nutzungsbedingungen"
-    "3D Measurement": "3D-Messtechnik"
-    "Machine Vision (Frame Grabber)": "Machine Vision (Frame Grabber)"
-    "Intelligent Manufacturing": "Intelligente Fertigung"
+    "Anomaly Detection & Forecasting": "Anomalieerkennung & Prognose"
+    "Inspection & Assessment": "Prüfung & Bewertung"
+    "Robotics & Control": "Robotik & Steuerung"
+    "Solutions by Process Type": "Lösungen nach Prozesstyp"
   ui:
     home: "Startseite"
     read_more: "Weiterlesen"
@@ -108,6 +176,7 @@ de:
     page: "Seite"
     menu: "Menü"
     language: "Sprache"
+    contact: "Kontakt"
   footer:
     description: "Mehr sehen als die Daten – mit KI-gestützter Intelligenz."
     product: "Produkte"
@@ -131,6 +200,38 @@ de:
     message_placeholder: "Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage. Wir antworten in der Regel innerhalb von 1–2 Werktagen."
     subject: "[VCANUS Website] Neue Kontaktanfrage"
     submit: "Nachricht senden"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "Neuigkeiten und technische Beiträge"
+    all: "Alle"
+    categories: "Kategorien"
+  categories:
+    "News": "Neuigkeiten"
+    "Development": "Entwicklung"
+    "Product": "Produkt"
+    "Solution": "Lösung"
+    "Marketing": "Marketing"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Erfassung"
+    preprocess: "Vorverarbeitung"
+    judge: "Beurteilung"
+    predict: "Prognose"
+    interpret: "Interpretation"
+    path: "Bahngenerierung"
+    control: "Steuerung"
+    simulate: "Simulation"
+    machining: "Bearbeitung · Messung"
+    equipment: "Anlagen · Roboter"
+  kinds:
+    timeseries: "Zeitreihen"
+    image: "Bild"
+    shape: "Form · Bewegung"
+  linemap:
+    label: "Das Produktangebot als Linienplan: Jedes Produkt ist eine Linie, jeder Node eine Station."
+    extend: "Für mehr Umfang kommt ein Node hinzu"
+    key_node: "Node"
+    key_shared: "Node, den mehrere Produkte nutzen"
 
 ja:
   menu:
@@ -144,9 +245,10 @@ ja:
     "Contact": "お問い合わせ"
     "Privacy Policy": "プライバシーポリシー"
     "Terms and Conditions": "利用規約"
-    "3D Measurement": "3D計測"
-    "Machine Vision (Frame Grabber)": "マシンビジョン（フレームグラバー）"
-    "Intelligent Manufacturing": "インテリジェント製造"
+    "Anomaly Detection & Forecasting": "異常検知・予測"
+    "Inspection & Assessment": "検査・判定"
+    "Robotics & Control": "ロボット・制御"
+    "Solutions by Process Type": "工程形態別の対応"
   ui:
     home: "ホーム"
     read_more: "続きを読む"
@@ -155,6 +257,7 @@ ja:
     page: "ページ"
     menu: "メニュー"
     language: "言語"
+    contact: "お問い合わせ"
   footer:
     description: "AIによるインテリジェンスで、データの先を見通す。"
     product: "製品"
@@ -178,6 +281,38 @@ ja:
     message_placeholder: "プロジェクトやご質問の内容を簡単にご記入ください。通常1〜2営業日以内にご返信いたします。"
     subject: "[VCANUS ウェブサイト] 新しいお問い合わせ"
     submit: "送信する"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "お知らせと技術記事"
+    all: "すべて"
+    categories: "カテゴリ"
+  categories:
+    "News": "お知らせ"
+    "Development": "開発"
+    "Product": "製品"
+    "Solution": "ソリューション"
+    "Marketing": "マーケティング"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "収集"
+    preprocess: "前処理"
+    judge: "判定"
+    predict: "予測"
+    interpret: "解釈"
+    path: "経路生成"
+    control: "制御"
+    simulate: "シミュレーション"
+    machining: "加工 · 測定"
+    equipment: "装置 · ロボット"
+  kinds:
+    timeseries: "時系列"
+    image: "画像"
+    shape: "形状 · 動作"
+  linemap:
+    label: "製品を路線、ノードを駅として描いた路線図です。"
+    extend: "広げるときはノードを足します"
+    key_node: "ノード"
+    key_shared: "複数の製品が共有するノード"
 
 zh:
   menu:
@@ -191,9 +326,10 @@ zh:
     "Contact": "联系我们"
     "Privacy Policy": "隐私政策"
     "Terms and Conditions": "使用条款"
-    "3D Measurement": "3D测量"
-    "Machine Vision (Frame Grabber)": "机器视觉（图像采集卡）"
-    "Intelligent Manufacturing": "智能制造"
+    "Anomaly Detection & Forecasting": "异常检测与预测"
+    "Inspection & Assessment": "检测与判定"
+    "Robotics & Control": "机器人与控制"
+    "Solutions by Process Type": "按工艺类型的解决方案"
   ui:
     home: "首页"
     read_more: "阅读更多"
@@ -202,6 +338,7 @@ zh:
     page: "页"
     menu: "菜单"
     language: "语言"
+    contact: "联系我们"
   footer:
     description: "以 AI 驱动的智能，洞见数据之外。"
     product: "产品"
@@ -225,6 +362,38 @@ zh:
     message_placeholder: "请简要描述您的项目或咨询内容。我们通常会在 1–2 个工作日内回复。"
     subject: "[VCANUS 官网] 新的咨询"
     submit: "提交咨询"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "新闻与技术文章"
+    all: "全部"
+    categories: "分类"
+  categories:
+    "News": "新闻"
+    "Development": "开发"
+    "Product": "产品"
+    "Solution": "解决方案"
+    "Marketing": "营销"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "采集"
+    preprocess: "预处理"
+    judge: "判定"
+    predict: "预测"
+    interpret: "解释"
+    path: "路径生成"
+    control: "控制"
+    simulate: "仿真"
+    machining: "加工 · 测量"
+    equipment: "设备 · 机器人"
+  kinds:
+    timeseries: "时序"
+    image: "图像"
+    shape: "形状 · 动作"
+  linemap:
+    label: "以线路表示产品、以站点表示节点的线路图。"
+    extend: "扩展时增加节点"
+    key_node: "节点"
+    key_shared: "多个产品共用的节点"
 
 es:
   menu:
@@ -238,9 +407,10 @@ es:
     "Contact": "Contacto"
     "Privacy Policy": "Política de privacidad"
     "Terms and Conditions": "Términos y condiciones"
-    "3D Measurement": "Medición 3D"
-    "Machine Vision (Frame Grabber)": "Visión artificial (Frame Grabber)"
-    "Intelligent Manufacturing": "Manufactura inteligente"
+    "Anomaly Detection & Forecasting": "Detección de anomalías y previsión"
+    "Inspection & Assessment": "Inspección y evaluación"
+    "Robotics & Control": "Robótica y control"
+    "Solutions by Process Type": "Soluciones por tipo de proceso"
   ui:
     home: "Inicio"
     read_more: "Leer más"
@@ -249,6 +419,7 @@ es:
     page: "Página"
     menu: "Menú"
     language: "Idioma"
+    contact: "Contacto"
   footer:
     description: "Vea más allá de los datos, con inteligencia impulsada por IA."
     product: "Productos"
@@ -272,3 +443,35 @@ es:
     message_placeholder: "Cuéntenos brevemente sobre su proyecto o consulta. Normalmente respondemos en 1–2 días hábiles."
     subject: "[Sitio web VCANUS] Nueva consulta"
     submit: "Enviar mensaje"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "Noticias y artículos técnicos"
+    all: "Todo"
+    categories: "Categorías"
+  categories:
+    "News": "Noticias"
+    "Development": "Desarrollo"
+    "Product": "Producto"
+    "Solution": "Solución"
+    "Marketing": "Marketing"
+  # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
+  nodes:
+    collect: "Adquisición"
+    preprocess: "Preprocesado"
+    judge: "Evaluación"
+    predict: "Previsión"
+    interpret: "Interpretación"
+    path: "Generar trayectoria"
+    control: "Control"
+    simulate: "Simulación"
+    machining: "Mecanizado · Medición"
+    equipment: "Equipos · Robots"
+  kinds:
+    timeseries: "Series temporales"
+    image: "Imagen"
+    shape: "Forma · Movimiento"
+  linemap:
+    label: "La gama de productos como un plano de líneas: cada producto es una línea y cada nodo, una estación."
+    extend: "Para ampliar, se añade un nodo"
+    key_node: "Nodo"
+    key_shared: "Nodo compartido por varios productos"

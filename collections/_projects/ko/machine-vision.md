@@ -1,4 +1,5 @@
 ---
+published: false
 lang: ko
 title: "Machine Vision"
 description: "Gidel 사 FPGA 기반 머신비전 솔루션 — 한국 공식 총판 비카누스"

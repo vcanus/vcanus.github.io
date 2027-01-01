@@ -1,4 +1,5 @@
 ---
+published: false
 lang: ja
 title: "マシンビジョン"
 description: "Gidel の FPGA ベースマシンビジョンソリューション — VCANUS は韓国正規代理店"

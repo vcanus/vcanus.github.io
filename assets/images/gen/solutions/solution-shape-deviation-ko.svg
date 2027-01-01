@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 280" width="100%" role="img"
+     aria-label="측정한 단면이 설계 형상의 공차를 벗어난 구간과 두께가 얇아진 구간을 같은 방식으로 찾는다">
+  <rect width="880" height="280" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .key{font-size:12.5px;font-weight:700;fill:#1d4ed8}
+ .warn{font-size:12.5px;font-weight:700;fill:#c2410c}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">설계 형상과의 차이를 그대로 확인합니다</text>
+ <text x="312" y="26" class="lbl">형상 결함과 두께 편차를 같은 방식으로 판정합니다</text>
+
+ <path d="M60 182 L110 169 L160 160 L210 152 L260 146 L310 143 L360 143 L410 146 L460 152 L510 160 L560 170 L600 177
+          L600 197 L560 190 L510 180 L460 172 L410 166 L360 163 L310 163 L260 166 L210 172 L160 180 L110 189 L60 202 Z"
+       fill="#e3ebf6"/>
+ <polyline fill="none" stroke="#9aa5b5" stroke-width="1.6" stroke-dasharray="7 4" points="
+   60,192 110,179 160,170 210,162 260,156 310,153 360,153 410,156 460,162 510,170 560,180 600,187"/>
+ <polyline fill="none" stroke="#1d6fe0" stroke-width="2.4" stroke-linejoin="round" points="
+   60,192 110,179 160,170 190,165 215,131 240,159 260,156 310,153 360,153 410,156 440,164 465,196 490,167 510,171
+   560,180 600,187"/>
+ <line x1="215" y1="131" x2="215" y2="104" stroke="#c2410c" stroke-width="1.2"/>
+ <line x1="465" y1="196" x2="465" y2="224" stroke="#c2410c" stroke-width="1.2"/>
+ <text x="215" y="98" text-anchor="middle" class="warn">공차 초과</text>
+ <text x="465" y="240" text-anchor="middle" class="warn">공차 미달</text>
+ <text x="60" y="64" class="key">— 측정한 단면</text>
+ <text x="168" y="64" class="sm">· · · 설계 형상 · 음영은 공차 범위</text>
+
+ <line x1="628" y1="60" x2="628" y2="250" stroke="#e8edf4"/>
+ <text x="652" y="64" class="key">두께</text>
+ <rect x="652" y="108" width="200" height="12" fill="#dbeafe"/>
+ <path d="M652 186 H788 L812 164 H852" fill="none" stroke="#9ec0ea" stroke-width="2"/>
+ <g stroke="#1d6fe0" stroke-width="1.4">
+  <path d="M690 124 V182"/><path d="M742 124 V182"/><path d="M834 124 V162"/>
+ </g>
+ <g fill="#1d6fe0">
+  <path d="M690 120 l-3.5 7 h7 z"/><path d="M690 186 l-3.5 -7 h7 z"/>
+  <path d="M742 120 l-3.5 7 h7 z"/><path d="M742 186 l-3.5 -7 h7 z"/>
+ </g>
+ <g fill="#c2410c">
+  <path d="M834 120 l-3.5 7 h7 z"/><path d="M834 166 l-3.5 -7 h7 z"/>
+ </g>
+ <text x="834" y="196" text-anchor="middle" class="warn">얇음</text>
+ <text x="652" y="222" class="sm">접촉 없이 두께와 층 구조를</text>
+ <text x="652" y="240" class="sm">측정합니다</text>
+
+ <text x="20" y="268" class="lbl">벗어난 구간이 어디인지, 얼마나 벗어났는지가 판정 근거로 함께 남습니다</text>
+</g>
+</svg>

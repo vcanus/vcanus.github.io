@@ -1,0 +1,69 @@
+{%- comment -%}
+  공통 페이지 머리 — 사진 · 그라데이션 대신 흰 바탕의 제목, 한 줄 설명, 그 페이지의 노선 한 줄.
+  쓰는 곳: 제품 · 솔루션 상세, 기본 페이지(소개 · 채용 · 오시는 길), 블로그 글.
+
+  받는 값 (모두 선택, title 만 필수)
+    title      제목
+    lead       제목 아래 한 줄 설명
+    up_name    윗 단계 이름 — _data/menu.yml 의 name (언어별 이름은 i18n.yml 의 menu 에서 찾는다)
+    up_url     윗 단계 주소
+    product    제품 키(tsloom …) — _data/lines.yml 에 있으면 그 제품 색의 노선과 역을 그린다
+    solution   솔루션 파일 이름 — 분야 그림과 담당 제품 표시를 붙인다
+    image      제목 아래 넓은 그림 (솔루션의 대표 그림 · 글의 대표 사진)
+    date       글 날짜
+    categories 글 분류 목록
+    nav        머리 아래에 붙일 마크업 (블로그 목록의 분류 알약) — capture 로 만들어 넘긴다
+    bare       true 면 머리 아래 실선을 긋지 않는다 (바로 아래 목록이 실선으로 시작할 때)
+
+  모습은 _sass/theme/_page.scss. 역 이름은 i18n.yml 의 nodes.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign N = T.nodes | default: site.data.i18n.en.nodes -%}
+{%- assign P = site.data.lines -%}
+{%- assign prod = nil -%}
+{%- if include.product %}{% assign prod = P.products | where: "key", include.product | first %}{% endif -%}
+{%- assign keys = nil -%}
+{%- if include.solution %}{% assign keys = P.solutions[include.solution] %}{% endif %}
+<header class="page-head{% if prod %} vc-line--{{ prod.key }}{% elsif include.image or include.bare %}{% else %} page-head--plain{% endif %}{% if include.date %} page-head--post{% endif %}">
+  <div class="home-wrap">
+    {%- if include.up_url %}
+    <a class="page-head__up" href="{{ include.up_url | relative_url }}"><svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>{{ T.menu[include.up_name] | default: include.up_name }}</a>
+    {%- endif %}
+    {%- if include.date %}
+    <time class="page-head__date" datetime="{{ include.date | date_to_xmlschema }}">{{ include.date | date: "%Y.%m.%d" }}</time>
+    {%- endif %}
+    <div class="page-head__title">
+      {%- if keys %}{% include theme/solution-mark.html slug=include.solution %}{% endif %}
+      <h1>{{ include.title }}</h1>
+    </div>
+    {%- if include.lead %}
+    <p class="page-head__lead">{{ include.lead }}</p>
+    {%- endif %}
+    {%- if keys %}
+    <p class="page-head__lines">
+      {%- for k in keys -%}
+        {%- assign kp = P.products | where: "key", k | first %}
+      <a class="vc-bullet vc-line--{{ k }}" href="{{ '/services/' | append: k | append: '/' | relative_url }}">{{ kp.name }}</a>
+      {%- endfor %}
+    </p>
+    {%- endif %}
+    {%- if include.categories %}
+    <div class="page-head__cats">{% include framework/categories-badges.html categories=include.categories %}</div>
+    {%- endif %}
+    {%- if include.nav %}
+    {{ include.nav }}
+    {%- endif %}
+    {%- if prod %}
+    <div class="home-line__map page-head__line">
+      <ol class="miniline{% if prod.stops.size > 4 %} miniline--long{% elsif prod.stops.size == 4 %} miniline--mid{% endif %}">
+        {%- for s in prod.stops %}
+        <li class="miniline__stop{% if P.shared contains s %} is-shared{% endif %}"><i aria-hidden="true"></i><span>{{ N[s] }}</span></li>
+        {%- endfor %}
+      </ol>
+    </div>
+    {%- endif %}
+    {%- if include.image %}
+    <img class="page-head__figure" src="{{ include.image | relative_url }}" alt="">
+    {%- endif %}
+  </div>
+</header>

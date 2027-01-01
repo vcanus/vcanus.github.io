@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="100%" role="img"
+     aria-label="공정 형태 네 가지가 각각 다른 단위로 묶이고 판정 단위도 달라진다">
+  <rect width="880" height="368" rx="14" fill="#f8fafc"/>
+<style>
+ .t{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+ .cap{font-size:15px;font-weight:700;fill:#10151f}
+ .lbl{font-size:13px;fill:#5b6678}
+ .sm{font-size:11.5px;fill:#8a94a5}
+ .col{font-size:11.5px;font-weight:700;fill:#8a94a5}
+ .row{font-size:13.5px;font-weight:700;fill:#10151f}
+ .unit{font-size:13px;font-weight:700;fill:#1d4ed8}
+</style>
+<g class="t">
+ <text x="20" y="26" class="cap">공정 형태가 바뀌면 묶이는 단위가 달라집니다</text>
+ <text x="352" y="26" class="lbl">판정 · 추적 단위와 성적서 형태가 함께 달라집니다</text>
+
+ <text x="20" y="58" class="col">공정 형태</text>
+ <text x="210" y="58" class="col">이 단위로 묶입니다</text>
+ <text x="645" y="58" class="col">판정 단위</text>
+ <line x1="20" y1="66" x2="860" y2="66" stroke="#d6deea"/>
+
+ <text x="20" y="96" class="row">반도체 · 디스플레이</text>
+ <rect x="210" y="74" width="168" height="40" rx="7" fill="#eff6ff" stroke="#bfd3ef"/>
+ <g fill="#ffffff" stroke="#1d6fe0" stroke-width="1.5">
+  <circle cx="248" cy="94" r="13"/><circle cx="294" cy="94" r="13"/><circle cx="340" cy="94" r="13"/>
+ </g>
+ <g stroke="#9ec0ea" stroke-width="0.9">
+  <path d="M239 89 h18 M239 94 h18 M239 99 h18 M243 85 v18 M248 85 v18 M253 85 v18"/>
+  <path d="M285 89 h18 M285 94 h18 M285 99 h18 M289 85 v18 M294 85 v18 M299 85 v18"/>
+  <path d="M331 89 h18 M331 94 h18 M331 99 h18 M335 85 v18 M340 85 v18 M345 85 v18"/>
+ </g>
+ <text x="645" y="91" class="unit">로트 · 웨이퍼 · 다이</text>
+ <text x="645" y="108" class="sm">계측이 늦게 나와 가상 계측이 필요합니다</text>
+ <line x1="20" y1="130" x2="860" y2="130" stroke="#e8edf4"/>
+
+ <text x="20" y="162" class="row">이산 조립</text>
+ <g fill="#ffffff" stroke="#1d6fe0" stroke-width="1.5">
+  <rect x="212" y="143" width="28" height="28" rx="4"/>
+  <rect x="250" y="143" width="28" height="28" rx="4"/>
+  <rect x="288" y="143" width="28" height="28" rx="4"/>
+  <rect x="326" y="143" width="28" height="28" rx="4"/>
+  <rect x="364" y="143" width="28" height="28" rx="4"/>
+ </g>
+ <text x="645" y="157" class="unit">개체 · 작업지시</text>
+ <text x="645" y="174" class="sm">개체마다 이력이 개별 관리됩니다</text>
+ <line x1="20" y1="196" x2="860" y2="196" stroke="#e8edf4"/>
+
+ <text x="20" y="228" class="row">배치</text>
+ <g fill="#eff6ff" stroke="#bfd3ef">
+  <rect x="210" y="209" width="128" height="30" rx="7"/>
+  <rect x="350" y="209" width="128" height="30" rx="7"/>
+ </g>
+ <g fill="#1d6fe0">
+  <circle cx="232" cy="224" r="5"/><circle cx="256" cy="224" r="5"/>
+  <circle cx="280" cy="224" r="5"/><circle cx="304" cy="224" r="5"/>
+  <circle cx="372" cy="224" r="5"/><circle cx="396" cy="224" r="5"/>
+  <circle cx="420" cy="224" r="5"/><circle cx="444" cy="224" r="5"/>
+ </g>
+ <text x="645" y="223" class="unit">배치 · 관리 계획</text>
+ <text x="645" y="240" class="sm">한계 기준 이탈이 배치 단위로 남습니다</text>
+ <line x1="20" y1="262" x2="860" y2="262" stroke="#e8edf4"/>
+
+ <text x="20" y="294" class="row">연속 · Roll-to-Roll</text>
+ <rect x="210" y="279" width="300" height="30" rx="6" fill="#dbeafe"/>
+ <g stroke="#1d6fe0" stroke-width="1.4" stroke-dasharray="4 3">
+  <path d="M285 277 v34"/><path d="M360 277 v34"/><path d="M435 277 v34"/>
+ </g>
+ <text x="645" y="293" class="unit">롤 · 시간 구간</text>
+ <text x="645" y="310" class="sm">연속된 흐름을 구간으로 분할해 판정합니다</text>
+
+ <text x="20" y="348" class="lbl">동일한 데이터를 수신해도 묶는 단위가 상이하므로, 제품이 해당 단위를 지원해야 성적서가 산출됩니다</text>
+</g>
+</svg>

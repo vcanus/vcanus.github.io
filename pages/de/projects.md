@@ -5,12 +5,12 @@ collection: "projects"
 title: Projekte
 description: "Eine Auswahl unserer Arbeiten und Projekte."
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
   heading: "Lösungen"
-  sub_heading: "Wir liefern zukunftsweisende Lösungen, gestützt auf jahrzehntelange industrielle Erfahrung."
+  sub_heading: "Wir liefern Lösungen für die Probleme, die in der Fertigung auftreten."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

@@ -3,40 +3,19 @@ layout: default
 title: Categories
 body_classes: page-categories
 ---
+{%- comment -%} 블로그 분류 전체 — 분류마다 글 줄을 묶어 보인다 {%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- capture nav %}{% include theme/blog-cats.html active="none" %}{% endcapture -%}
+{%- assign cats_title = T.blog.categories | default: page.title %}
+{% include theme/page-head.html title=cats_title up_name="Blog" up_url="/blog/" nav=nav bare=true %}
 
-<div class="section">
-  <div class="container">
-    <div class="row">
-      <div class="col-12 col-lg-8">
-        <h1>{{ page.title }}
-        </h1>
-        <h2>{{ page.description }}</h2>
-      </div>
-      {% if page.image %}
-        <div class="col-12 col-lg-12">
-          <img class="img-fluid" src={{ page.image | relative_url }}/>
-        </div>
-      {% endif %}
-    </div>
-  </div>
-</div>
-
-<div class="section strip-base">
-  <div class="container">
-    <div class="row">
-        {% for category in site.categories %}
-          {% assign category_name = category | first %}
-          {% assign category_slug = category_name | slugify %}
-          <div class="col-12 col-md-8 mb-2">
-            <h3 id="#{{ category_slug }}">{{ category_name }}</h3>
-            {% for post in site.categories[category_name] %}
-              <div>
-                <a href="{{ site.baseurl }}{{ post.url }}">{{post.title}}</a>
-              </div>
-            {% endfor %}
-          </div>
-        {% endfor %}
-      </div>
-    </div>
+<div class="list-body">
+  <div class="home-wrap">
+    {%- for category in site.categories -%}
+      {%- assign name = category | first %}
+    <h2 class="list-group" id="{{ name | slugify }}">{{ T.categories[name] | default: name }}</h2>
+    {%- assign cat_posts = category | last %}
+    {% include theme/post-rows.html posts=cat_posts %}
+    {%- endfor %}
   </div>
 </div>

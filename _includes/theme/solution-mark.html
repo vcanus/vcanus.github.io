@@ -1,0 +1,32 @@
+{%- comment -%}
+  솔루션 표식 — 역(먹색 원) 안에 분야 그림. 지하철 안내판의 시설 그림과 같은 자리다.
+  쓰는 곳: 홈의 솔루션 줄.  {% include theme/solution-mark.html slug=card.slug %}
+  slug 는 collections/_projects 의 파일 이름. 그림이 없는 분야는 빈 역으로 나간다.
+  선 굵기 · 색은 _sass/theme/_tokens.scss 의 .vc-mark. 장식이라 읽기 도구에는 숨긴다.
+{%- endcomment -%}
+<svg class="vc-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+  <circle class="vc-mark__ring" cx="24" cy="24" r="21.5"/>
+  <g transform="translate(24 24) scale(1.12) translate(-24 -24)">
+  {%- case include.slug %}
+  {%- when "anomaly-forecasting" %}
+  {%- comment %} 신호의 튐, 그 뒤로 이어지는 예측 {% endcomment %}
+  <path class="vc-mark__glyph" d="M11 26h5.5l3-8.5 4.5 15 3-6.5h3"/>
+  <circle class="vc-mark__dot" cx="33.6" cy="26" r="1.5"/>
+  <circle class="vc-mark__dot" cx="37.2" cy="26" r="1.5"/>
+  {%- when "inspection-assessment" %}
+  {%- comment %} 검사 틀 안의 판정 {% endcomment %}
+  <path class="vc-mark__glyph" d="M14 19v-5h5M29 14h5v5M34 29v5h-5M19 34h-5v-5"/>
+  <path class="vc-mark__glyph" d="M19 24.5l3.5 3.5 6.5-7.5"/>
+  {%- when "robotics-control" %}
+  {%- comment %} 관절 둘, 집게 하나 {% endcomment %}
+  <g transform="translate(-1.5 0)">
+    <path class="vc-mark__glyph" d="M14.5 34h11M20 34v-4.6M21.3 25l4.4-6.5M28.9 18l4.6 3.5M37.1 21l-2-1.6-3.2 4.2 2.1 1.6"/>
+    <circle class="vc-mark__glyph" cx="20" cy="27" r="2.4"/>
+    <circle class="vc-mark__glyph" cx="27" cy="16.5" r="2.4"/>
+  </g>
+  {%- when "process-types" %}
+  {%- comment %} 연속 · 묶음 · 낱개 — 공정이 세는 단위 셋을 선의 종류로 {% endcomment %}
+  <path class="vc-mark__glyph" d="M14.2 17h19.6M14.2 24h7.6M26.2 24h7.6M14.2 31h2.2M20 31h2.2M25.8 31h2.2M31.6 31h2.2"/>
+  {%- endcase %}
+  </g>
+</svg>

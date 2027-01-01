@@ -1,4 +1,5 @@
 ---
+published: false
 lang: de
 title: "RoboScan250"
 description: "Automatisiertes 3D-Form- und Verformungsmesssystem auf Basis eines mobilen Roboters"

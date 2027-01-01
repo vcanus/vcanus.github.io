@@ -1,0 +1,422 @@
+// 노선도 디자인 — 색 · 글꼴과 여러 화면이 함께 쓰는 작은 부품 (2027-01-01)
+//
+// 제품 = 노선, 노드 = 역. 노선 색은 제품마다 하나씩이고, 붉은 주황(flame)은 문의 동작에만 쓴다.
+// 어두운 화면에서는 바탕 · 글자색을 사이트 설정(_config.yml colors 의 *_dark)에서 그대로 받는다.
+
+:root {
+  --vc-bg: #ffffff;
+  --vc-ink: #15171c;
+  --vc-ink-2: #4b505c;
+  --vc-tint: #f1f2f4;
+  --vc-flame: #d9361e;
+  --vc-flame-deep: #b92a15;
+  --vc-link: #1e3df0;
+
+  --line-tsloom: #1e3df0;
+  --on-tsloom: #ffffff;
+  --line-deepvi: #007a5a;
+  --on-deepvi: #ffffff;
+  --line-vurtx: #f5a800;
+  --on-vurtx: #15171c;
+  --line-vialoom: #15171c;
+  --on-vialoom: #ffffff;
+
+  --vc-font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui,
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
+  --vc-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+// Pretendard 에 없는 글자(가나 · 한자)는 그 언어의 기기 글꼴로 넘긴다
+html:lang(ja) {
+  --vc-font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+    "Yu Gothic UI", "Noto Sans JP", Meiryo, sans-serif;
+}
+html:lang(zh) {
+  --vc-font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+html[data-bs-theme="dark"] {
+  --vc-bg: var(--color-base-bg);
+  --vc-ink: var(--color-base-text);
+  --vc-ink-2: var(--color-base-text-2);
+  --vc-tint: var(--color-base-bg-2);
+  --vc-link: #8fa5ff;
+
+  --line-tsloom: #6f8bff;
+  --on-tsloom: #0b1220;
+  --line-deepvi: #2bb98f;
+  --on-deepvi: #0b1220;
+  --line-vurtx: #f5a800;
+  --on-vurtx: #0b1220;
+  --line-vialoom: #f5f5ec;
+  --on-vialoom: #0b1220;
+}
+
+// 노선 색 연결 — 이 클래스가 붙은 자리 안에서 --line / --on-line 이 그 제품의 색이 된다
+@each $key in tsloom, deepvi, vurtx, vialoom {
+  .vc-line--#{$key},
+  .lm-bullet--#{$key} {
+    --line: var(--line-#{$key});
+    --on-line: var(--on-#{$key});
+  }
+}
+
+// 버튼 — 알약 모양. 기본은 테두리, --flame 은 문의, --paper 는 색 띠 위
+.vc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  border: 2px solid var(--vc-ink);
+  border-radius: 999px;
+  font-family: var(--vc-font);
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.2;
+  color: var(--vc-ink);
+  text-decoration: none;
+  transition: background-color 0.18s ease-out, color 0.18s ease-out, border-color 0.18s ease-out;
+  &:hover {
+    background-color: var(--vc-ink);
+    color: var(--vc-bg);
+    text-decoration: none;
+  }
+  &:focus-visible {
+    outline: 3px solid var(--vc-link);
+    outline-offset: 3px;
+  }
+}
+.vc-btn--flame {
+  background-color: var(--vc-flame);
+  border-color: var(--vc-flame);
+  color: #ffffff;
+  &:hover {
+    background-color: var(--vc-flame-deep);
+    border-color: var(--vc-flame-deep);
+    color: #ffffff;
+  }
+}
+.vc-btn--paper {
+  padding: 19px 40px;
+  background-color: #ffffff;
+  border-color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  color: #15171c;
+  &:hover {
+    background-color: #15171c;
+    border-color: #15171c;
+    color: #ffffff;
+  }
+  &:focus-visible {
+    outline-color: #ffffff;
+  }
+}
+
+// 밑줄 링크 — 「전체 보기」
+.vc-more {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 2px solid currentColor;
+  font-size: 18px;
+  font-weight: 650;
+  color: var(--vc-ink);
+  text-decoration: none;
+  transition: color 0.18s ease-out;
+  &:hover {
+    color: var(--vc-link);
+    text-decoration: none;
+  }
+  &:focus-visible {
+    outline: 3px solid var(--vc-link);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+}
+
+// 노선 이름표
+.vc-bullet {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: var(--line);
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.2;
+  color: var(--on-line);
+}
+
+// 역 표시 — 동그라미는 노드, 긴 알약은 여러 제품이 함께 쓰는 노드, 점선은 더할 자리
+.vc-st {
+  box-sizing: border-box;
+  display: inline-block;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 3.5px solid var(--vc-ink);
+  border-radius: 8px;
+  background-color: var(--vc-bg);
+}
+.vc-st--shared {
+  height: 32px;
+}
+.vc-st--add {
+  border: 2px dashed var(--vc-ink-2);
+}
+
+// 분야 그림이 든 역 — 솔루션 줄 (_includes/theme/solution-mark.html)
+.vc-mark {
+  flex: none;
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+.vc-mark__ring {
+  fill: var(--vc-bg);
+  stroke: var(--vc-ink);
+  stroke-width: 3.2;
+}
+.vc-mark__glyph {
+  fill: none;
+  stroke: var(--vc-ink);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.vc-mark__dot {
+  fill: var(--vc-ink);
+}
+
+.vc-arrow {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.25s var(--vc-ease);
+}
+
+// ── 노선도 (SVG) ────────────────────────────────────────────────
+.linemap {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--vc-font);
+}
+.lm-line {
+  fill: none;
+  stroke-width: 12;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: opacity 0.25s ease-out;
+}
+@each $key in tsloom, deepvi, vurtx, vialoom {
+  .lm-line--#{$key} {
+    stroke: var(--line-#{$key});
+  }
+  // 이름표에 올리거나 초점을 주면 그 노선만 남긴다
+  .linemap:has(.lm-bullet--#{$key}:is(:hover, :focus-visible)) .lm-line:not(.lm-line--#{$key}) {
+    opacity: 0.16;
+  }
+}
+.lm-ext {
+  fill: none;
+  stroke: var(--vc-ink-2);
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-dasharray: 0.1 12;
+}
+.lm-hub,
+.lm-st {
+  fill: var(--vc-bg);
+  stroke: var(--vc-ink);
+  stroke-width: 4;
+}
+.lm-st--add {
+  stroke: var(--vc-ink-2);
+  stroke-width: 2.5;
+  stroke-dasharray: 3 4;
+}
+.lm-plus {
+  fill: none;
+  stroke: var(--vc-ink-2);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.lm-label,
+.lm-kind {
+  paint-order: stroke;
+  stroke: var(--vc-bg);
+  stroke-linejoin: round;
+}
+.lm-label {
+  fill: var(--vc-ink);
+  stroke-width: 5px;
+  font-size: 17px;
+  font-weight: 650;
+}
+.lm-label--hub {
+  font-size: 21px;
+  font-weight: 800;
+}
+.lm-kind {
+  fill: var(--vc-ink-2);
+  stroke-width: 4px;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+.lm-note {
+  fill: var(--vc-ink-2);
+  font-size: 16px;
+  font-weight: 600;
+}
+.lm-bullet {
+  cursor: pointer;
+  rect {
+    fill: var(--line);
+  }
+  text {
+    fill: var(--on-line);
+    font-size: 17px;
+    font-weight: 750;
+  }
+  &:focus-visible {
+    outline: 3px solid var(--vc-link);
+    outline-offset: 4px;
+  }
+}
+.lm-run {
+  display: none;
+}
+@each $key in tsloom, deepvi, vurtx, vialoom {
+  .lm-run--#{$key} {
+    fill: var(--on-#{$key});
+  }
+}
+
+.linemap--tall {
+  .lm-line {
+    stroke-width: 10;
+  }
+  .lm-ext {
+    stroke-width: 4;
+    stroke-dasharray: 0.1 10;
+  }
+  .lm-label {
+    font-size: 16px;
+    stroke-width: 4px;
+  }
+  .lm-label--hub {
+    font-size: 19px;
+  }
+  // 역 이름이 긴 언어는 화면 끝에 닿지 않게 한 단계 작게
+  html:lang(de) & .lm-label--hub {
+    font-size: 17px;
+  }
+  .lm-kind {
+    font-size: 13px;
+  }
+  .lm-bullet text {
+    font-size: 15px;
+  }
+}
+
+// 움직임 — 표시 점이 노선마다 하나씩, 이름표에서 나와 역마다 잠깐 섰다가 다음 역으로 간다.
+// 선과 역은 처음부터 다 그려져 있고, 움직임을 줄이도록 설정한 기기에서는 점을 보이지 않는다.
+// --s1 · --s2 · --s3 는 그 노선에서 서는 역까지의 거리(선의 시작점부터, SVG 단위).
+@media (prefers-reduced-motion: no-preference) {
+  @supports (offset-path: path("M0 0H1")) {
+    .lm-run {
+      display: block;
+      offset-rotate: 0deg;
+      animation: lm-travel 12s cubic-bezier(0.45, 0, 0.25, 1) infinite both;
+    }
+    .linemap--wide {
+      .lm-run {
+        --s1: 240px;
+        --s2: 440px;
+        --s3: 640px;
+      }
+      .lm-run--tsloom {
+        offset-path: path("M120 96H1010");
+        animation-duration: 10s;
+      }
+      .lm-run--deepvi {
+        offset-path: path("M120 144H852L948 240H2200");
+        animation-duration: 16s;
+        animation-delay: -5s;
+      }
+      .lm-run--vialoom {
+        offset-path: path("M120 192H840L1080 432V630");
+        animation-duration: 13s;
+        animation-delay: -9s;
+      }
+      .lm-run--vurtx {
+        --s1: 132px;
+        --s2: 234px;
+        --s3: 490px;
+        offset-path: path("M846 540H2200");
+        animation-duration: 11s;
+        animation-delay: -2s;
+      }
+    }
+    .linemap--tall {
+      .lm-run--tsloom {
+        --s1: 266px;
+        --s2: 330px;
+        --s3: 394px;
+        offset-path: path("M112 30H186L206 50V372L246 412H296");
+        animation-duration: 10s;
+      }
+      .lm-run--deepvi {
+        --s1: 182px;
+        --s2: 246px;
+        --s3: 310px;
+        offset-path: path("M112 86H158L178 106V450L218 490H900");
+        animation-duration: 13s;
+        animation-delay: -4s;
+      }
+      .lm-run--vialoom {
+        --s1: 98px;
+        --s2: 162px;
+        --s3: 226px;
+        offset-path: path("M112 142H130L150 162V556L222 628V728");
+        animation-duration: 12s;
+        animation-delay: -8s;
+      }
+      .lm-run--vurtx {
+        --s1: 32px;
+        --s2: 110px;
+        --s3: 202px;
+        offset-path: path("M112 660H900");
+        animation-duration: 10s;
+        animation-delay: -1.5s;
+      }
+    }
+  }
+}
+@keyframes lm-travel {
+  0% {
+    offset-distance: 0px;
+  }
+  13%,
+  18% {
+    offset-distance: var(--s1);
+  }
+  29%,
+  34% {
+    offset-distance: var(--s2);
+  }
+  45%,
+  51% {
+    offset-distance: var(--s3);
+  }
+  100% {
+    offset-distance: 100%;
+  }
+}

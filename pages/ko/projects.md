@@ -5,12 +5,12 @@ collection: "projects"
 title: Projects
 description: "A selection of our work and projects."
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
   heading: "솔루션"
-  sub_heading: "수십 년의 산업 전문성을 바탕으로 최첨단 솔루션을 제공합니다."
+  sub_heading: "현장에서 발생하는 문제의 해결 방안을 제공합니다."
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

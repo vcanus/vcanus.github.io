@@ -5,12 +5,12 @@ collection: "projects"
 title: 解决方案
 description: "我们的部分工作与项目。"
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
   heading: "解决方案"
-  sub_heading: "依托数十年的工业经验，我们提供前沿的解决方案。"
+  sub_heading: "为现场出现的问题提供解决方案。"
   text_color: "#FFFFFF"
   background_color: false
   background_gradient: true
@@ -33,7 +33,7 @@ hero:
 grid:
   collection: "projects"
   sort_by: "weight" # "date", "weight"
-  columns: 3
+  columns: 2
   prevent_click: false
 
 intro:

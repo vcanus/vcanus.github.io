@@ -1,4 +1,5 @@
 ---
+published: false
 lang: es
 title: "RoboScan250"
 description: "Sistema de automatización de medición 3D de forma y deformación basado en un robot móvil"

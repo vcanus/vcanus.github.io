@@ -2,52 +2,20 @@
 layout: default
 body_classes: page-projects
 ---
+{%- comment -%} 솔루션 상세 — 머리는 분야 그림 · 담당 제품 · 대표 그림, 본문은 공통 틀(_sass/theme/_page.scss) {%- endcomment -%}
+{%- assign head_title = page.hero.heading | default: page.title -%}
+{%- assign head_lead = page.hero.sub_heading | default: page.description %}
+{% include theme/page-head.html
+  title=head_title
+  lead=head_lead
+  up_name="Solutions"
+  up_url="/projects/"
+  solution=page.slug
+  image=page.image
+%}
 
-{% if page.hero.enabled %}
-  {% include framework/hero.html 
-    heading=page.hero.heading
-    sub_heading=page.hero.sub_heading
-    text_color=page.hero.text_color
-    background_image=page.hero.background_image
-    background_image_blend_mode=page.hero.background_image_blend_mode
-    background_color=page.hero.background_color
-    background_gradient=page.hero.background_gradient
-    fullscreen_mobile=page.hero.fullscreen_mobile
-    fullscreen_desktop=page.hero.fullscreen_desktop
-    height=page.hero.height
-    buttons=page.hero.buttons
-  %}
-{% else %}
-  <div class="section">
-    <div class="container">
-    {% include framework/title.html
-      fa_icon=page.fa_icon
-      icon=page.icon
-      title=page.title
-      description=page.description
-      image=page.image
-    %}
-    </div>
-  </div>
-{% endif %}
-
-<div class="section strip-border-top">
-  <div class="container">
-    <div class="row justify-content-center">
-
-      <div class="col-12 col-lg-10">
-        {% if site.enable_breadcrumbs_projects %}
-          {% include framework/breadcrumbs.html %}
-        {% endif %}
-        <div class="content">{{ content }}</div>
-      </div>
-
-      {% if site.enable_sidebar_projects %}
-        <div class="col-12 col-lg-3 offset-lg-1">
-          {% include framework/sidebar.html collection="projects" %}
-        </div>
-      {% endif %}
-
-    </div>
+<div class="page-body">
+  <div class="home-wrap">
+    {% include theme/prose.html body=content %}
   </div>
 </div>

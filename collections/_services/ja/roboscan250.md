@@ -1,4 +1,5 @@
 ---
+published: false
 lang: ja
 title: "RoboScan250"
 description: "移動ロボットによる3D形状・変形計測の自動化システム"

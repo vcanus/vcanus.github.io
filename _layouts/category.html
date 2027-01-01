@@ -2,39 +2,19 @@
 layout: default
 body_classes: page-category
 ---
+{%- comment -%} 블로그 분류 하나 — 블로그 목록과 같은 머리 · 글 줄. 분류 이름은 i18n.yml 의 categories {%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- capture nav %}{% include theme/blog-cats.html active=page.title %}{% endcapture -%}
+{%- assign cat_title = T.categories[page.title] | default: page.title %}
+{% include theme/page-head.html title=cat_title lead=page.description up_name="Blog" up_url="/blog/" nav=nav bare=true %}
 
-<div class="section">
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-12">
-        {% include framework/title.html
-          title=page.title
-          description=page.description
-          image=page.image
-          badge="category"
-        %}
-      </div>
-    </div>
-  </div>
-</div>
-
-
-<div class="section strip-base">
-  <div class="container">
-    {% assign category = page.title %}
-    {% for post in site.categories[category] %}
-      <div class="row">
-        <div class="col-12 col-md-8 mb-3 mb-lg-6">
-          {% include theme/cards/card-posts.html 
-            title=post.title
-            date=post.date
-            description=post.description 
-            thumbnail=post.thumbnail 
-            url=post.url 
-            style="row"
-          %}
-        </div>
-      </div>
-    {% endfor %}
+<div class="list-body">
+  <div class="home-wrap">
+    {%- assign cat_posts = site.categories[page.title] -%}
+    {%- if cat_posts and cat_posts.size > 0 %}
+    {% include theme/post-rows.html posts=cat_posts %}
+    {%- else %}
+    <p class="list-empty"><a class="vc-more" href="{{ '/blog/' | relative_url }}">{{ T.blog.all | default: "All" }}</a></p>
+    {%- endif %}
   </div>
 </div>

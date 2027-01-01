@@ -3,109 +3,21 @@ layout: default
 body_classes: page-blog
 title: Blog
 description: "The latest news and opinions"
-header_transparent: true
-
-hero:
-  enabled: true
-  heading: "Blog"
-  sub_heading: "Latest news & articles"
-  text_color: "#FFFFFF"
-  background_color: ""
-  background_gradient: true
-  background_image: false
-  background_image_blend_mode: overlay # "overlay", "multiply", "screen"
-  fullscreen_mobile: false
-  fullscreen_desktop: false
-  height: "330px"
-  buttons:
-    enabled: false
-    list:
-      - text: "Contact Us"
-        url: "/contact"
-        external: false
-        fa_icon: false
-        size: large
-        outline: true
-        style: "light"
+header_transparent: false
 ---
+{%- comment -%}
+  블로그 목록 — 사진 없이 날짜 · 제목 · 분류 줄. 화면 문구(제목 · 설명 · 분류 이름)는 _data/i18n.yml 의
+  menu.Blog · blog · categories. 글 줄은 theme/post-rows.html, 모습은 _sass/theme/_lists.scss.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- capture nav %}{% include theme/blog-cats.html %}{% endcapture -%}
+{%- assign blog_title = T.menu["Blog"] | default: "Blog" -%}
+{%- assign blog_lead = T.blog.lead | default: site.data.i18n.en.blog.lead %}
+{% include theme/page-head.html title=blog_title lead=blog_lead nav=nav bare=true %}
 
-{% if page.hero.enabled %}
-  {% include framework/hero.html 
-    heading=page.hero.heading
-    sub_heading=page.hero.sub_heading
-    background_image=page.hero.background_image
-    background_image_blend_mode=page.hero.background_image_blend_mode
-    background_color=page.hero.background_color
-    background_gradient=page.hero.background_gradient
-    text_color=page.hero.text_color
-    fullscreen_mobile=page.hero.fullscreen_mobile
-    fullscreen_desktop=page.hero.fullscreen_desktop
-    height=page.hero.height
-    buttons=page.hero.buttons
-  %}
-{% else %}
-  <div class="section">
-    <div class="container">
-    {% include framework/title.html
-      fa_icon=page.fa_icon
-      icon=page.icon
-      title=page.title
-      description=page.description
-      image=page.image
-    %}
-    </div>
-  </div>
-{% endif %}
-
-{% assign post_pages = site.posts  %}
-
-<div class="section strip-base">
-  <div class="container">
-
-    <div class="row">
-      <div class="col-12 col-lg-8">
-        <div class="row">
-          {% for post in paginator.posts %}
-            <div class="col-12 mb-3 mb-md-9">
-              {% include theme/cards/card-posts.html
-                style="row"
-                date=post.date
-                title=post.title
-                description=post.description 
-                thumbnail=post.thumbnail 
-                url=post.url
-                categories=post.categories
-                show_read_more=false
-              %}
-            </div>
-          {% endfor %}
-        </div>
-      </div>
-
-      <div class="col-12 col-lg-3">
-        <div class="sidebar">
-          <h5>Categories</h5>
-          <ul>
-            {% for category in site.categories %}
-              {% capture category_name %}
-                {{ category | first }}
-              {% endcapture %}
-              <li>
-                <a href="/category/{{ category_name | slugify }}">{{ category_name | camelcase }}</a>
-                <span>
-                  ({{ category[1].size }})</span>
-              </li>
-            {% endfor %}
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="row justify-content-center">
-      <div class="col-auto">
-        {% include framework/paginator.html %}
-      </div>
-    </div>
-
+<div class="list-body">
+  <div class="home-wrap">
+    {% include theme/post-rows.html posts=paginator.posts %}
+    {% include theme/pager.html %}
   </div>
 </div>

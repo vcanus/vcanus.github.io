@@ -173,7 +173,9 @@ Where the deciding sits is what sets the latency — **the data round trip is ab
 
 ---
 
-## Proven on public benchmarks
+## Results you can verify yourself
+
+These results come from public evaluation datasets. Anomaly detection exceeds the best reported challenge result. Field data belongs to the customer; we do not retain it, so those results are not published.
 
 | Dataset | Result |
 |---|---|

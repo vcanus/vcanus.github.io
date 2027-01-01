@@ -1,0 +1,31 @@
+{%- comment -%}
+  문의 폼 (Formspree). 문구는 _data/i18n.yml 의 form — 언어별. 접수 뒤에는 같은 언어의 /contact/success 로 간다.
+  입력 이름(name · _replyto · company · message · _subject · _next · _gotcha)은 Formspree 가 받는 값이므로 바꾸지 않는다.
+  모습은 _sass/theme/_contact.scss 의 .vc-form.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- if site.active_lang != site.default_lang -%}{%- assign lang_prefix = "/" | append: site.active_lang -%}{%- else -%}{%- assign lang_prefix = "" -%}{%- endif -%}
+<form class="vc-form" id="fs-frm" name="simple-contact-form" accept-charset="utf-8" action="{{ site.contact_form.formspree_endpoint }}" method="post">
+  <div class="vc-form__row">
+    <div class="vc-field">
+      <label for="full-name">{{ T.form.name }}</label>
+      <input type="text" name="name" id="full-name" placeholder="{{ T.form.name_placeholder }}" autocomplete="name" required>
+    </div>
+    <div class="vc-field">
+      <label for="email-address">{{ T.form.email }}</label>
+      <input type="email" name="_replyto" id="email-address" placeholder="example@domain.com" autocomplete="email" required>
+    </div>
+  </div>
+  <div class="vc-field">
+    <label for="company">{{ T.form.company }}</label>
+    <input type="text" name="company" id="company" placeholder="{{ T.form.company_placeholder }}" autocomplete="organization">
+  </div>
+  <div class="vc-field">
+    <label for="message">{{ T.form.message }}</label>
+    <textarea rows="7" name="message" id="message" placeholder="{{ T.form.message_placeholder }}" required></textarea>
+  </div>
+  <input type="hidden" name="_subject" id="email-subject" value="{{ T.form.subject }}">
+  <input type="hidden" name="_next" value="{{ site.url }}{{ lang_prefix }}/contact/success">
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+  <button class="vc-btn vc-btn--flame" type="submit">{{ T.form.submit }}</button>
+</form>
