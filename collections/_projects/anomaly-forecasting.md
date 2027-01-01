@@ -34,8 +34,7 @@ Existing tools are built around thresholds and rules, so applying a new method m
 
 Root-cause analysis produces contribution figures, but what a variable physically is and which equipment it belongs to is interpreted by the engineer. That interpretation is scattered across documents and does not reach a successor.
 
-![Ingest without reduction and the change remains](/assets/images/gen/solutions/tsloom-resolution.svg)
-
+{% include theme/solution-diagram.html name="resolution" %}
 ## How it is applied
 
 ### 1. Ingest without reduction
@@ -70,8 +69,7 @@ We add three things: resolution, algorithms, interpretation. Where a dedicated t
 
 In processes where metrology results arrive hours later, process data estimates the measured value and fills that interval. A decision can be made without waiting for the result.
 
-![While metrology results are pending, process data estimates the value and fills the interval](/assets/images/gen/solutions/tsloom-virtual-metrology.svg)
-
+{% include theme/solution-diagram.html name="virtual-metrology" %}
 ### Responding to model performance degradation
 
 The judgments of a model in operation are evaluated continuously, compared against new candidates, and reverted to a previous version when performance declines. The workflow stays as it is; only the model version changes.

@@ -35,22 +35,19 @@ hero:
 
 검사 결과를 성적서 양식으로 다시 옮겨 적습니다. 옮기는 과정에서 근거는 빠지고 결과만 남습니다.
 
-![영상과 형상이 하나의 판정으로 모입니다](/assets/images/gen/solutions/solution-inspection-merge-ko.svg)
-
+{% include theme/solution-diagram.html name="inspection-merge" %}
 ## 적용 방식
 
 ### 1. 영상으로 판정합니다
 
 카메라 영상에서 결함을 검출하고 분류하며 영역 단위로 분할합니다. 정상품 이미지만으로 감시를 시작할 수 있어 결함 사례를 축적하기 전에도 운용됩니다. 면적 기준 판정, 바코드 · QR 코드 판독, 검사 레시피의 버전 관리를 함께 다룹니다.
 
-![결함 사례 없이 시작합니다 — 정상품으로 범위를 세우고, 벗어나는 것을 찾습니다](/assets/images/gen/solutions/solution-normal-only-ko.svg)
-
+{% include theme/solution-diagram.html name="normal-only" %}
 ### 2. 형상으로 판정합니다
 
 프로파일러로 면을 훑어 설계 형상과의 차이를 산출합니다. 형상 결함과 두께 편차를 동일한 방식으로 다루며, 두께는 공초점 방식으로 접촉 없이 측정합니다. 전체 형상이 필요하면 3D 스캔으로 받습니다.
 
-![설계 형상과의 차이를 그대로 확인합니다](/assets/images/gen/solutions/solution-shape-deviation-ko.svg)
-
+{% include theme/solution-diagram.html name="shape-deviation" %}
 ### 3. 하나의 판정으로 모읍니다
 
 영상 판정 결과와 형상 측정값이 같은 공차 기준에서 판정되고, 적용된 규칙과 그 시점의 값이 함께 기록됩니다. 검사 종류가 늘어도 판정과 기록은 한 곳에 남습니다.

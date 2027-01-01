@@ -35,8 +35,7 @@ hero:
 
 원인 분석은 기여도까지 산출되지만, 해당 변수의 물리적 정체와 소속 설비는 담당자가 해석합니다. 해석한 내용은 문서로 분산되어 후임자에게 이어지지 않습니다.
 
-![줄이지 않고 받으면 그 변화가 남습니다](/assets/images/gen/solutions/tsloom-resolution-ko.svg)
-
+{% include theme/solution-diagram.html name="resolution" %}
 ## 적용 방식
 
 ### 1. 줄이지 않고 받습니다
@@ -71,8 +70,7 @@ hero:
 
 계측 결과가 수 시간 뒤에 산출되는 공정에서, 공정 데이터로 계측값을 추정해 그 구간을 메웁니다. 결과를 기다리지 않고 판단할 수 있습니다.
 
-![계측 결과를 기다리는 사이 공정 데이터로 계측값을 추정해 그 구간을 메웁니다](/assets/images/gen/solutions/tsloom-virtual-metrology-ko.svg)
-
+{% include theme/solution-diagram.html name="virtual-metrology" %}
 ### 모델 성능 열화에 대응합니다
 
 운영 중인 모델의 판정을 지속적으로 평가하고, 새로운 후보와 비교하고, 성능이 저하되면 이전 버전으로 복귀합니다. 워크플로우는 유지한 채 모델 버전만 교체됩니다.
