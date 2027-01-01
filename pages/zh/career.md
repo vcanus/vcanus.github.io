@@ -8,22 +8,6 @@ permalink: "/career/"
 description: "让数据转化为行动 — 诚邀您加入 VCANUS。"
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
-hero:
-  enabled: false
-  heading: "在 VCANUS 工作"
-  sub_heading: "以数据与 AI 共建未来"
-  background_image: false
-  background_image_blend_mode: false
-  full_height_mobile: false
-  buttons:
-    enabled: false
-    list:
-      - text: "立即购买"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "期待与有志于将数据转化为行动的您共事。"

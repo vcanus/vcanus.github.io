@@ -8,22 +8,6 @@ permalink: "/career/"
 description: "데이터가 행동으로 이어지는 곳, VCANUS 에서 함께하실 분을 모십니다."
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
-hero:
-  enabled: false
-  heading: "VCANUS 채용"
-  sub_heading: "데이터 & AI로 미래를 만들어가세요"
-  background_image: false
-  background_image_blend_mode: false
-  full_height_mobile: false
-  buttons:
-    enabled: false
-    list:
-      - text: "Buy Now"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "데이터를 행동으로 옮기는 일에 함께하실 분을 기다리고 있습니다."

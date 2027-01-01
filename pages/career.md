@@ -7,22 +7,6 @@ permalink: "/career/"
 description: "Where data becomes action — we invite you to join VCANUS."
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
-hero:
-  enabled: false
-  heading: "Career at VCANUS"
-  sub_heading: "Build the Future with Data & AI"
-  background_image: false
-  background_image_blend_mode: false
-  full_height_mobile: false
-  buttons:
-    enabled: false
-    list:
-      - text: "Buy Now"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "We look forward to hearing from those who wish to turn data into action with us."

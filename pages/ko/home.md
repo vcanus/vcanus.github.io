@@ -8,7 +8,7 @@ header_transparent: false
 meta_title: "Data Innovator"
 
 hero:
-  heading: "데이터에서 제어까지.<br>AI 를 조립해 확장합니다."
+  heading: "데이터에서 제어까지.<br>기능을 조립해 확장합니다."
   sub_heading: "수집과 분석, 판정에서 장비 제어까지 — 데이터와 분야에 맞는 제품을 제공합니다."
   buttons:
     - text: "문의하기"

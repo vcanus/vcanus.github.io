@@ -8,22 +8,6 @@ permalink: "/career/"
 description: "Wo aus Daten Handeln wird – wir laden Sie ein, Teil von VCANUS zu werden."
 image: "/assets/images/gen/content/content-3-thumbnail.webp"
 
-hero:
-  enabled: false
-  heading: "Karriere bei VCANUS"
-  sub_heading: "Gestalten Sie die Zukunft mit Daten & KI"
-  background_image: false
-  background_image_blend_mode: false
-  full_height_mobile: false
-  buttons:
-    enabled: false
-    list:
-      - text: "Jetzt kaufen"
-        url: "https://www.zerostatic.io/theme/jekyll-advance/"
-        external: true
-        fa_icon: false
-        size: large
-
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "Wir freuen uns auf Ihre Nachricht, wenn Sie mit uns Daten in Handeln überführen möchten."
