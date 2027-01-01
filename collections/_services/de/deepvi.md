@@ -1,7 +1,7 @@
 ---
 lang: de
 title: "DeepVi"
-description: "KI-gestützte Plattform für Bildanalyse"
+description: "Industrielle Vision-Plattform — von der Beurteilung bis zur Interpretation"
 date: 2019-10-03
 weight: 2
 header_transparent: false
@@ -12,8 +12,8 @@ image: "/assets/images/gen/services/deepvi-hero.webp"
 
 hero:
   enabled: true
-  heading: "KI-gestützte Plattform für Bildanalyse"
-  sub_heading: "Von der Bildaufnahme über Modelltraining und Präzisionsprüfung bis zum Deployment<br> – alles auf der DeepVi-Plattform"
+  heading: "DeepVi"
+  sub_heading: "Von der Beurteilung bis zur Interpretation — eine industrielle Vision-Plattform, in der Messung und KI an einem Ort zusammenarbeiten"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,139 +34,141 @@ hero:
         style: "light"
 ---
 
-## KI-gestützte Plattform für Bildanalyse
+**DeepVi** führt von der Bilderfassung mit der Kamera bis zur Beurteilung und ermöglicht es, **sofort in der Fertigung zu beginnen**. Klassifikation, Detektion und Segmentierung bringen **eine bereits vorbereitete Trainingskonfiguration** mit — Daten laden und starten —, und die Maßmessung liegt auf demselben Bildschirm. **Es bleibt nicht bei der Beurteilung** — das Sichtbare als Attribute auszulesen und mit schriftlich festgelegten Bedingungen abzugleichen, geschieht in derselben Plattform. Sechs Stufen, bis hin zur Pflege des Modells, laufen in einem Produkt.
 
-**DeepVi** ist eine **No-Code-End-to-End-Plattform für KI-Bildverarbeitung**, die alles von der **Datenerfassung über Modelltraining, Präzisionsprüfung und Deployment bis zum erneuten Training** auf einer einzigen Plattform abdeckt. Training und Inferenz werden über den **integrierten Workflow** auf einen Blick überwacht und gesteuert; Workflows lassen sich mit dem **VCANUS Workflow-Editor** erweitern und bearbeiten. Neben Deep Learning (Classification · Detection · Segmentation) enthält DeepVi **Align · Inspection (Ausrichtung, Messung und Code-Lesen)** – Funktionen der Präzisionsprüfung, die in der Bildanalyse weit verbreitet sind. **Kein eigenes Entwicklungsteam erforderlich**: Bediener vor Ort führen den gesamten Zyklus aus Annotation, Training, Prüfung, Inferenz und Review selbst durch. DeepVi unterstützt **On-Premise- und Cloud-Betrieb** und bietet eine universelle Pipeline, die **branchenübergreifend sofort einsatzbereit** ist – in Fertigung, Smart Farming, Logistik und Sicherheitstechnik.
+<img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi im Überblick — drei Wege der Bildanalyse, sechs Stufen, Pflege des Modells" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto; border-radius:10px;">
 
-<img src="/assets/images/gen/services/deepvi-overview.svg" alt="Überblick über die End-to-End-Pipeline von DeepVi" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto;">
+## Woran es heute scheitert
 
----
+- **Menschen** — wer die Prüfkriterien am besten kennt, arbeitet in der Fertigung; das Modell wird dennoch extern vergeben.
+- **Daten** — das Training benötigt Fehlerbeispiele. Fehler sind selten, und für ein neues Teil liegen keine vor.
+- **Zeit** — die Genauigkeit lässt nach, wenn sich Anlagen und Teile ändern. Den Zeitpunkt für ein erneutes Training zu erkennen, ist schwierig.
+- **Messung abseits** — Messmittel und KI-Prüfung sind getrennte Systeme; beide werden daher von Hand abgeglichen.
 
-## Was Sie mit DeepVi erreichen
+## Drei Wege, ein Bild zu analysieren
 
-<img src="/assets/images/gen/services/deepvi-capabilities.svg" alt="Die vier Kernwerte von DeepVi" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+Der Unterschied liegt darin, **worauf sich die Beurteilung stützt** — auf ein Referenzbild, ein trainiertes Modell oder ein Vision-Language-Modell. DeepVi verfügt über alle drei, und Sie **wählen und kombinieren sie passend zu Teil und Prozess.**
 
----
+### 1. Referenzbildbasiert — ein einwandfreies Teil ist der Maßstab
 
-## Anwendungsbereiche
+Beurteilt wird gegen ein **Referenzbild eines einwandfreien Teils**. **Messung, Ausrichtung und Anomalieerkennung** gehören hierher.
 
-<img src="/assets/images/gen/services/deepvi-applications.svg" alt="Anwendungsbereiche von DeepVi – 4 Branchen im Vorher-Nachher-Vergleich" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+- **Kamerakalibrierung** — Kalibriertarget aufnehmen, Spezifikation eingeben, Qualitätsprüfung bestehen, Kalibrierung erhalten. Aus Pixeln werden reale Maße. Die Kalibrierung muss die Qualitätsprüfung bestehen, bevor sie verwendet werden kann. Sie wird in Versionen geführt, von denen eine für die Fertigung bestimmt wird
+- **Align** — Lage und Drehung werden anhand von Referenzmarken korrigiert. **Wie weit das Teil abweicht, wird als Zahl ausgegeben**, und jedes Testbild muss den Schwellenwert erfüllen, um zu bestehen. Bereiche, die die Ausrichtung stören, etwa Schrift oder Reflexionen, werden als Ausschlussbereiche markiert
+- **Prüfwerkzeuge** — Messung von Abstand, Winkel, Radius und Template-Bereich, mit OK/NG beurteilt gegen einen Nennwert mit oberem und unterem Grenzwert. Der Nennwert wird aus dem Referenzbild übernommen oder direkt eingegeben
+- **Code-Lesen** — DataMatrix, QR und Barcodes an derselben Stelle
+- **Rezepte** — Messkonfigurationen werden in Versionen geführt. Ein Rezept gilt als verifiziert, sobald es die Vorabvalidierung durchgängig besteht
 
-Dieselbe Pipeline funktioniert branchenübergreifend – **es genügt, Klassennamen und Daten anzupassen**, und DeepVi lässt sich über Fertigung, Smart Farming, Logistik und Sicherheitstechnik hinaus sofort auf Medizin und Gesundheitswesen, optische Sortierung, Embedded Vision, automatische Testsysteme (ATE) und weitere Bereiche ausweiten.
-
----
-
-## Hauptfunktionen
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Storage (Datenverwaltung)
-- **Massen-Upload per Web** zur Registrierung großer Bildbestände
-- **Ordnerbasierte Verwaltung** – Ordner anlegen, verschieben und löschen; mehrere ausgewählte Elemente gemeinsam verschieben
-- **Schnelles Durchsuchen großer Datensätze** dank automatisch erzeugter Vorschaubilder
-- **Speicherbelegung** auf einen Blick
-- **Originaldaten bleiben dauerhaft erhalten** – einfach wiederverwendbar
-- Datensätze referenzieren die Originale – **der Speicherbedarf bleibt konstant**, auch wenn weitere Datensätze hinzukommen
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_storage.webp" alt="DeepVi Storage-Ansicht" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+- **Anomalieerkennung** — **beginnt allein mit Bildern einwandfreier Teile.** Fehlerbeispiele müssen nicht gesammelt werden
+- **Flächenbasierte Beurteilung** — Fläche und Lage der Fehler werden zusammengefasst und als Verhältnis zu einer zulässigen Fläche beurteilt. Derselbe Toleranzgedanke wie bei der Messung
+- **Zusammen mit der Ausrichtung** — ein Workflow richtet zuerst aus und sucht dann nach Anomalien; ein schief liegendes Teil wird daher nach demselben Maßstab beurteilt
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-inspection.jpg" alt="Prüfrezept — jede Messung hat einen Nennwert und eine Toleranz und wird mit OK/NG beurteilt" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-anomaly.jpg" alt="Anomalieerkennung — jedes Teil wird gegen eine zulässige Fläche beurteilt" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+### 2. Trainierte Modelle — mit Ihren eigenen Daten trainiert
 
-### Dataset (Labeling)
-- **Einheitliche Annotationsumgebung** für alle 3 Typen: Classification · Detection · Segmentation
-- Präzise Annotationswerkzeuge für **BBox · Polygon · Mask**
-- **KI-gestützte Segmentierung und Auto Labeling** für kürzere Annotationszeiten
-- **Import/Export in Standardformaten wie COCO** sowie Kategorievorlagen
-- **Veröffentlichte Datensatz-Snapshots** (feste Aufteilung in Train/Val/Test) für reproduzierbares Training
+Beurteilt wird durch **ein Modell, das mit Daten aus Ihrer Fertigung trainiert wurde**. **Klassifikation, Detektion und Segmentierung** gehören hierher.
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_dataset.webp" alt="DeepVi Dataset-Ansicht zur Annotation" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+- **Jetzt beginnen, im Verlauf anpassen** — Klassifikation, Detektion und Segmentierung bringen **eine bereits vorbereitete Trainingskonfiguration mit.** Datensatz wählen, und das Training läuft; Epochen, Batchgröße, Lernrate und Early Stopping werden am Bildschirm angepasst. Die Konfiguration selbst wird **im Workflow umgestellt, ohne Code anzupassen** — Nodes hinzufügen oder austauschen, um sie anders aufzubauen.
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Training · Model (Workflow-Training und Validierung)
-- **Integrierter Workflow** – Trainingsablauf, Knotenstatus und Logs auf einem Bildschirm
-- **Starten · Pausieren · Fortsetzen** pro Knoten sowie Anpassung der Parameter
-- Erweiterung und Bearbeitung von Workflows mit dem **VCANUS Workflow-Editor**
-- **Modellfamilien Fast / Standard**, um weitere Familien erweiterbar
-- **Anomaly Detection** – Training für strukturelle und logische Anomalien
-- **Transfer Learning** und **Early Stopping** mit Loss-Diagramm in Echtzeit
-- Leistungsbewertung mit **Confusion Matrix** und **mAP**; Export als **Checkpoint und ONNX**
-
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-training.jpg" alt="Training — Epochen, Batchgröße, Lernrate und Early Stopping werden am Bildschirm auf einer vorbereiteten Konfiguration angepasst" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-models.jpg" alt="Modellverwaltung — trainierte Modelle sammeln sich in einer Liste mit Version, Datensatz und Status" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_training.webp" alt="DeepVi Training-Workflow-Ansicht" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+- **Klassifikation, Detektion, Segmentierung** — bestimmen, was es ist, finden, wo es ist, die Kontur extrahieren. Modellfamilien passend zur Aufgabe, weitere kommen hinzu
+
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-detection.jpg" alt="Detektion — Ziele werden im Kamerastream gefunden; die Zeiten für Vorverarbeitung, Inferenz und Nachverarbeitung werden aufgezeichnet" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-segmentation.jpg" alt="Segmentierung — Fehlerkonturen werden extrahiert; Konfidenz und Verarbeitungszeit werden aufgezeichnet" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+### 3. Vision-Language-Modelle — abgeglichen mit den Bedingungen, die Sie festgehalten haben
 
-### Align · Inspection (Präzisionsprüfung)
-- **Registrierung von Referenzbildern** und Erstellung des Align-Modells mit einem Klick
-- **Automatische Korrektur von Versatz und Rotation** (Align)
-- **6 Prüfwerkzeuge**: Caliper · Circle · Distance · Angle · Code · Template
-- **Toleranzbasierte OK/NG-Bewertung** mit Golden-Probelauf am Referenzbild
-- **Bewertung in Echtzeit zusammen mit den Deep-Learning-Ergebnissen** im Inferenz-Workflow
+Hier wird nichts trainiert: Ein **Vision-Language-Modell (VLM)** wird aufgerufen, wie es ist. Die Modelle aus Teil 2 werden mit Ihren Daten angelernt; ein Vision-Language-Modell wird **ohne Anlernen verwendet**. Es nimmt das Sichtbare als Beschreibung auf und gleicht es mit **den Bedingungen ab, die Sie festgehalten haben.**
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inspection.webp" alt="DeepVi Align · Inspection-Ansicht" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+- **Als Attribute ausgelesen** — das Vision-Language-Modell liest das Bild und zerlegt es in **den Zustand jedes einzelnen Bereichs**. Bei einer Person: Kopf, Brille, Oberteil, Unterteil, Schuhe, mitgeführte Gegenstände
+- **Es kann in Ihrer Fertigung stehen** — ob es auf Ihren eigenen Servern oder bei einem **externen Dienst** läuft, wird bei der Bereitstellung entschieden. Bleibt es im Haus, verlassen die Aufnahmen das Werk nicht.
+- **Es verlangsamt die Prüfung nicht** — die Interpretation wird getrennt von der Prüfung verarbeitet und blockiert den Prüfablauf nicht.
+- **Abwesenheit als Bedingung** — „eine Person ohne Schutzhelm“ wird **als die Bedingung selbst** geschrieben. Drei Arten: muss vorhanden sein, darf nicht vorhanden sein und wie es aussieht
+- **Änderungsverlauf** — Bedingungen werden gespeichert und nachverfolgt. Wird eine Bedingung geändert, läuft der Abgleich erneut gegen sie
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+<img src="/assets/images/gen/services/deepvi-interpretation.svg" alt="Vision-Language-Analyse — Ziele werden gefunden und verfolgt, ein repräsentatives Einzelbild wird gewählt, als Attribute ausgelesen und dann mit den schriftlich festgelegten Bedingungen abgeglichen" style="display:block; width:100%; height:auto; max-width:980px; margin:1.5rem auto;">
 
-### Inference (Echtzeit-Inferenz)
-- Live-Inferenz aus **Kamerastreams oder Bilddateien**
-- **Workflow-basierte Oberfläche** für die schnelle Konfiguration von Algorithmen (eigene Knoten hinzufügen)
-- Echtzeitanzeige von Erkennungen und Konfidenzwerten sowie **Zeitanalyse für Vorverarbeitung / Inferenz / Nachverarbeitung**
-- Ergebnisse aus Detection, Segmentation und Classification **gemeinsam mit dem OK/NG aus Align · Inspection**
-- **Automatisches Speichern von Ergebnissen, Koordinaten und Zeitstempeln**; **Verlaufsabfrage** mit Filterbedingungen
-- **Ergebnisgesteuerte Aktionen** – Anlagensteuerung, Datenprotokollierung, Alarme und mehr als Workflow-Aktionen auslösen
+> **Arbeitsteilung** — wo ein Referenzbild genügt, wird kein Modell eingesetzt, und einer schriftlichen Beschreibung wird nicht die Arbeit eines Modells übertragen. Bekannte Maße werden durch Messung abgesichert, unbekanntes Erscheinungsbild wird durch Anomalieerkennung abgedeckt, und Bedingungen, die nur in Worten vorliegen, gehen an das Vision-Language-Modell. Statt ein einziges Verfahren alles leisten zu lassen, wird für jede Aufgabe **das passende Verfahren gewählt**.
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inference.webp" alt="DeepVi Inference-Ansicht" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+## Sechs Stufen, die sich zu einem Kreislauf schließen
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+| Stufe | Was sie leistet |
+|---|---|
+| Speicher | Massen-Upload und Ordnerverwaltung im Web. Datensätze referenzieren die Originale; weitere Datensätze erhöhen den Speicherbedarf daher nicht |
+| Datensatz | Labeling für Klassifikation, Detektion und Segmentierung in einem Werkzeug. KI-gestützte Segmentierung und automatisches Labeling, Standardformate für Import und Export |
+| Training | Ausführen, Pausieren und Fortsetzen je Node, Parameter anpassen. Loss-Kurven und Bewertungskennzahlen auf einem Bildschirm |
+| Align · Prüfung | Die Messkonfiguration aus Teil 1 oben |
+| Inferenz | Beurteilt wird aus einem Kamerastream oder aus Dateien. Ergebnis, Koordinaten, Zeitstempel und Verarbeitungszeit werden aufgezeichnet und sind durchsuchbar |
+| Review | Ergebnisse werden geprüft und neu gelabelt. Freigaben, Ablehnungen mit Begründung und Verwerfungen gehen alle in den Verlauf ein |
 
-### Review (Modellverbesserung)
-- Aufbau von Trainingsdaten durch **Review von Fehlalarmen, erneute Annotation und Kommentare**
-- **Verwaltung des Review-Status** – Freigeben, Ablehnen (mit Begründungscodes) oder Verwerfen, mit Verlauf pro Element
-- **Vergleichen und Bearbeiten** geprüfter Labels gegenüber den ursprünglichen Vorhersagen
-- Geprüfte Daten fließen **in den Datensatz zurück → erneutes Training**
-- Nach der Leistungsbewertung wird **das Produktionsmodell durch ein verifiziertes Modell ersetzt**
+- Im Review korrigierte Daten fließen in den Datensatz zurück und werden für den nächsten Trainingslauf verwendet — **ein Kreislauf, in dem eine Fehlbeurteilung zu besseren Trainingsdaten wird**
+- Die Beurteilung (OK/NG, Klasse, Koordinaten, Anomaliewert) steuert als Bedingung im Workflow **Anlagensteuerung, Datenprotokollierung und Alarme**
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_review.webp" alt="DeepVi Review-Ansicht" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-labeling.jpg" alt="Datensatz — Labeling für Klassifikation, Detektion und Segmentierung in einem Werkzeug, bis zu den Punkten, die eine Kontur bilden" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-review.jpg" alt="Review — Ergebnisse werden geprüft und freigegeben oder abgelehnt; was Sie korrigieren, wird zu den nächsten Trainingsdaten" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
----
+## Das Modell hält seine Genauigkeit selbst aufrecht
 
-## DeepVi in einem Satz
+- **Bewertung** — das Modell in der Produktion wird fortlaufend gegen geprüfte Ergebnisse bewertet. Recall und Precision werden **je Klasse** ausgewiesen; so wird auch sichtbar, wenn der Gesamtwert gut aussieht, aber ein Fehlertyp übersehen wird.
+- **Automatisches erneutes Training** — startet von selbst, sobald ein Abschnitt unterhalb des festgelegten Schwellenwerts anhält
+- **Kandidatenvergleich** — das Ergebnis geht nicht unmittelbar in die Produktion; es wird zum Kandidaten. Er wird **auf denselben Bildern mit dem aktuellen Modell verglichen** und nur übernommen, wenn er besser ist
+- **Rollback-Überwachung** — auch nach der Übernahme wird überwacht. Sinkt die Genauigkeit, wird auf das vorherige Modell zurückgesetzt.
+- **Verlauf** — jeder Wechsel wird mit Zeitpunkt, Auslöser, Ergebnis und Begründung aufgezeichnet
+- **Manuelle Steuerung** — automatische Übernahme und automatisches erneutes Training lassen sich jeweils anhalten. Eine Übernahme erst nach einem Freigabeschritt wird ebenfalls unterstützt
 
-> **Ohne Programmierung, alles auf einer Plattform – DeepVi beseitigt jede Hürde bei der Einführung von KI.**
+<img src="/assets/images/gen/services/deepvi-monitoring.jpg" alt="Modellüberwachung — der Recall erholt sich über die Generationen; Übernahmen und erneutes Training bleiben im Verlauf" style="display:block; width:100%; height:auto; max-width:760px; margin:1.5rem auto; border-radius:8px;">
 
-DeepVi deckt die **komplette End-to-End-Pipeline der KI-Bildverarbeitung** auf einer einzigen Plattform ab: Datenerfassung (Storage) → Annotation (Dataset) → Workflow-Training (Training) → Präzisionsprüfung (Align · Inspection) → Echtzeit-Inferenz (Inference) → Modellverbesserung (Review). Dieselbe Pipeline funktioniert branchenübergreifend – **es genügt, Klassennamen und Daten anzupassen**, und sie lässt sich sofort auf Fertigung, Smart Farming, Logistik, Sicherheitstechnik, medizinische Bildgebung und weitere Bereiche übertragen.
+## Bereitstellung und Betrieb
 
-<div style="text-align:center; margin:2.5rem 0 1rem;">
-<p style="margin-bottom:1rem;">Testen Sie DeepVi während der Beta-Phase kostenlos.</p>
-{% include framework/button.html text="DeepVi Beta testen" url="https://www.deepvi.app/?utm_source=vcanus_home&utm_medium=product_bottom" external=true size="large" style="primary" %}
-</div>
+- **Inferenz neben der Maschine, Training in der Zentrale** — in der Fertigung liegt nur das Beurteilen; Training und Modellverwaltung bleiben auf dem Server
+- **On-Premises, Cloud, abgeschottetes Netz** — vollständig im Haus installiert, sodass die Aufnahmen das Werk nicht verlassen
+- **Berechtigungen und Verlauf je Rolle** — Bildschirmberechtigungen nach Rolle getrennt; Freigaben, Ablehnungen und Modellwechsel bleiben als Verlauf erhalten
+- **NPU-Beschleunigung** — eine NPU in einer dedizierten Edge-Box für die Inferenz verarbeitet mit derselben Hardware mehr Kameras. Das für die Interpretation verwendete Vision-Language-Modell wird **auf mehrere NPUs verteilt**, um die Antwort zu beschleunigen.
+- **Anlagenanbindung** — die Beurteilung geht unmittelbar in Anlagensteuerung, Datenprotokollierung und Alarme
+
+## Was sich ändert
+
+| Heute | Mit DeepVi |
+|---|---|
+| KI-Prüfung erfordert jemanden, der mit Modellen umgehen kann | Eine Trainingskonfiguration ist bereits vorbereitet — Daten laden und beginnen |
+| Das Training wartet, bis sich Fehlerbeispiele angesammelt haben | Beginnt allein mit Bildern einwandfreier Teile |
+| Maßprüfung und KI-Prüfung liegen getrennt | Beide werden in einem Workflow beurteilt |
+| Ein Modell lässt nach, und der Rückgang ist schwer zu erkennen | In der Produktion fortlaufend gegen geprüfte Ergebnisse bewertet |
+| Das erneute Training wartet, bis jemand es einplant | Startet automatisch, sobald der Schwellenwert unterschritten wird |
+| Ein Modellwechsel lässt sich schwer rückgängig machen | Auf denselben Bildern verglichen und zurückgesetzt, wenn es schlechter wird |
+| Labeling, Training und Prüfung verteilen sich auf mehrere Werkzeuge | Sechs Stufen laufen in einem Produkt |
+| Die Beurteilung wird von Hand übertragen | Die Beurteilung wird zu Anlagensteuerung, Aufzeichnung und Alarm |
+| In Worten festgehaltene Bedingungen werden per Augenschein geprüft | Als Attribute ausgelesen und automatisch abgeglichen |
+| Aufnahmen verlassen das Gelände | Auf einem Werksserver installiert und im Werk abgeschlossen |
+
+## Anwendungsfelder
+
+- **Halbleiter und Display** — Oberflächenfehler an Chips und Gehäusen, Zustand des Bondings, Maße und Ebenheit von Anschlusspins, Punkt- und Linienfehler sowie Fremdpartikel auf Panels
+- **Elektronikmontage** — Bestückungsprüfung von Leiterplatten, Prüfung von Steckverbinder-Pins, Zustand der Lötstellen
+- **Zerspanung und Metallbearbeitung** — Form- und Lagemessung an bearbeiteten Teilen, Montagekontrolle
+- **Arbeitssicherheit** — Kontrolle der Schutzausrüstung, Einhaltung der Kleidungsvorschriften
+- **Smart Farming und Logistik** — Quantifizierung des Wachstums, Sortierung von Artikeln, Verfolgung, Zählung, Erkennung von Linienüberschreitung und Verweilen
+
+## Arbeitet zusammen mit
+
+- **[TSLoom](/services/tsloom/)** — Anlagensignale und Prozessdaten zusammen mit der visuellen Beurteilung in einem Workflow. Die Grundlage einer Beurteilung bleibt zusammen mit ihrem Prozesskontext erhalten.
+- **[VURT-X](/services/vurtx/)** — erkannte Koordinaten werden bis zur Roboterbewegung weitergeführt.
+
+## Nächste Schritte
+
+Wir empfehlen, mit Bildern zu beginnen, die Sie bereits haben.
+
+- **Cloud-Beta** — hochladen und Labeling, Training und Beurteilung unverändert ausführen
+- **Installation vor Ort** — auch in abgeschotteten Netzen; sprechen Sie uns an
+
+Teilen Sie uns mit, was Sie an welcher Maschine betrachten möchten; wir klären dann zunächst, welcher der drei Ansätze passt.
