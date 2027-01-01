@@ -45,7 +45,7 @@ VCANUS entwickelt Produkte, in denen Erfassung, Vorverarbeitung, Beurteilung und
 Unsere Kompetenzen gliedern sich danach, was das jeweilige Produkt verarbeitet.
 
 ### 1. Zeitreihen – von der Erfassung bis zur Beurteilung
-- **Hochauflösende Erfassung**: Signale von SPS, CNC, Robotern und Messgeräten werden ohne Aggregation unverändert übernommen. Ein einzelner Rechner der PC-Klasse nimmt 700.000 Punkte pro Sekunde oder mehr auf. ([TSLoom](/services/tsloom/))
+- **Hochauflösende Datenerfassung und -verarbeitung**: Signale von SPS, CNC, DAQ-Systemen, Robotern und Messgeräten werden ohne Aggregation unverändert übernommen. Ein einzelner Rechner der PC-Klasse verarbeitet und analysiert 32 Kanäle mit 20 kHz in Echtzeit und nimmt 700.000 Punkte pro Sekunde oder mehr auf. ([TSLoom](/services/tsloom/))
 - **Prognose und Diagnose**: Anomalien werden erkannt, indem ausschließlich der Normalzustand gelernt wird; bei Prozessen mit verzögerter Messung werden die Ergebnisse vorab prognostiziert. Die Grundlage jeder Beurteilung bleibt dokumentiert.
 - **Modellbetrieb**: Die Leistung der eingesetzten Modelle wird fortlaufend bewertet; nur eine Version, die die vergleichende Prüfung bestanden hat, kommt für den Austausch in Betracht.
 
@@ -73,7 +73,7 @@ Unsere Kompetenzen gliedern sich danach, was das jeweilige Produkt verarbeitet.
 - **KI ist optional**: Der Betrieb ist allein mit Regeln möglich; KI kann dort ergänzt werden, wo sie benötigt wird.
 - **Menschen entscheiden, die Grundlage wird dokumentiert**: Die angewandten Kriterien, die Werte zu diesem Zeitpunkt und der Verlauf der Maßnahmen bleiben gemeinsam erhalten.
 - **Wir ergänzen das Bestehende**: Unsere Produkte werden bidirektional mit bereits betriebenen Systemen verbunden und erweitern deren Funktionen.
-- **Bewährte Expertise**: In Fertigung, Robotik und Industrieautomation eingesetzt, mit bis zu 20 % Effizienzsteigerung und einer Prognosegenauigkeit von bis zu 98 % in ausgewählten Anwendungen.
+- **Bewährte Expertise**: Unsere Produkte sind in Fertigung, Robotik und Industrieautomation im Einsatz und in Betrieb.
 
 
 ## Produkte

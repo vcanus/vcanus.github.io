@@ -45,7 +45,7 @@ VCANUS desarrolla productos en los que la adquisición, el preprocesado, la eval
 Nuestras capacidades se organizan según aquello que trata cada producto.
 
 ### 1. Series temporales: de la adquisición a la evaluación
-- **Adquisición de alta resolución**: las señales de PLC, CNC, robots e instrumentos de medición se reciben tal cual, sin agregación. Un solo equipo de clase PC almacena 700.000 puntos por segundo o más. ([TSLoom](/services/tsloom/))
+- **Adquisición y procesamiento de datos de alta resolución**: las señales de PLC, CNC, sistemas DAQ, robots e instrumentos de medición se reciben tal cual, sin agregación. Un solo equipo de clase PC procesa y analiza en tiempo real 32 canales de datos a 20 kHz, y almacena 700.000 puntos por segundo o más. ([TSLoom](/services/tsloom/))
 - **Predicción y diagnóstico**: las anomalías se detectan aprendiendo únicamente el estado normal y, en los procesos en los que la medición se retrasa, el resultado se predice con antelación. El fundamento de cada evaluación queda registrado.
 - **Operación de modelos**: el rendimiento de los modelos en operación se evalúa de forma continua, y solo la versión que ha superado la verificación comparativa pasa a ser candidata a la sustitución.
 
@@ -73,7 +73,7 @@ Nuestras capacidades se organizan según aquello que trata cada producto.
 - **La IA es opcional**: es posible operar únicamente con reglas y añadir IA allí donde se requiera.
 - **Las personas deciden y el fundamento queda registrado**: los criterios aplicados, los valores en ese momento y el historial de actuaciones se conservan conjuntamente.
 - **Complementamos lo existente**: nuestros productos se conectan de forma bidireccional con los sistemas en operación y amplían sus funciones.
-- **Experiencia comprobada**: implantada en manufactura, robótica y automatización industrial, con aumentos de eficiencia de hasta un 20 % y una precisión de predicción de hasta un 98 % en aplicaciones seleccionadas.
+- **Experiencia comprobada**: nuestros productos están implantados y en operación en manufactura, robótica y automatización industrial.
 
 
 ## Productos

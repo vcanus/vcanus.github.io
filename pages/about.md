@@ -44,7 +44,7 @@ VCANUS develops products in which data collection, preprocessing, judgment and e
 Our capabilities are organized by what each product handles.
 
 ### 1. Time Series — From Collection to Judgment
-- **High-resolution collection**: Signals from PLCs, CNCs, robots and measuring instruments are received as they are, without aggregation. A single PC-class machine ingests 700,000 points per second or more. ([TSLoom](/services/tsloom/))
+- **High-resolution data collection and processing**: Signals from PLCs, CNCs, DAQ devices, robots and measuring instruments are received as they are, without aggregation. A single PC-class machine processes and analyzes 32 channels of 20 kHz data in real time, and ingests 700,000 points per second or more. ([TSLoom](/services/tsloom/))
 - **Prediction and diagnosis**: Anomalies are detected by learning the normal state alone, and results are predicted in advance for processes in which measurement is delayed. The basis for each judgment is preserved on record.
 - **Model operation**: The performance of models in operation is evaluated continuously, and only a version that has passed comparative verification becomes a candidate for replacement.
 
@@ -72,7 +72,7 @@ Our capabilities are organized by what each product handles.
 - **AI is optional**: Operation is possible on rules alone, and AI can be added where it is needed.
 - **People decide, and the basis is recorded**: The criteria applied, the values at that moment and the history of actions are preserved together.
 - **We add to the existing framework**: Our products connect bidirectionally with systems already in operation and extend their functions.
-- **Proven expertise**: Deployed in manufacturing, robotics and industrial automation, with efficiency gains of up to 20% and prediction accuracy of up to 98% in select applications.
+- **Proven expertise**: Our products are deployed and in operation in manufacturing, robotics and industrial automation.
 
 
 ## Products
