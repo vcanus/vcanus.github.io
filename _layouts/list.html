@@ -82,7 +82,9 @@ body_classes: page-list
           </span>
           {%- endif %}
         </div>
-        {%- if card.thumbnail %}
+        {%- if P.figures contains card.slug %}
+        {% include theme/solution-figure.html slug=card.slug compact=true class="list-station__fig" %}
+        {%- elsif card.thumbnail %}
         <img class="list-station__figure" src="{{ card.thumbnail | relative_url }}" alt="" loading="lazy">
         {%- endif %}
       </li>

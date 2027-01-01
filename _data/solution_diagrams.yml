@@ -1,0 +1,165 @@
+# 솔루션 본문 속 설명 그림의 글 (_includes/theme/solution-diagram.html)
+#
+# 그림(선 · 역 · 점선)은 부품이 그리고, 글은 여기서 언어별로 받는다. 없는 언어는 영어(en)로 나간다.
+# 쓰는 곳: collections/_projects/**/…md 의 {% include theme/solution-diagram.html name="…" %}
+# title 제목 · sub 한 줄 설명 · note 그림 아래 한 줄 · key 범례 · cols 그림 아래 칸 · rows 줄
+
+resolution:
+  en:
+    title: "Ingest without reduction and the change remains"
+    sub: "Widen the interval or aggregate and the same change never reaches the record"
+    key: ["Raw data, unreduced", "Aggregated before storage", "This change never reaches the record"]
+    note: "The raw waveform is retained, so the same window can be analyzed again later"
+  ko:
+    title: "줄이지 않고 받으면 그 변화가 남습니다"
+    sub: "간격을 늘리거나 집계해 저장하면 같은 변화가 기록에 남지 않습니다"
+    key: ["원 데이터 그대로", "집계해 저장한 값", "이 변화가 기록에 남지 않습니다"]
+    note: "원 파형을 그대로 보관하므로 이후 재분석이 가능합니다"
+
+virtual-metrology:
+  en:
+    title: "While metrology results are pending"
+    sub: "Process data estimates the value and fills the interval"
+    rows:
+      - { label: "Process data", sub: "Arrives continuously" }
+      - { label: "Virtual metrology", sub: "Decisions without waiting" }
+      - { label: "Actual metrology", sub: "Intermittent · results hours later" }
+  ko:
+    title: "계측 결과를 기다리는 사이"
+    sub: "공정 데이터로 계측값을 추정해 그 구간을 메웁니다"
+    rows:
+      - { label: "공정 데이터", sub: "연속적으로 유입됩니다" }
+      - { label: "가상 계측", sub: "기다리지 않고 판단합니다" }
+      - { label: "실제 계측", sub: "간헐적으로 · 수 시간 뒤에 산출됩니다" }
+
+inspection-merge:
+  en:
+    title: "Image and geometry converge into one judgment"
+    sub: "Results no longer live in two separate places"
+    cols:
+      - { title: "By image", lines: ["Detect and classify defects in images", "Code reading · area-based judgment"] }
+      - { title: "By geometry", lines: ["Profiler · 3D scanner · confocal", "Dimension · form deviation · thickness"] }
+      - { title: "One judgment", lines: ["Same tolerance, same criteria", "OK · NG decided together", "Rule and its value recorded"] }
+      - { title: "The basis remains", lines: ["Which rule triggered at which value", "Judgment history and rule registry", "Through to the report"] }
+    note: "No one reassembles the two results — judgment and record stay in one place as inspection types grow"
+  ko:
+    title: "영상과 형상이 하나의 판정으로 모입니다"
+    sub: "결과가 두 곳에 따로 남지 않습니다"
+    cols:
+      - { title: "영상으로", lines: ["카메라 영상에서 결함을 검출 · 분류", "코드 판독 · 면적 기준 판정"] }
+      - { title: "형상으로", lines: ["프로파일러 · 3D 스캐너 · 공초점", "치수 · 형상 편차 · 두께"] }
+      - { title: "하나의 판정", lines: ["같은 공차 · 같은 기준으로", "OK · NG 를 함께 결정", "적용 규칙과 그때의 값을 기록"] }
+      - { title: "근거가 남습니다", lines: ["어떤 규칙이 어떤 값에서 걸렸는지", "판정 이력과 규칙 등록부로", "성적서까지 한 번에"] }
+    note: "두 결과를 사람이 다시 엮지 않습니다 — 검사 종류가 늘어도 판정과 기록은 한 곳입니다"
+
+normal-only:
+  en:
+    title: "Start without defect samples"
+    sub: "Good parts define the range; what falls outside is flagged"
+    cols:
+      - { title: "Good-part images only", lines: ["No defect samples collected"] }
+      - { title: "Normal range", lines: [] }
+      - { title: "Outside the range", lines: ["Raised for judgment"] }
+    note: "Monitoring can begin on a new product or an early production run"
+  ko:
+    title: "결함 사례 없이 시작합니다"
+    sub: "정상품으로 범위를 세우고, 벗어나는 것을 찾습니다"
+    cols:
+      - { title: "정상품 이미지만", lines: ["결함 사례를 모으지 않습니다"] }
+      - { title: "정상 범위", lines: [] }
+      - { title: "범위를 벗어남", lines: ["판정 대상으로 올립니다"] }
+    note: "신제품이나 초기 물량 단계에서도 감시를 시작할 수 있습니다"
+
+shape-deviation:
+  en:
+    title: "See the difference from the design form directly"
+    sub: "Form defects and thickness deviation judged the same way"
+    cols:
+      - { title: "Over tolerance", lines: [] }
+      - { title: "Under tolerance", lines: [] }
+      - { title: "Thin", lines: ["Thickness and layer structure measured without contact"] }
+    key: ["Measured section", "Design form · shaded band is the tolerance"]
+    note: "Where it deviates and by how much remains as the basis of the judgment"
+  ko:
+    title: "설계 형상과의 차이를 그대로 확인합니다"
+    sub: "형상 결함과 두께 편차를 같은 방식으로 판정합니다"
+    cols:
+      - { title: "공차 초과", lines: [] }
+      - { title: "공차 미달", lines: [] }
+      - { title: "얇음", lines: ["접촉 없이 두께와 층 구조를 측정합니다"] }
+    key: ["측정한 단면", "설계 형상 · 음영은 공차 범위"]
+    note: "벗어난 구간이 어디인지, 얼마나 벗어났는지가 판정 근거로 함께 남습니다"
+
+robotics-flow:
+  en:
+    title: "Measure the form, generate the path, carry it out"
+    sub: "Also for parts with no drawing, or a form that differs piece by piece"
+    cols:
+      - { title: "Measure the form", lines: ["3D measuring systems", "Robot-mounted sensors", "Laser scanners"] }
+      - { title: "Build the form", lines: ["From measured points", "into a 3D form", "with deviation from design"] }
+      - { title: "Generate the path", lines: ["Machining · measuring paths", "Multi-axis tool orientation", "Verified on screen first"] }
+      - { title: "Carry it out", lines: ["Directly with a robot tool", "or exported as G-code", "for machining or DED"] }
+    note: "All on one work tree — the four stages share the coordinate system and the tool and sensor libraries"
+  ko:
+    title: "형상을 측정해 경로를 생성하고 수행합니다"
+    sub: "설계 도면이 없거나 개체마다 형상이 다른 대상도 다룹니다"
+    cols:
+      - { title: "형상을 측정합니다", lines: ["3차원 측정기", "로봇에 단 센서", "레이저 스캐너"] }
+      - { title: "형상을 생성합니다", lines: ["측정한 점에서", "3차원 형상으로", "설계와의 차이까지"] }
+      - { title: "경로를 생성합니다", lines: ["가공 · 측정 경로", "공구를 기울이는 다축 자세", "생산 전 화면에서 검증"] }
+      - { title: "수행합니다", lines: ["로봇에 단 툴로 직접", "또는 G코드로 내보내", "가공 · DED 장비가 받음"] }
+    note: "같은 작업 트리에서 이어집니다 — 좌표계와 공구 · 센서 라이브러리를 네 단계가 공유합니다"
+
+measure-to-path:
+  en:
+    title: "From measured points to the path"
+    sub: "The path comes from the form in front of you, drawing or not"
+    cols:
+      - { title: "Measured points", lines: ["Exactly what the sensor returned"] }
+      - { title: "Generated form", lines: ["With a design, deviation too"] }
+      - { title: "Path on the form", lines: ["Machining · measuring paths and poses"] }
+  ko:
+    title: "측정한 점에서 경로까지"
+    sub: "설계 도면이 없거나 개체마다 형상이 달라도 지금 형상에서 생성합니다"
+    cols:
+      - { title: "측정한 점", lines: ["센서가 받은 점을 그대로"] }
+      - { title: "생성한 형상", lines: ["설계가 있으면 차이도 함께"] }
+      - { title: "형상 위의 경로", lines: ["가공 · 측정 경로와 자세"] }
+
+process-types:
+  en:
+    title: "Change the process type and the grouping unit changes"
+    sub: "Judgment and traceability units change, and so does the report"
+    heads: ["Process type", "Grouped by this unit", "Judgment unit"]
+    rows:
+      - { label: "Semiconductor · display", unit: "Lot · wafer · die", sub: "Metrology lags; virtual metrology fills in" }
+      - { label: "Discrete assembly", unit: "Unit · work order", sub: "History is kept for each unit" }
+      - { label: "Batch", unit: "Batch · control plan", sub: "Limit excursions are recorded per batch" }
+      - { label: "Continuous · Roll-to-Roll", unit: "Roll · time segment", sub: "A continuous flow is split into segments" }
+    note: "The same data arrives, but the grouping unit differs — the product must support that unit for a report to come out"
+  ko:
+    title: "공정 형태가 바뀌면 묶이는 단위가 달라집니다"
+    sub: "판정 · 추적 단위와 성적서 형태가 함께 달라집니다"
+    heads: ["공정 형태", "이 단위로 묶입니다", "판정 단위"]
+    rows:
+      - { label: "반도체 · 디스플레이", unit: "로트 · 웨이퍼 · 다이", sub: "계측이 늦게 나와 가상 계측이 필요합니다" }
+      - { label: "이산 조립", unit: "개체 · 작업지시", sub: "개체마다 이력이 개별 관리됩니다" }
+      - { label: "배치", unit: "배치 · 관리 계획", sub: "한계 기준 이탈이 배치 단위로 남습니다" }
+      - { label: "연속 · Roll-to-Roll", unit: "롤 · 시간 구간", sub: "연속된 흐름을 구간으로 분할해 판정합니다" }
+    note: "동일한 데이터를 수신해도 묶는 단위가 상이하므로, 제품이 해당 단위를 지원해야 성적서가 산출됩니다"
+
+late-binding:
+  en:
+    title: "Instruct in bulk, bind the unit later"
+    sub: "Work flows without naming the unit at instruction time"
+    rows:
+      - { label: "At instruction", sub: "Quantity only", pill: "Work order · 5", note: "Which unit it is, not yet decided" }
+      - { label: "After completion", sub: "Per unit", pill: "Same work order", note: "The actual unit is bound, judgment recorded per unit" }
+    note: "Instruction and completion stay connected even where the identifier cannot be fixed up front"
+  ko:
+    title: "지시는 묶음으로, 개체는 나중에"
+    sub: "지시할 때 개체를 특정하지 않아도 공정이 흐릅니다"
+    rows:
+      - { label: "지시할 때", sub: "수량만", pill: "작업지시 · 5", note: "어느 개체인지는 아직 정해지지 않습니다" }
+      - { label: "완료한 뒤", sub: "개체마다", pill: "같은 작업지시", note: "실제 개체가 결속되고 판정 결과가 개체마다 남습니다" }
+    note: "현장에서 식별자를 먼저 확정하기 어려운 공정에서도 지시와 실적이 끊기지 않습니다"

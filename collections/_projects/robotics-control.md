@@ -4,8 +4,6 @@ description: "Measure the form, generate the path, carry it out — for parts wi
 date: 2026-12-31
 weight: 3
 header_transparent: false
-thumbnail: "/assets/images/gen/solutions/thumb-robotics-control.svg"
-image: "/assets/images/gen/solutions/hero-robotics-control.svg"
 client: ""
 
 hero:
@@ -15,7 +13,7 @@ hero:
   text_color: "#ffffff"
   background_color: ""
   background_gradient: false
-  background_image: "/assets/images/gen/solutions/hero-robotics-control.svg"
+  background_image: false
   background_image_blend_mode: false
   fullscreen_mobile: false
   fullscreen_desktop: false
@@ -36,8 +34,7 @@ Whether a path can actually be carried out is discovered in front of the equipme
 
 The pose a robot reports and its actual pose differ. That difference pushes the whole measurement in the same direction.
 
-![Measure the form, generate the path, carry it out — four stages](/assets/images/gen/solutions/solution-robotics-flow.svg)
-
+{% include theme/solution-diagram.html name="robotics-flow" %}
 ## How it is applied
 
 ### 1. Measure the form
@@ -56,8 +53,7 @@ Machining paths and measuring paths are generated on that form. Multi-axis orien
 
 A tool on the robot carries it out directly, or the path is exported as G-code. A cutting machine and a DED machine receive it in the same form, so it passes straight through.
 
-![From measured points to the path](/assets/images/gen/solutions/solution-measure-to-path.svg)
-
+{% include theme/solution-diagram.html name="measure-to-path" %}
 ## Going further
 
 ### Group equipment into a cell

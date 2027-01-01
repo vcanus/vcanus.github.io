@@ -39,3 +39,6 @@ solutions:
   inspection-assessment: [deepvi, vialoom, tsloom]
   robotics-control: [vialoom, vurtx]
   process-types: [tsloom, deepvi, vialoom]
+
+# 대표 그림이 있는 솔루션 (_includes/theme/solution-figure.html) — 상세 머리와 목록이 이 그림을 쓴다
+figures: [anomaly-forecasting, inspection-assessment, robotics-control, process-types]

@@ -1,0 +1,86 @@
+{%- comment -%}
+  솔루션 대표 그림 — 그 분야의 장면을 노선도와 같은 선 · 역 · 점선으로 그린다. 판 없이 종이 위에 바로.
+    {% include theme/solution-figure.html slug=page.slug %}               상세 머리 (넓은 그림, 좁은 화면에서는 가운데만)
+    {% include theme/solution-figure.html slug=card.slug compact=true %}  목록 (가운데만)
+  slug 는 collections/_projects 의 파일 이름. 그림이 있는 분야는 _data/lines.yml 의 figures.
+  약속: 굵은 색 선 = 담당 제품의 노선(sf-c1 TSLoom · sf-c2 DeepVi · sf-c3 VURT-X · sf-c4 ViaLoom),
+        흰 역 = 일이 일어나는 자리, 점선 = 앞으로 이어질 자리. 글자는 넣지 않는다(여섯 언어가 함께 쓴다).
+  그림판은 1600×420. 넓은 그림은 왼쪽 끝이 글줄의 기준선에 오도록 72 부터 보인다.
+  sf_crop 은 목록과 좁은 화면에서 보일 가운데 구간(viewBox).
+  색 · 굵기는 _sass/theme/_solution-figure.scss. 장식이라 읽기 도구에는 숨긴다.
+{%- endcomment -%}
+{%- case include.slug -%}
+  {%- when "anomaly-forecasting" -%}{%- assign sf_crop = "330 0 900 420" -%}
+  {%- when "inspection-assessment" -%}{%- assign sf_crop = "50 0 900 420" -%}
+  {%- when "robotics-control" -%}{%- assign sf_crop = "420 0 900 420" -%}
+  {%- when "process-types" -%}{%- assign sf_crop = "60 0 900 420" -%}
+  {%- else -%}{%- assign sf_crop = "350 0 900 420" -%}
+{%- endcase %}
+<span class="sol-fig{% if include.compact %} sol-fig--compact{% endif %}{% if include.class %} {{ include.class }}{% endif %}" aria-hidden="true">
+  <svg class="sol-fig__defs" width="0" height="0" focusable="false">
+  <symbol id="solfig-{{ include.slug }}" viewBox="0 0 1600 420">
+  {%- case include.slug %}
+  {%- when "anomaly-forecasting" %}
+    {%- comment %} 신호 셋 중 하나가 튄 자리에 역, 지금(세로 점선) 뒤로는 예측의 점선과 넓어지는 띠 {% endcomment %}
+    <path class="sf-soft" d="M80 104L90 106L100 108L110 109L120 110L130 110L140 110L150 109L160 108L170 107L180 105L190 103L200 100L210 98L220 95L230 93L240 90L250 88L260 86L270 84L280 83L290 82L300 82L310 82L320 83L330 84L340 85L350 87L360 89L370 92L380 94L390 97L400 99L410 102L420 104L430 106L440 108L450 109L460 110L470 110L480 110L490 109L500 108L510 107L520 105L530 103L540 100L550 98L560 95L570 93L580 90L590 88L600 86L610 84L620 83L630 82L640 82L650 82L660 83L670 84L680 85L690 87L700 89L710 92L720 94L730 97L740 99L750 102L760 104L770 106L780 108L790 109L800 110L810 110L820 110L830 109L840 108L850 107L860 105L870 103L880 100L890 98L900 95L910 93L920 90L930 88L940 86L950 84L960 83L970 82L980 82L990 82L1000 83L1010 84L1020 85L1030 87L1040 89L1050 92L1060 94L1070 97L1080 99"/>
+    <path class="sf-soft" d="M80 303L90 302L100 300L110 298L120 296L130 294L140 291L150 289L160 287L170 285L180 283L190 281L200 280L210 279L220 278L230 278L240 278L250 279L260 279L270 281L280 282L290 284L300 286L310 288L320 290L330 293L340 295L350 297L360 299L370 301L380 303L390 304L400 305L410 306L420 306L430 306L440 305L450 305L460 303L470 302L480 300L490 298L500 296L510 294L520 291L530 289L540 287L550 285L560 283L570 281L580 280L590 279L600 278L610 278L620 278L630 279L640 279L650 281L660 282L670 284L680 286L690 288L700 290L710 293L720 295L730 297L740 299L750 301L760 303L770 304L780 305L790 306L800 306L810 306L820 305L830 305L840 303L850 302L860 300L870 298L880 296L890 294L900 291L910 289L920 287L930 285L940 283L950 281L960 280L970 279L980 278L990 278L1000 278L1010 279L1020 279L1030 281L1040 282L1050 284L1060 286L1070 288L1080 290"/>
+    <path class="sf-band sf-c1" d="M1080 196L1520 118V262Z"/>
+    <path class="sf-line sf-c1" d="M80 196L90 199L100 203L110 206L120 209L130 211L140 213L150 215L160 216L170 216L180 216L190 215L200 213L210 211L220 209L230 206L240 203L250 199L260 196L270 193L280 189L290 186L300 183L310 181L320 179L330 177L340 176L350 176L360 176L370 177L380 179L390 181L400 183L410 186L420 189L430 193L440 196L450 199L460 203L470 206L480 209L490 211L500 213L510 215L520 216L530 216L540 216L550 215L560 204L562 194L564 185L566 175L568 166L570 156L572 146L574 137L576 127L578 117L580 107L582 98L584 88L586 96L588 105L590 114L592 122L594 131L596 140L598 148L600 157L602 165L604 174L606 182L608 191L610 199L612 199L622 195L632 192L642 189L652 185L662 183L672 180L682 178L692 177L702 176L712 176L722 176L732 177L742 179L752 181L762 184L772 187L782 190L792 193L802 197L812 200L822 203L832 207L842 209L852 212L862 214L872 215L882 216L892 216L902 216L912 215L922 213L932 211L942 208L952 205L962 202L972 199L982 195L992 192L1002 189L1012 185L1022 183L1032 180L1042 178L1052 177L1062 176L1072 176"/>
+    <path class="sf-line sf-c1 sf-next" d="M1110 194L1520 186"/>
+    <path class="sf-rule sf-dots" d="M1080 40V372"/>
+    <path class="sf-track" d="M80 372H1080"/>
+    <path class="sf-track sf-next2" d="M1106 372H1520"/>
+    <circle class="sf-st" cx="200" cy="372" r="13"/>
+    <circle class="sf-st" cx="392" cy="372" r="13"/>
+    <rect class="sf-st sf-st--on sf-c1" x="566" y="352" width="36" height="40" rx="18"/>
+    <circle class="sf-st" cx="776" cy="372" r="13"/>
+    <circle class="sf-st" cx="968" cy="372" r="13"/>
+    <path class="sf-rule" d="M584 104V352"/>
+    <circle class="sf-st" cx="584" cy="76" r="17"/>
+  {%- when "inspection-assessment" %}
+    {%- comment %} 영상의 검출(위)과 형상의 편차(아래)가 한 역에서 만나 판정, 그 뒤는 기록 {% endcomment %}
+    <rect class="sf-box" x="80" y="36" width="300" height="156" rx="18"/>
+    <rect class="sf-line sf-thin sf-c2" x="126" y="72" width="96" height="78" rx="6"/>
+    <rect class="sf-line sf-thin sf-c2" x="262" y="104" width="66" height="52" rx="6"/>
+    <path class="sf-soft" d="M80 340Q230 250 380 340"/>
+    <path class="sf-line sf-thin sf-c4" d="M80 340Q150 298 196 288L226 236L262 292Q330 310 380 340"/>
+    <path class="sf-line sf-c2" d="M380 114H560L648 202H760"/>
+    <path class="sf-line sf-c4" d="M380 340H526L648 218H760"/>
+    <path class="sf-line sf-c1" d="M846 210H1300"/>
+    <path class="sf-line sf-c1 sf-next" d="M1330 210H1520"/>
+    <circle class="sf-st" cx="226" cy="236" r="13"/>
+    <circle class="sf-st sf-st--big" cx="800" cy="210" r="46"/>
+    <path class="sf-glyph" d="M778 212l15 16l30-34"/>
+    <circle class="sf-st" cx="1010" cy="210" r="13"/>
+    <circle class="sf-st" cx="1170" cy="210" r="13"/>
+  {%- when "robotics-control" %}
+    {%- comment %} 측정한 점 → 생성한 경로 → 실행 중인 동작(공구가 선 자리), 남은 구간은 점선 {% endcomment %}
+    <path class="sf-hair" d="M120 372H1480"/>
+    <g class="sf-pt"><circle cx="120" cy="330" r="7"/><circle cx="156" cy="311" r="7"/><circle cx="192" cy="292" r="7"/><circle cx="228" cy="273" r="7"/><circle cx="264" cy="255" r="7"/><circle cx="300" cy="237" r="7"/><circle cx="336" cy="220" r="7"/><circle cx="372" cy="204" r="7"/><circle cx="408" cy="188" r="7"/><circle cx="444" cy="173" r="7"/><circle cx="480" cy="160" r="7"/><circle cx="516" cy="148" r="7"/></g>
+    <g class="sf-pt sf-pt--soft"><circle cx="138" cy="346" r="5"/><circle cx="174" cy="327" r="5"/><circle cx="210" cy="309" r="5"/><circle cx="246" cy="290" r="5"/><circle cx="282" cy="272" r="5"/><circle cx="318" cy="254" r="5"/><circle cx="354" cy="238" r="5"/><circle cx="390" cy="222" r="5"/><circle cx="426" cy="207" r="5"/><circle cx="462" cy="193" r="5"/><circle cx="498" cy="180" r="5"/></g>
+    <path class="sf-line sf-c4" d="M540 140L560 134L580 129L600 124L620 120L640 116L660 112L680 109L700 106L720 104L740 102L760 101L780 100L800 100L820 100L840 101L860 102L880 104L900 106L920 109L940 112L960 116L980 120L1000 124"/>
+    <path class="sf-line sf-c3" d="M1000 124L1020 129L1040 134L1060 140L1080 146L1100 153L1120 160L1140 167L1160 175L1180 183L1200 191L1220 200L1230 204"/>
+    <path class="sf-line sf-c3 sf-next" d="M1262 219L1282 228L1302 238L1322 248L1342 258L1362 268L1382 278L1402 289L1422 299L1442 310L1462 320L1480 330"/>
+    <rect class="sf-st" x="522" y="120" width="36" height="40" rx="18"/>
+    <rect class="sf-st" x="982" y="104" width="36" height="40" rx="18"/>
+    <path class="sf-rule" d="M1240 183L1296 91"/>
+    <circle class="sf-st" cx="1240" cy="209" r="17"/>
+    <circle class="sf-st sf-st--fill" cx="1300" cy="83" r="11"/>
+  {%- when "process-types" %}
+    {%- comment %} 낱장 · 낱개 · 묶음 · 연속 — 세는 단위가 달라도 한 역으로 받아 세 제품으로 {% endcomment %}
+    <g class="sf-box"><circle cx="110" cy="66" r="28"/><circle cx="194" cy="66" r="28"/><circle cx="278" cy="66" r="28"/><circle cx="362" cy="66" r="28"/><circle cx="446" cy="66" r="28"/><rect x="84" y="130" width="52" height="52" rx="10"/><rect x="162" y="130" width="52" height="52" rx="10"/><rect x="240" y="130" width="52" height="52" rx="10"/><rect x="318" y="130" width="52" height="52" rx="10"/><rect x="396" y="130" width="52" height="52" rx="10"/><rect x="474" y="130" width="52" height="52" rx="10"/><rect x="84" y="220" width="226" height="52" rx="26"/><rect x="334" y="220" width="226" height="52" rx="26"/><rect x="84" y="312" width="476" height="48" rx="12"/></g>
+    <g class="sf-pt"><circle cx="124" cy="246" r="8"/><circle cx="174" cy="246" r="8"/><circle cx="224" cy="246" r="8"/><circle cx="274" cy="246" r="8"/><circle cx="374" cy="246" r="8"/><circle cx="424" cy="246" r="8"/><circle cx="474" cy="246" r="8"/><circle cx="524" cy="246" r="8"/></g>
+    <path class="sf-rule sf-dots" d="M203 312V360M322 312V360M441 312V360"/>
+    <path class="sf-feed" d="M496 66H620L728 174H790M548 156H620L656 192H790M582 246H620L656 210H790M582 336H620L728 228H790"/>
+    <path class="sf-line sf-c1" d="M846 176H1520"/>
+    <path class="sf-line sf-c2" d="M846 201H1520"/>
+    <path class="sf-line sf-c4" d="M846 226H1520"/>
+    <rect class="sf-st sf-st--big" x="790" y="140" width="56" height="122" rx="28"/>
+  {%- endcase %}
+  </symbol>
+  </svg>
+  {%- unless include.compact %}
+  <svg class="sol-fig__wide" viewBox="72 0 1456 420" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
+  {%- endunless %}
+  <svg class="sol-fig__crop" viewBox="{{ sf_crop }}" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
+</span>
