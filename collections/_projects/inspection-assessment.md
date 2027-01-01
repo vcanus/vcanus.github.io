@@ -34,22 +34,19 @@ When a judgment criterion is adjusted, when it changed and why does not stay in 
 
 Inspection results are transcribed into the report form. In transcription the basis drops out and only the result remains.
 
-![Image and geometry converge into one judgment](/assets/images/gen/solutions/solution-inspection-merge.svg)
-
+{% include theme/solution-diagram.html name="inspection-merge" %}
 ## How it is applied
 
 ### 1. Judge by image
 
 Defects in camera images are detected, classified, and segmented by region. Monitoring can begin from good-part images alone, so it runs before defect samples have accumulated. Area-based judgment, barcode and QR code reading, and version control of the inspection recipe are handled together.
 
-![Start without defect samples — good parts define the range, and what falls outside is flagged](/assets/images/gen/solutions/solution-normal-only.svg)
-
+{% include theme/solution-diagram.html name="normal-only" %}
 ### 2. Judge by geometry
 
 A profiler sweeps the surface and the difference from the design form is computed. Form defects and thickness deviation are handled the same way, and thickness is measured without contact by the confocal method. Where the whole form is needed, it is captured by 3D scanning.
 
-![See the difference from the design form directly](/assets/images/gen/solutions/solution-shape-deviation.svg)
-
+{% include theme/solution-diagram.html name="shape-deviation" %}
 ### 3. Converge into one judgment
 
 The image judgment and the geometric measurement are judged against the same tolerance, and the applied rule and the value at that moment are recorded together. As inspection types grow, judgment and record still stay in one place.

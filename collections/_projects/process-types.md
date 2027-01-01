@@ -34,8 +34,7 @@ Work orders come down one unit at a time. In processes that flow in batches, or 
 
 When an audit or a customer request arrives, the basis of that judgment is reassembled. The measured values are in one place, the criteria in another, and the record of who judged them in a third.
 
-![Change the process type and the grouping unit changes](/assets/images/gen/solutions/solution-process-types.svg)
-
+{% include theme/solution-diagram.html name="process-types" %}
 ## How it is applied
 
 ### 1. Take the unit of the process type as it is
@@ -50,8 +49,7 @@ The report uses the tolerances and the form that are already in the plan. The sa
 
 The process flows without identifying the unit at instruction time. After the work is done the actual unit is bound, and the judgment is recorded for each one.
 
-![Instruct in bulk, bind the unit later](/assets/images/gen/solutions/solution-late-binding.svg)
-
+{% include theme/solution-diagram.html name="late-binding" %}
 ### 4. The basis of the judgment remains alongside
 
 The measured value, the criterion applied, the judgment, and the engineer who reviewed it stay in one place. Checking that judgment later does not require gathering the basis again.

@@ -2,10 +2,14 @@
 //
 // 그림은 _includes/theme/solution-figure.html. 쓰는 곳: 솔루션 상세 머리(_page.scss), 솔루션 목록(_lists.scss).
 // 판 없이 종이 위에 바로 놓이고, 색은 먹색과 제품의 노선 색뿐이라 밝은 · 어두운 화면을 그대로 따른다.
-.sol-fig {
+// 본문 속 설명 그림(.sol-dia, _solution-diagram.scss)도 같은 색 · 굵기를 쓴다
+.sol-fig,
+.sol-dia {
   --sf-ink: var(--vc-ink);
   --sf-soft: color-mix(in srgb, var(--vc-ink) 26%, transparent);
   --sf-bg: var(--vc-bg);
+}
+.sol-fig {
   display: block;
   svg {
     display: block;
@@ -139,4 +143,38 @@
 }
 .sf-pt--soft {
   fill: var(--sf-soft);
+}
+
+// ── 본문 속 설명 그림에서 더 쓰는 것 ──
+// 옅은 노선 — 늘 흐르는 것
+.sf-faint {
+  opacity: 0.32;
+}
+// 범위 · 공차 띠 · 형상의 면
+.sf-zone {
+  fill: color-mix(in srgb, var(--vc-ink) 12%, transparent);
+}
+.sf-box--fill {
+  fill: var(--sf-bg);
+}
+.sf-st--sm {
+  stroke-width: 5;
+}
+// 아직 정해지지 않은 자리
+.sf-st--wait {
+  stroke: var(--vc-ink-2);
+  stroke-width: 4;
+  stroke-dasharray: 7 7;
+}
+.sf-num {
+  font-family: var(--vc-font);
+  font-size: 18px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--sf-ink);
+}
+.sf-num--wait {
+  fill: var(--vc-ink-2);
 }

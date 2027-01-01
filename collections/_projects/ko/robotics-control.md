@@ -35,8 +35,7 @@ hero:
 
 로봇이 보고하는 자세와 실제 자세에는 차이가 있습니다. 이 차이는 측정 결과 전체를 같은 방향으로 밀어 놓습니다.
 
-![형상을 측정해 경로를 생성하고 수행합니다 — 네 단계](/assets/images/gen/solutions/solution-robotics-flow-ko.svg)
-
+{% include theme/solution-diagram.html name="robotics-flow" %}
 ## 적용 방식
 
 ### 1. 형상을 측정합니다
@@ -55,8 +54,7 @@ hero:
 
 로봇에 단 툴로 직접 수행하거나, 경로를 G코드로 내보냅니다. 절삭 장비든 DED 장비든 받는 형태가 같으므로 그대로 전달됩니다.
 
-![측정한 점에서 경로까지](/assets/images/gen/solutions/solution-measure-to-path-ko.svg)
-
+{% include theme/solution-diagram.html name="measure-to-path" %}
 ## 한 걸음 더
 
 ### 셀로 묶습니다

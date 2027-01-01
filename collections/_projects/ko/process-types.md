@@ -35,8 +35,7 @@ hero:
 
 감사나 고객 요구가 들어오면 그때의 판정 근거를 다시 모읍니다. 측정값은 이쪽에, 기준은 저쪽에, 판정한 사람의 기록은 또 다른 곳에 있습니다.
 
-![공정 형태가 바뀌면 묶이는 단위가 달라집니다](/assets/images/gen/solutions/solution-process-types-ko.svg)
-
+{% include theme/solution-diagram.html name="process-types" %}
 ## 적용 방식
 
 ### 1. 공정 형태의 단위를 그대로 받습니다
@@ -51,8 +50,7 @@ hero:
 
 지시 시점에 개체를 특정하지 않아도 공정이 흐릅니다. 작업이 끝난 뒤 실제 개체가 결속되고, 판정 결과는 개체마다 남습니다.
 
-![지시는 묶음으로, 개체는 나중에](/assets/images/gen/solutions/solution-late-binding-ko.svg)
-
+{% include theme/solution-diagram.html name="late-binding" %}
 ### 4. 판정 근거가 함께 남습니다
 
 측정값과 적용된 기준, 판정 결과, 검토한 담당자가 한자리에 남습니다. 나중에 그 판정을 다시 확인할 때 근거를 모으는 일이 따로 필요하지 않습니다.
