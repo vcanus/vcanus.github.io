@@ -31,6 +31,11 @@ history:
   enabled: true
   heading: "연혁"
 
+# 연혁 아래의 작은 링크 (눈에 띄지 않게 한 줄)
+related:
+  text: "CEO 소개말"
+  url: "/team/"
+
 # 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
 outro:
   heading: "개념에서 현실까지, 지능형 솔루션을 함께 만들어 가겠습니다."
