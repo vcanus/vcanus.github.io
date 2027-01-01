@@ -1,7 +1,7 @@
 ---
 lang: zh
 title: "DeepVi"
-description: "AI 视觉分析平台"
+description: "工业视觉平台 — 从判定到解读"
 date: 2019-10-03
 weight: 2
 header_transparent: false
@@ -12,8 +12,8 @@ image: "/assets/images/gen/services/deepvi-hero.webp"
 
 hero:
   enabled: true
-  heading: "AI 视觉分析平台"
-  sub_heading: "从图像采集到模型训练、精密检测与部署<br>——尽在 DeepVi 平台"
+  heading: "DeepVi"
+  sub_heading: "从判定到解读 — 测量与 AI 在同一处协同工作的工业视觉平台"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,139 +34,141 @@ hero:
         style: "light"
 ---
 
-## AI 视觉分析平台
+**DeepVi** 涵盖从相机图像采集到判定的全过程，可**在现场立即开始**。分类、检测与分割已备有**现成的训练配置** — 装入数据即可开始 — 尺寸测量也在同一画面之中。**它不止于判定** — 将所见内容读取为属性并与书面条件比对的解读工作，也在同一平台内完成。直至模型维护的六个阶段，都在同一产品内运行。
 
-**DeepVi** 是一款 **No-Code（无代码）、End-to-End（端到端）AI 视觉平台**，在单一平台内完成从**数据采集到模型训练、精密检测、部署及再训练**的全部流程。训练与推理通过**内置工作流（Built-in Workflow）**一目了然地进行监控与控制，并可使用 **VCANUS 工作流编辑器**对工作流进行扩展与编辑。除深度学习（Classification · Detection · Segmentation）外，DeepVi 还提供图像分析中广泛使用的精密检测功能 **Align · Inspection（对位、测量与读码）**。**无需专职开发团队**：现场操作人员即可自行完成标注、训练、检测、推理与复核的完整循环。平台同时支持 **On-Premise（本地部署）与云端**部署，提供**可立即应用于各行业**的通用流程，涵盖制造、智慧农业、物流与安防等领域。
+<img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi 概览 — 分析图像的三种方法、六个阶段、模型维护" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto; border-radius:10px;">
 
-<img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi 端到端流程概览" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto;">
+## 当前存在的问题
 
----
+- **人员** — 最了解检查标准的人在现场，模型却要交给外部制作。
+- **数据** — 训练需要缺陷样本。缺陷本就少见，新品种更没有积累。
+- **时间** — 设备和品种一变，准确度就会下降。很难判断何时该重新训练。
+- **测量被搁在一边** — 测量设备与 AI 检查是两套独立的系统，结果只能由人工核对。
 
-## DeepVi 能为您做什么
+## 分析图像的三种方法
 
-<img src="/assets/images/gen/services/deepvi-capabilities.svg" alt="DeepVi 四大核心价值" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+区别在于**判定依据什么** — 参考图像、训练得到的模型，还是视觉语言模型。DeepVi 三者兼备，可**根据产品与工序选择并组合**。
 
----
+### 1. 基于参考图像 — 合格品就是基准
 
-## 应用领域
+与**合格品的参考图像**比较后作出判定。**测量、对位与异常检测**属于这一类。
 
-<img src="/assets/images/gen/services/deepvi-applications.svg" alt="DeepVi 应用领域——4 个行业的应用前后对比" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+- **相机标定** — 拍摄标定板，输入规格，通过质量检查，得到标定结果。像素由此换算为实际尺寸。必须通过质量检查才能使用。标定结果按版本保存，并指定其中一个用于现场
+- **Align** — 以基准标记校正位置与旋转。**偏移量以数值给出**，全部测试图像都须达到阈值才算通过。文字、反光等干扰对位的区域可指定为排除区域
+- **检查工具** — 测量距离、角度、半径与模板区域，按标称值及上下限判定 OK/NG。标称值可取自参考图像，也可直接输入
+- **读码** — DataMatrix、QR 与条形码在同一处读取
+- **配方** — 测量配置按版本管理。预验证全部通过后，才视为已验证的配方
 
-同一套流程适用于各个行业——**只需更换类别名称和数据**，DeepVi 即可从制造、智慧农业、物流与安防，迅速扩展至医疗健康、光学分选、嵌入式视觉、自动测试设备（ATE）等领域。
-
----
-
-## 主要功能
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Storage（数据管理）
-- **网页批量上传**，快速登记大量图像
-- **基于文件夹的管理**——创建、移动、删除文件夹；多选批量移动
-- **大规模数据高速浏览**，自动生成缩略图
-- **存储用量**一目了然
-- **原始数据永久保存**——便于重复利用
-- 数据集引用原始数据——新增数据集时**存储占用保持不变**
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_storage.webp" alt="DeepVi Storage 界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+- **异常检测** — **仅凭合格品图像即可开始**。无需收集缺陷样本
+- **按面积判定** — 汇总缺陷的面积与位置，按其占允许面积的比例判定。与测量采用相同的公差概念
+- **与对位配合** — 在同一工作流中先对位再查找异常，因此即使工件摆放歪斜，也按同一基准判定
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-inspection.jpg" alt="检查配方 — 每个测量项都设有标称值与公差，并判定 OK/NG" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-anomaly.jpg" alt="异常检测 — 按允许面积对全部工件进行判定" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+### 2. 基于训练模型 — 以现场数据训练
 
-### Dataset（标注）
-- Classification · Detection · Segmentation 3 种类型的**统一标注环境**
-- **BBox · Polygon · Mask** 精细标注工具
-- **AI 辅助分割与自动标注（Auto Labeling）**，缩短标注时间
-- **支持 COCO 等标准格式的导入/导出**，并提供类别模板
-- **发布数据集快照**（固定 train/val/test 划分），确保训练可复现
+由**以现场数据训练的模型**作出判定。**分类、检测与分割**属于这一类。
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_dataset.webp" alt="DeepVi Dataset 标注界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+- **立即开始，边用边改** — 分类、检测与分割已备有**现成的训练配置**。选定数据集即可运行；训练轮数、批大小、学习率与早停在画面上调整。配置本身也可**在工作流中调整，无需修改代码** — 添加或更换节点即可改变构成。
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Training · Model（工作流训练与验证）
-- **内置工作流（Built-in Workflow）**——训练流程、节点状态与日志集中于同一界面
-- 按节点**运行 · 暂停 · 恢复**，并可调整参数
-- 使用 **VCANUS 工作流编辑器**扩展与编辑工作流
-- **Fast / Standard 模型系列**，并可扩充更多系列
-- **异常检测（Anomaly Detection）**——针对结构性与逻辑性异常的训练
-- **迁移学习（Transfer Learning）**与**早停（Early Stopping）**，配合实时 Loss 曲线
-- 通过**混淆矩阵（Confusion Matrix）**与 **mAP** 评估性能；导出 **checkpoint 与 ONNX**
-
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-training.jpg" alt="训练 — 在现成配置的基础上，于画面中调整训练轮数、批大小、学习率与早停" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-models.jpg" alt="模型管理 — 训练完成的模型连同版本、数据集与状态一并列入清单" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_training.webp" alt="DeepVi Training 工作流界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+- **分类、检测、分割** — 辨别是什么，找出在哪里，提取出边界。提供与用途相符的模型系列，系列仍在持续增加
+
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-detection.jpg" alt="检测 — 在相机视频流中找出目标，并记录预处理、推理与后处理的耗时" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-segmentation.jpg" alt="分割 — 提取缺陷边界，并记录置信度与处理时间" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+### 3. 基于视觉语言模型 — 与书面条件比对
 
-### Align · Inspection（精密检测）
-- **基准图像登记**，一键创建 Align 模型
-- **自动校正平移与旋转**（Align）
-- **6 种检测工具**：卡尺 · 圆 · 距离 · 角度 · 读码 · 模板
-- **基于公差的 OK/NG 判定**，并可在基准图像上进行黄金样本试运行
-- 在推理工作流中**与深度学习结果同步实时判定**
+这里不做训练，而是直接调用**视觉语言模型**（VLM）。第 2 类的模型以现场数据训练后使用；视觉语言模型则**无需训练，直接使用**。它将所见内容转为描述，并与**预先写下的条件**比对。
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inspection.webp" alt="DeepVi Align · Inspection 界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+- **读取为属性** — 视觉语言模型读取图像，并将其分解为**各部位的状态**。以人为例：头部、眼镜、上衣、下装、鞋、携带物品
+- **可以部署在现场** — 在自有服务器上运行还是使用**外部服务**，在部署时决定。部署在内部时，图像不会离开工厂。
+- **不拖慢检查** — 解读与检查分开处理，不会阻塞检查流程。
+- **以“没有”为条件** — “未佩戴安全帽的人”可**直接写成条件本身**。共三种：必须有、必须没有，以及外观特征
+- **修订历史** — 条件予以保存并跟踪其变更。条件修改后，即按新条件重新比对
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+<img src="/assets/images/gen/services/deepvi-interpretation.svg" alt="基于视觉语言模型的分析 — 找出并跟踪目标，选取代表帧，读取为属性，再与书面条件比对" style="display:block; width:100%; height:auto; max-width:980px; margin:1.5rem auto;">
 
-### Inference（实时推理）
-- 基于**相机视频流或图像文件**进行实时推理
-- **基于工作流的界面**，快速配置算法（可添加自定义节点）
-- 实时显示检测结果与置信度，并提供**预处理 / 推理 / 后处理耗时分析**
-- 检测、分割与分类结果**与 Align · Inspection 的 OK/NG 一并显示**
-- **自动保存结果、坐标与时间戳**；支持按条件筛选的**历史查询**
-- **基于结果的动作**——以工作流动作触发设备控制、数据记录、报警等
+> **分工** — 参考图像能完成的工作不使用模型，模型该做的工作也不交给文字描述。已知的尺寸由测量保证，未知的外观由异常检测覆盖，仅以文字存在的条件交给视觉语言模型。不强求一种方法包办一切，而是为每项工作**选择合适的方法**。
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inference.webp" alt="DeepVi Inference 界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
+## 六个阶段连成一个闭环
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+| 阶段 | 内容 |
+|---|---|
+| 数据存储 | 通过网页批量上传并按文件夹管理。数据集引用原始数据，因此增加数据集不会增加存储占用 |
+| 数据集 | 分类、检测与分割的标注在同一工具中完成。提供 AI 辅助分割与自动标注，支持标准格式的导入与导出 |
+| 训练 | 按节点运行、暂停与恢复，并调整参数。损失曲线与评估指标在同一画面中查看 |
+| Align · 检查 | 即上文第 1 类中的测量配置 |
+| 推理 | 依据相机视频流或文件进行判定。结果、坐标、时间戳与处理时间均予记录，并可查询 |
+| 复核 | 检查结果并重新标注。批准、附原因的驳回以及丢弃，均记入历史 |
 
-### Review（模型改进）
-- 通过**误检复核、重新标注与评论**积累训练数据
-- **复核状态管理**——批准、驳回（附原因代码）或丢弃，并保留逐项历史
-- 将复核后的标注与原始预测进行**对比与编辑**
-- 复核数据**回流至数据集 → 再训练**
-- 经性能评估后，**以验证通过的模型替换生产模型**
+- 复核中修正的数据回到数据集，用于下一次训练 — **一个让误判变成更好训练数据的闭环**
+- 判定结果（OK/NG、类别、坐标、异常分数）作为工作流中的条件，驱动**设备控制、数据记录与报警**
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_review.webp" alt="DeepVi Review 界面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-labeling.jpg" alt="数据集 — 分类、检测与分割的标注在同一工具中完成，可细化到构成边界的各个点" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-review.jpg" alt="复核 — 检查判定结果并予以批准或驳回；修正的内容成为下一次的训练数据" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
 </div>
 
----
+## 模型自行保持准确度
 
-## 一句话了解 DeepVi
+- **评分** — 以复核后的结果对运行中的模型持续评分。召回率与精确率**按类别**查看，因此总体数值正常而某一类缺陷被漏检的情况也能显现出来。
+- **自动再训练** — 低于设定阈值的状态持续一段时间后自动开始
+- **候选比较** — 训练结果不直接投入运行，而是成为候选。候选与现用模型**在相同图像上比较**，只有更好时才升级为正式模型
+- **回滚监视** — 升级之后仍持续监视。准确度下降时，恢复为上一个模型。
+- **历史** — 每次切换都连同时间、触发事件、结果与原因一并记录
+- **手动控制** — 自动升级与自动再训练可分别停用。也支持经批准后再升级的方式
 
-> **无需编码，一个平台全部搞定——DeepVi 扫清 AI 落地的一切障碍。**
+<img src="/assets/images/gen/services/deepvi-monitoring.jpg" alt="模型监控 — 召回率随模型换代而恢复，升级与再训练均留在历史中" style="display:block; width:100%; height:auto; max-width:760px; margin:1.5rem auto; border-radius:8px;">
 
-DeepVi 在单一平台内完成**完整的 End-to-End（端到端）AI 视觉流程**：数据采集（Storage）→ 标注（Dataset）→ 工作流训练（Training）→ 精密检测（Align · Inspection）→ 实时推理（Inference）→ 模型改进（Review）。同一套流程适用于各个行业——**只需更换类别名称和数据**，即可迅速适配制造、智慧农业、物流、安防、医学影像等领域。
+## 部署与运维
 
-<div style="text-align:center; margin:2.5rem 0 1rem;">
-<p style="margin-bottom:1rem;">Beta 期间可免费使用。</p>
-{% include framework/button.html text="试用 DeepVi Beta" url="https://www.deepvi.app/?utm_source=vcanus_home&utm_medium=product_bottom" external=true size="large" style="primary" %}
-</div>
+- **推理在设备旁，训练在中心** — 现场只放置判定部分，训练与模型管理留在服务器上
+- **本地部署、云端、物理隔离网络** — 全部安装在内部，图像不会离开工厂
+- **按角色划分的权限与历史** — 画面权限按角色划分；批准、驳回与模型切换均保存为历史
+- **NPU 加速** — 在推理专用的边缘设备上搭载 NPU，同一硬件可处理更多相机。用于解读的视觉语言模型**分布在多个 NPU 上运行**，以加快响应。
+- **设备对接** — 判定结果直接连接到设备控制、数据记录与报警
+
+## 带来的变化
+
+| 现在 | 使用 DeepVi |
+|---|---|
+| 开展 AI 检查需要懂模型的人员 | 训练配置已经备好 — 装入数据即可开始 |
+| 要等缺陷样本积累起来才能开始训练 | 仅凭合格品图像即可开始 |
+| 尺寸检查与 AI 检查各自独立 | 在同一工作流中一并判定 |
+| 模型性能下降却难以察觉 | 运行中以复核后的结果持续评分 |
+| 再训练要等人来安排 | 低于阈值后自动开始 |
+| 模型更换后难以撤回 | 在相同图像上比较，变差时回滚 |
+| 标注、训练与检查分散在不同工具中 | 六个阶段在同一产品内运行 |
+| 判定结果由人工转录 | 判定结果直接成为设备控制、记录与报警 |
+| 以文字写下的条件靠人眼确认 | 读取为属性后自动比对 |
+| 图像被送往外部 | 安装在工厂服务器上，全程在厂内完成 |
+
+## 适用领域
+
+- **半导体与显示** — 芯片与封装的外观缺陷、键合状态、引脚的尺寸与平整度、面板的点缺陷、线缺陷与异物
+- **电子装配** — 电路板组装检查、连接器针脚检查、焊接状态
+- **机械与金属加工** — 加工件的形状与位置测量、装配状态确认
+- **工业安全** — 防护用具佩戴确认、着装规定的遵守检查
+- **智慧农业与物流** — 生长状况量化、物品分拣、跟踪、计数、越线与滞留检测
+
+## 配合使用的产品
+
+- **[TSLoom](/services/tsloom/)** — 设备信号、工艺数据与图像判定在同一工作流中处理。判定依据与其工艺上下文一并保存。
+- **[VURT-X](/services/vurtx/)** — 将检测到的坐标传递为机器人动作。
+
+## 下一步
+
+建议先用您现有的图像进行确认。
+
+- **云端 Beta** — 上传后即可直接进行标注、训练与判定
+- **现场安装** — 包括物理隔离网络，欢迎垂询
+
+请告知您希望在哪台设备上查看什么，我们将首先一同确认三种方法中哪一种合适。

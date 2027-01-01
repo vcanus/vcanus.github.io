@@ -1,7 +1,7 @@
 ---
 lang: ja
 title: "DeepVi"
-description: "AIビジョン分析プラットフォーム"
+description: "産業用ビジョンプラットフォーム — 判定から解釈まで"
 date: 2019-10-03
 weight: 2
 header_transparent: false
@@ -12,8 +12,8 @@ image: "/assets/images/gen/services/deepvi-hero.webp"
 
 hero:
   enabled: true
-  heading: "AIビジョン分析プラットフォーム"
-  sub_heading: "画像収集からモデル学習、精密検査、デプロイまで<br>— すべてをDeepViプラットフォームで"
+  heading: "DeepVi"
+  sub_heading: "判定から解釈まで — 計測と AI を一つの場所で扱う産業用ビジョンプラットフォーム"
   text_color: "#ffffff"
   background_color: ""
   background_gradient: true
@@ -34,139 +34,141 @@ hero:
         style: "light"
 ---
 
-## AIビジョン分析プラットフォーム
+**DeepVi** は、カメラ画像の収集から判定までを、現場で**すぐに始められる**プラットフォームです。分類・検出・セグメンテーションには**学習の構成があらかじめ用意されており**、データを入れればそのまま始められます。寸法を測る計測も同じ画面の中にあります。**判定で終わりません** — 見えているものを属性として読み取り、記述した条件と照合する解釈まで、同じプラットフォームの中で行います。モデルを正しく保つところまで、6 つの段階が一つの製品の中でつながります。
 
-**DeepVi**は、**データ収集からモデル学習、精密検査、デプロイ、再学習まで**を単一のプラットフォームで完結する、**No-Code・End-to-EndのAIビジョンプラットフォーム**です。学習と推論は**Built-in Workflow**でひと目で監視・制御でき、ワークフローは**VCANUSワークフローエディター**で拡張・編集できます。ディープラーニング（Classification · Detection · Segmentation）に加え、画像解析で広く使われる精密検査機能である**Align · Inspection（位置合わせ、計測、コード読み取り）**も搭載しています。**専任の開発チームは不要**で、現場の担当者がラベリング、学習、検査、推論、レビューの一連のサイクルを自ら運用できます。**オンプレミスとクラウド**の両方の導入形態に対応し、製造、スマート農業、物流、セキュリティなど**あらゆる産業ですぐに使える**汎用パイプラインを提供します。
+<img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi の全体像 — 画像を分析する 3 つの方法、6 つの段階、モデルの維持" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto; border-radius:10px;">
 
-<img src="/assets/images/gen/services/deepvi-overview.svg" alt="DeepVi End-to-Endパイプラインの概要" style="display:block; width:100%; height:auto; max-width:1100px; margin:1.5rem auto;">
+## 現場の課題
 
----
+- **人** — 検査基準を最もよく知る人は現場にいるのに、モデルは外部に委託されます。
+- **データ** — 学習には不良サンプルが必要です。不良はまれであり、新しい品種には蓄積がありません。
+- **時間** — 装置や品種が変わると精度が低下します。いつ再学習すべきかを把握するのは困難です。
+- **切り離された計測** — 計測機器と AI 検査が別々のシステムであるため、担当者が両者の結果を手作業で突き合わせます。
 
-## DeepViでできること
+## 画像を分析する 3 つの方法
 
-<img src="/assets/images/gen/services/deepvi-capabilities.svg" alt="DeepViの4つのコアバリュー" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+異なるのは、**何を拠りどころに判定するか**です — 基準画像か、学習したモデルか、視覚言語モデルか。DeepVi は 3 つすべてを備えており、**品種と工程に合わせて選択し、組み合わせます**。
 
----
+### 1. 基準画像ベース — 良品が基準になります
+
+**良品の基準画像**と比較して判定します。**計測・位置合わせ・異常検知**がここに属します。
+
+- **カメラキャリブレーション** — ターゲットを撮影し、仕様を入力し、品質チェックを通過すると、キャリブレーション値が得られます。ピクセルが実寸法になります。品質チェックを通過しなければ使用できません。バージョンとして保持し、現場用に一つを指定します
+- **Align** — 基準マークをもとに位置と回転を補正します。**どれだけずれているかが数値で出力され**、すべてのテスト画像がしきい値を満たしてはじめて合格となります。文字や反射のように位置合わせの妨げとなる箇所は、除外領域として指定します
+- **検査ツール** — 距離・角度・半径・テンプレート領域を測定し、公称値と上下限に照らして OK/NG を判定します。公称値は基準画像から取得するか、直接入力します
+- **コード読み取り** — DataMatrix・QR・バーコードを同じ場所で読み取ります
+- **レシピ** — 測定の構成をバージョンとして管理します。事前検証をすべて通過したものが、検証済みのレシピとなります
+
+- **異常検知** — **良品画像だけで始められます**。不良サンプルを集める必要はありません
+- **面積基準の判定** — 欠陥の面積と位置を集計し、許容面積に対する比率で判定します。計測と同じ公差の考え方です
+- **位置合わせとの併用** — 一つのワークフローの中で、まず位置を合わせてから異常を探すため、対象が傾いて置かれていても同じ基準で判定されます
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-inspection.jpg" alt="検査レシピ — 測定項目ごとに公称値と公差を設定し、OK/NG を判定します" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-anomaly.jpg" alt="異常検知 — 許容面積を基準に全数を判定します" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+</div>
+
+### 2. 学習モデルベース — 現場のデータで学習します
+
+**現場のデータで学習したモデル**で判定します。**分類・検出・セグメンテーション**がここに属します。
+
+- **すぐに始め、使いながら変えていきます** — 分類・検出・セグメンテーションには**学習の構成があらかじめ用意されています**。データセットを選べばそのまま実行でき、エポック数・バッチサイズ・学習率・早期終了は画面上で調整します。構成そのものも、**コードに手を加えずワークフロー上で**ノードを追加したり入れ替えたりして組み替えます。
+
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-training.jpg" alt="学習 — 用意された構成の上で、エポック数・バッチサイズ・学習率・早期終了を画面上で調整します" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-models.jpg" alt="モデル管理 — 学習したモデルが、バージョン・データセット・状態とともに一覧に蓄積されます" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+</div>
+- **分類・検出・セグメンテーション** — 何であるかを見分け、どこにあるかを見つけ、境界まで抽出します。用途に合わせたモデルファミリーを提供しており、ファミリーは順次追加しています
+
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-detection.jpg" alt="検出 — カメラストリームから対象を見つけ、前処理・推論・後処理の時間も記録します" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-segmentation.jpg" alt="セグメンテーション — 欠陥の境界を抽出し、信頼度と処理時間も記録します" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+</div>
+
+### 3. 視覚言語モデルベース — 記述した条件と照合します
+
+ここでは学習を行わず、**視覚言語モデル**（VLM）をそのまま呼び出して使います。2 のモデルは現場のデータで学習させて使いますが、視覚言語モデルは**学習させずにそのまま**使います。見えているものを記述として受け取り、**あらかじめ記述した条件**と照合します。
+
+- **属性として読み取ります** — 視覚言語モデルが画像を読み取り、**部位ごとの状態**に分けます。人であれば、頭部・眼鏡・上衣・下衣・靴・所持品です
+- **現場に置けます** — 社内サーバーで動かすか、**外部サービス**を利用するかは、導入時に決めます。社内に置けば、映像が工場の外に出ることはありません。
+- **検査を遅らせません** — 解釈は検査とは別に処理され、検査の流れを妨げません。
+- **不在を条件に** — 「ヘルメットを着用していない人」を**そのまま条件として**記述します。あるべきもの、あってはならないもの、外観の 3 種類です
+- **改訂履歴** — 条件は保存され、履歴として管理されます。条件を変更すると、その条件で照合をやり直します
+
+<img src="/assets/images/gen/services/deepvi-interpretation.svg" alt="視覚言語モデルによる分析 — 対象を見つけて追跡し、代表フレームを選び、属性として読み取ったうえで、記述した条件と照合します" style="display:block; width:100%; height:auto; max-width:980px; margin:1.5rem auto;">
+
+> **役割分担** — 基準画像で足りる作業にモデルは使わず、モデルが担うべき作業を記述に任せることもしません。既知の寸法は計測が保証し、未知の外観は異常検知が受け持ち、言葉でしか表せない条件は視覚言語モデルが引き受けます。一つの方法ですべてを処理しようとせず、作業ごとに**適した方法を選択します**。
+
+## 6 つの段階が一つのループにつながります
+
+| 段階 | 内容 |
+|---|---|
+| ストレージ | Web からの一括アップロードとフォルダ管理。データセットは元データを参照するため、データセットを増やしても保存容量は増えません |
+| データセット | 分類・検出・セグメンテーションのラベリングを一つのツールで行います。AI 支援によるセグメンテーションと自動ラベリング、標準フォーマットでの入出力 |
+| 学習 | ノードごとの実行・一時停止・再開、パラメータの調整。損失曲線と評価指標を一つの画面で確認 |
+| Align・検査 | 上記 1 の計測の構成 |
+| 推論 | カメラストリームまたはファイルから判定します。結果・座標・時刻・処理時間を記録し、検索できます |
+| レビュー | 結果を確認し、ラベルを付け直します。承認、理由を付した却下、破棄がすべて履歴に残ります |
+
+- レビューで修正したデータはデータセットに戻され、次の学習に使われます — **誤判定がより良い学習データになるループ**
+- 判定結果（OK/NG・クラス・座標・異常スコア）を条件として、ワークフロー上で**装置制御・データ記録・通知**を実行します
+
+<div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; align-items:flex-start; margin:1.5rem auto; max-width:780px;">
+<img src="/assets/images/gen/services/deepvi-labeling.jpg" alt="データセット — 分類・検出・セグメンテーションのラベリングを一つのツールで。境界を構成する点まで調整できます" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+<img src="/assets/images/gen/services/deepvi-review.jpg" alt="レビュー — 結果を確認して承認または却下します。修正した内容が次の学習データになります" style="flex:1 1 300px; max-width:380px; height:auto; margin:0; border-radius:8px;">
+</div>
+
+## モデルが自ら精度を維持します
+
+- **採点** — レビュー済みの結果をもとに、稼働中のモデルを継続的に採点します。再現率と適合率を**クラス別に**見るため、全体の数値は良好でも特定の不良だけを見逃している状況も明らかになります。
+- **自動再学習** — 設定したしきい値を下回る区間が続くと、自動で開始します
+- **候補の比較** — 再学習の結果はそのまま本番に投入されず、候補になります。現行のモデルと**同じ画像で比較し**、優れている場合にのみ昇格します
+- **ロールバック監視** — 昇格後も監視を続けます。精度が低下した場合は、以前のモデルに戻します。
+- **履歴** — すべての切り替えを、時刻・契機・結果・理由とともに記録します
+- **手動での制御** — 自動昇格と自動再学習は、それぞれ停止できます。承認を経てから昇格させる方式にも対応します
+
+<img src="/assets/images/gen/services/deepvi-monitoring.jpg" alt="モデルモニタリング — 世代が替わるにつれて再現率が回復し、昇格と再学習が履歴に残ります" style="display:block; width:100%; height:auto; max-width:760px; margin:1.5rem auto; border-radius:8px;">
+
+## 導入構成と運用
+
+- **推論は装置のそばで、学習は中央で** — 現場には判定だけを置き、学習とモデル管理はサーバーで行います
+- **オンプレミス・クラウド・閉域網** — すべてを社内に導入し、映像が工場の外に出ないように構成できます
+- **役割別の権限と履歴** — 画面の権限を役割ごとに分け、承認・却下・モデルの切り替えを履歴として残します
+- **NPU アクセラレーション** — 推論専用のエッジ機器に NPU を搭載し、同じハードウェアでより多くのカメラを処理します。解釈に用いる視覚言語モデルは**複数の NPU に分散して実行し**、応答を早めます。
+- **装置連携** — 判定結果を装置制御・データ記録・通知に直接つなげます
+
+## 導入で変わること
+
+| 現在 | DeepVi 導入後 |
+|---|---|
+| AI 検査にはモデルを扱える人材が必要です | 学習の構成が用意されており、データを入れて始めます |
+| 不良サンプルが蓄積されるまで学習を始められません | 良品画像だけで始めます |
+| 寸法検査と AI 検査が別々に置かれています | 一つのワークフローの中で併せて判定します |
+| モデルが劣化しても、性能の低下に気付きにくくなっています | レビュー済みの結果をもとに、稼働中も継続的に採点します |
+| 再学習は担当者が日程を決めるまで行われません | しきい値を下回ると自動で開始します |
+| モデルを入れ替えると元に戻すのが困難です | 同じ画像で比較し、悪化した場合は元に戻します |
+| ラベリング・学習・検査がツールごとに分散しています | 6 つの段階が一つの製品の中でつながります |
+| 判定結果を担当者が手作業で移し替えます | 判定結果がそのまま装置制御・記録・通知になります |
+| 言葉で記述した条件は、人が目で確認します | 属性として読み取り、自動で照合します |
+| 映像が外部に出ます | 工場内のサーバーに導入し、工場内で完結します |
 
 ## 適用分野
 
-<img src="/assets/images/gen/services/deepvi-applications.svg" alt="DeepViの適用分野 — 4業種の導入前後" style="display:block; width:100%; height:auto; max-width:1100px; margin:0 auto;">
+- **半導体・ディスプレイ** — チップ・パッケージの外観欠陥、ボンディングの状態、リードピンの寸法と平坦度、パネルの点欠陥・線欠陥と異物
+- **電子機器の組立** — 基板実装の検査、コネクタピンの検査、はんだ付けの状態
+- **機械加工・金属加工** — 加工品の形状・位置の測定、組立状態の確認
+- **産業安全** — 保護具の着用確認、指定された服装の順守確認
+- **スマート農業・物流** — 生育の定量化、品目の仕分け、追跡・カウント・ライン通過・滞留の検知
 
-同じパイプラインが業種を問わず機能します。**クラス名とデータを変更するだけで**、製造、スマート農業、物流、セキュリティにとどまらず、医療・ヘルスケア、光学選別、組込みビジョン、自動試験装置（ATE）などへすぐに展開できます。
+## 併せて使う製品
 
----
+- **[TSLoom](/services/tsloom/)** — 装置信号・工程データと画像の判定を一つのワークフローで扱います。判定の根拠を、工程の文脈とともに残します。
+- **[VURT-X](/services/vurtx/)** — 検出した座標をロボットの動作につなげます。
 
-## 主な機能
+## 次のステップ
 
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
+まずは、お手持ちの画像で確認されることをお勧めします。
 
-### Storage（データ管理）
-- 大量の画像を登録できる**Webからの一括アップロード**
-- **フォルダベースの管理**：フォルダの作成・移動・削除、複数選択での一括移動
-- サムネイルの自動生成による**大規模データの高速閲覧**
-- **ストレージ使用量**をひと目で確認
-- **元データを永続的に保存**し、容易に再利用可能
-- データセットは元データを参照するため、データセットを追加しても**ストレージ使用量は一定**
+- **クラウドベータ版** — アップロードして、ラベリング・学習・判定までそのまま実行できます
+- **現場への導入** — 閉域網を含め、ご相談ください
 
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_storage.webp" alt="DeepVi Storage画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Dataset（ラベリング）
-- Classification · Detection · Segmentationの3タイプすべてに対応した**統合ラベリング環境**
-- **BBox · Polygon · Mask**の高精度ラベリングツール
-- **AIアシストによるセグメンテーションとAuto Labeling**でラベリング時間を短縮
-- **COCOなどの標準形式でのインポート/エクスポート**、カテゴリーテンプレート
-- 再現性のある学習のための**データセットスナップショットの公開**（train/val/test分割を固定）
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_dataset.webp" alt="DeepVi Datasetラベリング画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Training · Model（ワークフロー学習と検証）
-- **Built-in Workflow**：学習フロー、ノードの状態、ログを1画面に表示
-- ノードごとの**実行・一時停止・再開**、パラメーター調整
-- **VCANUSワークフローエディター**でワークフローを拡張・編集
-- **Fast / Standardのモデルファミリー**、ファミリーの追加も可能
-- **Anomaly Detection**：構造的異常と論理的異常の学習
-- **Transfer Learning**と**Early Stopping**、リアルタイムのLossチャート
-- **Confusion Matrix**と**mAP**による性能評価、**チェックポイントとONNX**のエクスポート
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_training.webp" alt="DeepVi Trainingワークフロー画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Align · Inspection（精密検査）
-- **基準画像の登録**とワンクリックでのAlignモデル作成
-- **位置ずれと回転の自動補正**（Align）
-- **6種類の検査ツール**：Caliper · Circle · Distance · Angle · Code · Template
-- **公差に基づくOK/NG判定**、基準画像でのゴールデンドライラン
-- 推論ワークフローで**ディープラーニングの結果と並行してリアルタイム判定**
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inspection.webp" alt="DeepVi Align · Inspection画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Inference（リアルタイム推論）
-- **カメラストリームまたは画像ファイル**からのライブ推論
-- アルゴリズムを素早く構成できる**ワークフローベースのインターフェース**（カスタムノードの追加）
-- 検出結果と信頼度をリアルタイム表示、**前処理・推論・後処理の時間分析**
-- 検出・セグメンテーション・分類の結果を**Align · InspectionのOK/NGと併せて**表示
-- **結果、座標、タイムスタンプを自動保存**、条件フィルターによる**履歴検索**
-- **結果に応じたアクション**：装置制御、データロギング、アラートなどをワークフローのアクションとして実行
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_inference.webp" alt="DeepVi Inference画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
-<div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start; margin-bottom:2rem;">
-<div style="flex:1 1 280px; min-width:280px;" markdown="1">
-
-### Review（モデル改善）
-- **誤検出のレビュー、再ラベリング、コメント**を通じて学習データを蓄積
-- **レビューステータス管理**：承認、却下（理由コード付き）、破棄、および項目ごとの履歴
-- レビュー済みラベルと元の予測結果を**比較・編集**
-- レビュー済みデータを**データセットに反映 → 再学習**
-- 性能評価後、**本番モデルを検証済みモデルに置き換え**
-
-</div>
-<div style="flex:1 1 280px; max-width:420px; min-width:0;">
-<img src="/assets/images/gen/services/deepvi_review.webp" alt="DeepVi Review画面" style="display:block; width:100%; max-width:420px; height:auto;">
-</div>
-</div>
-
----
-
-## DeepViをひと言で
-
-> **コーディング不要、ひとつのプラットフォームですべてを完結。DeepViはAI導入のあらゆる障壁を取り除きます。**
-
-DeepViは、**End-to-EndのAIビジョンパイプライン全体**を単一のプラットフォームで処理します：データ収集（Storage）→ ラベリング（Dataset）→ ワークフロー学習（Training）→ 精密検査（Align · Inspection）→ リアルタイム推論（Inference）→ モデル改善（Review）。同じパイプラインが業種を問わず機能し、**クラス名とデータを変更するだけで**、製造、スマート農業、物流、セキュリティ、医用画像などにすぐに適用できます。
-
-<div style="text-align:center; margin:2.5rem 0 1rem;">
-<p style="margin-bottom:1rem;">ベータ期間中は無料でご利用いただけます。</p>
-{% include framework/button.html text="DeepVi ベータ版を試す" url="https://www.deepvi.app/?utm_source=vcanus_home&utm_medium=product_bottom" external=true size="large" style="primary" %}
-</div>
+どの装置で何を見たいかをお知らせいただければ、3 つの方法のうちどれが適しているかの確認から一緒に始めます。
