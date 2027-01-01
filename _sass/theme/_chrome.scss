@@ -243,6 +243,11 @@
     font-weight: 700;
     color: var(--vc-ink-2);
   }
+  // 긴 낱말(독일어 메뉴 이름 등)이 좁은 칸을 밀고 나가지 않게
+  .footer-menu a {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
   .footer-info {
     h2,
     h3 {
