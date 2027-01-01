@@ -1,0 +1,25 @@
+{%- comment -%}
+  글 목록 — 사진 없이 날짜 · 제목 · 설명 · 분류를 한 줄씩.
+  받는 값: posts(글 목록 — paginator.posts 나 site.categories 의 한 분류)
+  모습은 _sass/theme/_lists.scss 의 .list-posts. 분류 이름은 i18n.yml 의 categories.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+<ul class="list-posts">
+  {%- for post in include.posts %}
+  <li class="list-post">
+    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+    <div class="list-post__text">
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      {%- if post.description and post.description != post.title %}
+      <p>{{ post.description }}</p>
+      {%- endif %}
+    </div>
+    <span class="list-post__cat">
+      {%- for c in post.categories -%}
+        {{ T.categories[c] | default: c }}{% unless forloop.last %} · {% endunless %}
+      {%- endfor -%}
+    </span>
+    <svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </li>
+  {%- endfor %}
+</ul>

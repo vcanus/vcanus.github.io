@@ -3,7 +3,7 @@ layout: list
 title: Services
 description: "A selection of our digital services"
 permalink: "/services/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
@@ -27,6 +27,11 @@ hero:
         size: large
         outline: true
         style: "light"
+
+# 제품 묶음 이름 — 묶음은 _data/lines.yml 의 group (홈의 services.groups 와 같은 말)
+groups:
+  data: "Products that handle data"
+  motion: "Products that move equipment"
 
 grid:
   collection: "services"

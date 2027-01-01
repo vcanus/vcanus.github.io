@@ -152,15 +152,10 @@ body_classes: page-home
 {%- endif %}
 
 {%- if page.outro.enabled %}
-<section class="home-close">
-  <div class="home-wrap home-close__grid">
-    <div>
-      <h2>{{ page.outro.heading }}</h2>
-      {%- if page.outro.sub_heading %}<p>{{ page.outro.sub_heading }}</p>{% endif %}
-    </div>
-    {%- if page.outro.button %}
-    <a class="vc-btn vc-btn--paper" href="{{ page.outro.button.url | relative_url }}">{{ page.outro.button.text }}</a>
-    {%- endif %}
-  </div>
-</section>
+{% include theme/close-band.html
+  heading=page.outro.heading
+  text=page.outro.sub_heading
+  button_text=page.outro.button.text
+  button_url=page.outro.button.url
+%}
 {%- endif %}

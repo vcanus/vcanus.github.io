@@ -5,7 +5,7 @@ collection: "projects"
 title: 解决方案
 description: "我们的部分工作与项目。"
 permalink: "/projects/"
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true

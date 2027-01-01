@@ -312,3 +312,16 @@
     color: var(--vc-bg);
   }
 }
+
+// 머리말 · 바닥글의 폭을 본문 틀(.home-wrap)과 맞춘다 — 로고와 본문이 같은 왼쪽 선에서 시작한다
+.header .container,
+.footer .container,
+.bottom .container {
+  max-width: 1376px;
+  padding-left: 32px;
+  padding-right: 32px;
+  @media (max-width: 599px) {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

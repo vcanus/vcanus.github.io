@@ -1,0 +1,15 @@
+{%- comment -%}
+  블로그 분류 알약 — 「전체」와 글이 있는 분류들. active 에 지금 보는 분류 이름을 넘긴다
+  (비우면 「전체」가 켜지고, "none" 이면 아무것도 켜지 않는다).
+  머리(theme/page-head.html)의 nav 로 넘기려면 capture 로 감싸 부른다.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+<nav class="list-cats" aria-label="{{ T.blog.categories | default: 'Categories' }}">
+  <a href="{{ '/blog/' | relative_url }}"{% unless include.active %} aria-current="page"{% endunless %}>{{ T.blog.all | default: "All" }}</a>
+  {%- for category in site.categories -%}
+    {%- assign name = category | first -%}
+    {%- if category[1].size == 0 %}{% continue %}{% endif %}
+    {%- assign slug = name | slugify %}
+  <a href="{{ '/category/' | append: slug | append: '/' | relative_url }}"{% if include.active == name %} aria-current="page"{% endif %}>{{ T.categories[name] | default: name }}</a>
+  {%- endfor %}
+</nav>

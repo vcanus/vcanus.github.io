@@ -1,0 +1,27 @@
+{%- comment -%} 글 목록 쪽 넘김 — jekyll-paginate 의 paginator 를 쓴다. 모습은 _lists.scss 의 .vc-pager {%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- if paginator.total_pages > 1 %}
+<nav class="vc-pager" aria-label="{{ T.ui.page | default: 'Page' }}">
+  {%- if paginator.previous_page %}
+  <a class="vc-pager__step" rel="prev" href="{{ paginator.previous_page_path | relative_url }}"><svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>{{ T.ui.newer | default: "Newer" }}</a>
+  {%- else %}
+  <span class="vc-pager__step" aria-hidden="true"></span>
+  {%- endif %}
+  <ol>
+    {%- for n in (1..paginator.total_pages) %}
+    {%- if n == paginator.page %}
+    <li><span aria-current="page">{{ n }}</span></li>
+    {%- elsif n == 1 %}
+    <li><a href="{{ '/blog/' | relative_url }}">{{ n }}</a></li>
+    {%- else %}
+    <li><a href="{{ site.paginate_path | replace: ':num', n | append: '/' | relative_url }}">{{ n }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ol>
+  {%- if paginator.next_page %}
+  <a class="vc-pager__step vc-pager__step--next" rel="next" href="{{ paginator.next_page_path | relative_url }}">{{ T.ui.older | default: "Older" }}<svg class="vc-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  {%- else %}
+  <span class="vc-pager__step" aria-hidden="true"></span>
+  {%- endif %}
+</nav>
+{%- endif %}

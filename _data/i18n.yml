@@ -38,6 +38,17 @@ en:
     message_placeholder: "Tell us briefly about your project or inquiry. We typically respond within 1–2 business days."
     subject: "[VCANUS Website] New Contact Inquiry"
     submit: "Send Message"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "News and technical notes"
+    all: "All"
+    categories: "Categories"
+  categories:
+    "News": "News"
+    "Development": "Development"
+    "Product": "Product"
+    "Solution": "Solution"
+    "Marketing": "Marketing"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Collection"
@@ -108,6 +119,17 @@ ko:
     message_placeholder: "문의하실 내용을 자유롭게 작성해 주세요. 영업일 기준 1~2일 내에 회신드리겠습니다."
     subject: "[VCANUS 홈페이지] 신규 문의가 접수되었습니다"
     submit: "문의 보내기"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "소식과 기술 글"
+    all: "전체"
+    categories: "분류"
+  categories:
+    "News": "소식"
+    "Development": "개발"
+    "Product": "제품"
+    "Solution": "솔루션"
+    "Marketing": "마케팅"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "수집"
@@ -178,6 +200,17 @@ de:
     message_placeholder: "Beschreiben Sie kurz Ihr Projekt oder Ihre Anfrage. Wir antworten in der Regel innerhalb von 1–2 Werktagen."
     subject: "[VCANUS Website] Neue Kontaktanfrage"
     submit: "Nachricht senden"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "Neuigkeiten und technische Beiträge"
+    all: "Alle"
+    categories: "Kategorien"
+  categories:
+    "News": "Neuigkeiten"
+    "Development": "Entwicklung"
+    "Product": "Produkt"
+    "Solution": "Lösung"
+    "Marketing": "Marketing"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Erfassung"
@@ -248,6 +281,17 @@ ja:
     message_placeholder: "プロジェクトやご質問の内容を簡単にご記入ください。通常1〜2営業日以内にご返信いたします。"
     subject: "[VCANUS ウェブサイト] 新しいお問い合わせ"
     submit: "送信する"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "お知らせと技術記事"
+    all: "すべて"
+    categories: "カテゴリ"
+  categories:
+    "News": "お知らせ"
+    "Development": "開発"
+    "Product": "製品"
+    "Solution": "ソリューション"
+    "Marketing": "マーケティング"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "収集"
@@ -318,6 +362,17 @@ zh:
     message_placeholder: "请简要描述您的项目或咨询内容。我们通常会在 1–2 个工作日内回复。"
     subject: "[VCANUS 官网] 新的咨询"
     submit: "提交咨询"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "新闻与技术文章"
+    all: "全部"
+    categories: "分类"
+  categories:
+    "News": "新闻"
+    "Development": "开发"
+    "Product": "产品"
+    "Solution": "解决方案"
+    "Marketing": "营销"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "采集"
@@ -388,6 +443,17 @@ es:
     message_placeholder: "Cuéntenos brevemente sobre su proyecto o consulta. Normalmente respondemos en 1–2 días hábiles."
     subject: "[Sitio web VCANUS] Nueva consulta"
     submit: "Enviar mensaje"
+  # 블로그 목록 — 머리 설명 · 분류 알약. 분류 이름의 키는 글 front matter 의 categories 값
+  blog:
+    lead: "Noticias y artículos técnicos"
+    all: "Todo"
+    categories: "Categorías"
+  categories:
+    "News": "Noticias"
+    "Development": "Desarrollo"
+    "Product": "Producto"
+    "Solution": "Solución"
+    "Marketing": "Marketing"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Adquisición"

@@ -26,17 +26,6 @@
     }
   }
 
-  .header .container,
-  .footer .container,
-  .bottom .container {
-    max-width: 1376px;
-    padding-left: 32px;
-    padding-right: 32px;
-    @media (max-width: 599px) {
-      padding-left: 20px;
-      padding-right: 20px;
-    }
-  }
   .footer {
     border-top: 0;
   }

@@ -4,7 +4,7 @@ title: "Team"
 description: "Meet our dedicated team."
 permalink: "/team/"
 date: 2018-02-12T15:37:57+07:00
-header_transparent: true
+header_transparent: false
 
 hero:
   enabled: true
