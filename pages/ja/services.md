@@ -1,8 +1,8 @@
 ---
 lang: ja
 layout: list
-title: サービス
-description: "当社のデジタルサービスのご紹介"
+title: "製品"
+description: "時系列と画像、形状と動作 — 扱う対象ごとに製品があります。同じ構造の上にあるため、必要なだけ組み合わせられます。"
 permalink: "/services/"
 header_transparent: false
 

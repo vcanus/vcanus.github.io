@@ -2,8 +2,8 @@
 lang: zh
 layout: list
 collection: "projects"
-title: 解决方案
-description: "我们的部分工作与项目。"
+title: "解决方案"
+description: "为现场出现的问题提供解决方案。"
 permalink: "/projects/"
 header_transparent: false
 

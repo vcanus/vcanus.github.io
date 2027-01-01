@@ -2,8 +2,8 @@
 lang: de
 layout: list
 collection: "projects"
-title: Projekte
-description: "Eine Auswahl unserer Arbeiten und Projekte."
+title: "Lösungen"
+description: "Wir liefern Lösungen für die Probleme, die in der Fertigung auftreten."
 permalink: "/projects/"
 header_transparent: false
 
