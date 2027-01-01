@@ -22,55 +22,74 @@ hero:
         external: true
         fa_icon: false
         size: large
+# 본문 첫 문단을 큰 글씨로
+lead_paragraph: true
+
+# 연혁 노선 — 기록은 _data/history.yml
+history:
+  enabled: true
+  heading: "History"
+
+# 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
+outro:
+  heading: "From concept to reality, we build intelligent solutions together with you."
+  button_url: "/contact/"
 ---
 
-
-VCANUS specializes in real-time data processing, AI-driven analytics, and adaptive control systems, helping industries tackle complex challenges with data-driven solutions. Our expertise in transforming raw data into actionable insights enables smarter decision-making, advanced automation, and optimization—whether in manufacturing, education, healthcare, or beyond.
+VCANUS develops products in which data collection, preprocessing, judgment and equipment control are provided as nodes. The required functions are selected and connected, and the result runs on site as assembled; when the scope is widened, the original configuration does not have to be redesigned.
 
 
 ## Core Capabilities
 
-### 1. High-Speed, Low-Latency Data Processing & AI Models
-- **High-speed, low-latency data processing**: From fieldbus and data-infrastructure connectivity to real-time (RT) data processing and high-performance visualization — combined with edge and MLOps to ingest and process thousands of sensor/signal inputs per second at low latency. (Powered by the TSLoom time-series platform)
-- **AI-based analytics models**: Statistical and machine-learning models for forecasting, anomaly detection, and root-cause analysis, operable even by non-experts through visual workflows.
-- **Image analysis**: Combining FPGA-based high-speed image processing (frame grabbers, Gidel) with platform-based image processing (the DeepVi AI vision platform) — covering edge detection and distance/displacement through dataset and labeling, workflow-based training, alignment and measurement inspection (Align · Inspection), inference, and review.
+Our capabilities are organized by what each product handles.
 
-### 2. 3D Measurement & Inspection
+### 1. Time Series — From Collection to Judgment
+- **High-resolution collection**: Signals from PLCs, CNCs, robots and measuring instruments are received as they are, without aggregation. A single PC-class machine ingests 700,000 points per second or more. ([TSLoom](/services/tsloom/))
+- **Prediction and diagnosis**: Anomalies are detected by learning the normal state alone, and results are predicted in advance for processes in which measurement is delayed. The basis for each judgment is preserved on record.
+- **Model operation**: The performance of models in operation is evaluated continuously, and only a version that has passed comparative verification becomes a candidate for replacement.
+
+### 2. Images — From Judgment to Interpretation
+- **Measurement, alignment and anomaly detection**: Judgment is made against images of conforming parts, so inspection can begin before defect samples have been accumulated. ([DeepVi](/services/deepvi/))
+- **Classification, detection and segmentation**: Models are trained on site data, and the training configuration is changed in the workflow without modifying code.
+- **Vision-language models**: Without additional training, an image is received as a description and compared with conditions defined in advance.
+
+### 3. Shape and Motion — From Measurement to Control
+- **Path generation**: Machining paths and measurement paths are generated from the design geometry and verified on screen before production. ([ViaLoom](/services/vialoom/))
+- **Shape generation and comparison**: A 3D shape is generated from measured points, and its deviation from the design is calculated.
+- **Integrated cell control**: Robots, measuring instruments and motion devices are controlled directly from a 3D view, and unit motions are combined into a single sequence. ([VURT-X](/services/vurtx/))
+- **Real-time digital twin**: The state of equipment and sensors is displayed in real time, and sequences are verified by simulation before they are executed.
+
+### 4. Measurement and Inspection Equipment
 - **3D shape measurement**: High-density 3D digitization with ZEISS ATOS optical scanners and 3D profile sensors.
-- **3D displacement & strain measurement**: Full-field 3D displacement and strain measurement with ZEISS ARAMIS.
-- **In-situ shape inspection**: Robot/AMR-based measurement directly on the production floor, using data stitching and registration to inspect the full shape of large objects. (RoboScan)
-- **Digital twin**: Pre-validation and simulation of measurement sequences in a virtual environment.
-
-### 3. Intelligent Control & Patterning Systems
-- **High-speed synchronized control**: Multi-axis high-speed synchronized control, including 3D OTF (On-The-Fly) control, for real-time precision tasks.
-- **Intelligent path generation**: Automatic optimal-path generation for robots, lasers, and automated systems, validated with digital twins. (ViaLoom)
-- **Laser patterning systems**: 2D/3D patterning and material removal / circuit patterning for FPD and semiconductor manufacturing and machining processes.
-- **Adaptive systems**: Real-time adaptive control and hybrid PID + AI self-optimization for stable, efficient operation. (VURT-X)
+- **3D displacement and strain measurement**: Full-field 3D displacement and strain measurement with ZEISS ARAMIS.
+- **In-situ shape inspection**: Robot- and AMR-based measurement directly on the production floor, with data stitching and registration to inspect the full shape of large objects. (RoboScan)
+- **High-speed image processing**: High-speed image processing with FPGA-based frame grabbers (Gidel).
 
 
-## Why VCANUS?
-- Proven Expertise: Successfully deployed in manufacturing, robotics, and industrial automation, delivering measurable improvements such as up to 20% efficiency gains and prediction accuracy of up to 98% in select applications.
-- Scalable Solutions: From single-machine pilots to enterprise-wide systems.
-- Cross-Industry Potential: Core technologies adaptable to education (e.g., AI tutoring systems), healthcare (e.g., medical imaging analysis), and more.
+## Why VCANUS
+- **Functions already in place are combined**: Functions from collection through control are prepared as nodes; they are selected and connected rather than developed anew.
+- **The configuration holds as the scope widens**: Whether the work begins with a single machine or extends to several plants, the original configuration is not redesigned.
+- **AI is optional**: Operation is possible on rules alone, and AI can be added where it is needed.
+- **People decide, and the basis is recorded**: The criteria applied, the values at that moment and the history of actions are preserved together.
+- **We add to the existing framework**: Our products connect bidirectionally with systems already in operation and extend their functions.
+- **Proven expertise**: Deployed in manufacturing, robotics and industrial automation, with efficiency gains of up to 20% and prediction accuracy of up to 98% in select applications.
 
 
-## Our Platforms
+## Products
 
-| Platform | Key Function | Applications |
+Each of the four products can be used on its own, or together with the others.
+
+| Product | Description | What it handles |
 |---|---|---|
-| TSLoom | Real-time time-series data analysis | Monitoring, predictive maintenance, quality control |
-| DeepVi | AI-based vision analytics | Defect detection & classification, precision inspection (measurement, code reading) |
-| VURT-X | Adaptive control & feedback systems | Robotics, process optimization |
-| ViaLoom | 3D scanning & path planning | Automation, precision tasks |
+| [TSLoom](/services/tsloom/) | Industrial workflow platform | Time series — equipment signals and process data |
+| [DeepVi](/services/deepvi/) | Industrial vision platform | Images — measurement, inspection, interpretation |
+| [VURT-X](/services/vurtx/) | Integrated manufacturing cell control platform | Motion — robots, measuring instruments, motion devices |
+| [ViaLoom](/services/vialoom/) | Integrated machining and measurement CAM platform | Shape — machining paths and measurement paths |
 
 
 ## Beyond Manufacturing
-Our data processing and AI capabilities are also applied in:
-- Education: Automated grading, personalized learning analytics.
-- Healthcare: Medical image analysis, predictive diagnostics.
-- Smart Cities: Traffic pattern analysis, infrastructure monitoring.
 
-Let’s build intelligent solutions together—from concept to reality.
-<br>
-📧 info@vcanus.com
-
+The structure of the products is not bound to a particular industry. It is applied in the same manner in the following fields.
+- **Aviation and flight data**: Using public flight data, we have built an example that receives aircraft positions in real time and diagnoses route deviation and abnormal states.
+- **Safety and security monitoring**: Conditions such as missing protective equipment, intrusion and loitering are judged from video and recorded, and the same structure serves security monitoring.
+- **Medical imaging**: Detection, classification and segmentation are applied to the analysis of medical images.

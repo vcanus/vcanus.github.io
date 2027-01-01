@@ -23,55 +23,74 @@ hero:
         external: true
         fa_icon: false
         size: large
+# 본문 첫 문단을 큰 글씨로
+lead_paragraph: true
+
+# 연혁 노선 — 기록은 _data/history.yml
+history:
+  enabled: true
+  heading: "Meilensteine"
+
+# 끝의 문의 띠 (버튼 글자는 i18n.yml 의 ui.contact)
+outro:
+  heading: "Vom Konzept bis zur Umsetzung entwickeln wir intelligente Lösungen gemeinsam mit Ihnen."
+  button_url: "/contact/"
 ---
 
-
-VCANUS ist spezialisiert auf Echtzeit-Datenverarbeitung, KI-gestützte Analytik und adaptive Regelungssysteme und unterstützt Industrien dabei, komplexe Herausforderungen mit datengetriebenen Lösungen zu meistern. Unsere Expertise, Rohdaten in verwertbare Erkenntnisse zu verwandeln, ermöglicht fundiertere Entscheidungen, fortschrittliche Automatisierung und Optimierung – ob in der Fertigung, im Bildungswesen, im Gesundheitswesen oder darüber hinaus.
+VCANUS entwickelt Produkte, in denen Erfassung, Vorverarbeitung, Beurteilung und Gerätesteuerung als Nodes bereitstehen. Die benötigten Funktionen werden ausgewählt und verbunden und laufen anschließend unverändert im Betrieb; auch bei einer Ausweitung des Umfangs muss die ursprüngliche Konfiguration nicht neu entworfen werden.
 
 
 ## Kernkompetenzen
 
-### 1. Hochgeschwindigkeits-Datenverarbeitung mit geringer Latenz & KI-Modelle
-- **Hochgeschwindigkeits-Datenverarbeitung mit geringer Latenz**: Von der Anbindung an Feldbusse und Dateninfrastruktur über Echtzeit-Datenverarbeitung (RT) bis zur leistungsstarken Visualisierung – kombiniert mit Edge und MLOps, um Tausende Sensor- und Signaleingänge pro Sekunde mit geringer Latenz zu erfassen und zu verarbeiten. (Basierend auf der Zeitreihen-Plattform TSLoom)
-- **KI-basierte Analysemodelle**: Statistische Modelle und Machine-Learning-Modelle für Prognose, Anomalieerkennung und Ursachenanalyse – dank visueller Workflows auch von Nicht-Experten bedienbar.
-- **Bildanalyse**: Kombination aus FPGA-basierter Hochgeschwindigkeits-Bildverarbeitung (Framegrabber, Gidel) und plattformbasierter Bildverarbeitung (die KI-Vision-Plattform DeepVi) – von Kantenerkennung und Abstands-/Verschiebungsmessung über Datensatz und Labeling, Workflow-basiertes Training, Ausrichtungs- und Messprüfung (Align · Inspection) und Inferenz bis zum Review.
+Unsere Kompetenzen gliedern sich danach, was das jeweilige Produkt verarbeitet.
 
-### 2. 3D-Messtechnik & Prüfung
+### 1. Zeitreihen – von der Erfassung bis zur Beurteilung
+- **Hochauflösende Erfassung**: Signale von SPS, CNC, Robotern und Messgeräten werden ohne Aggregation unverändert übernommen. Ein einzelner Rechner der PC-Klasse nimmt 700.000 Punkte pro Sekunde oder mehr auf. ([TSLoom](/services/tsloom/))
+- **Prognose und Diagnose**: Anomalien werden erkannt, indem ausschließlich der Normalzustand gelernt wird; bei Prozessen mit verzögerter Messung werden die Ergebnisse vorab prognostiziert. Die Grundlage jeder Beurteilung bleibt dokumentiert.
+- **Modellbetrieb**: Die Leistung der eingesetzten Modelle wird fortlaufend bewertet; nur eine Version, die die vergleichende Prüfung bestanden hat, kommt für den Austausch in Betracht.
+
+### 2. Bilder – von der Beurteilung bis zur Interpretation
+- **Messung, Ausrichtung und Anomalieerkennung**: Beurteilt wird anhand von Bildern einwandfreier Teile, sodass die Prüfung beginnen kann, bevor Fehlerbeispiele gesammelt wurden. ([DeepVi](/services/deepvi/))
+- **Klassifikation, Detektion und Segmentierung**: Modelle werden mit Daten aus dem Betrieb trainiert; die Trainingskonfiguration wird im Workflow geändert, ohne Code anzupassen.
+- **Vision-Language-Modelle**: Ohne zusätzliches Training wird ein Bild als Beschreibung übernommen und mit vorab festgelegten Bedingungen abgeglichen.
+
+### 3. Form und Bewegung – von der Messung bis zur Steuerung
+- **Bahngenerierung**: Bearbeitungs- und Messbahnen werden aus der Konstruktionsgeometrie erzeugt und vor der Fertigung am Bildschirm geprüft. ([ViaLoom](/services/vialoom/))
+- **Formerzeugung und Vergleich**: Aus den gemessenen Punkten wird eine 3D-Form erzeugt und ihre Abweichung von der Konstruktion berechnet.
+- **Integrierte Zellensteuerung**: Roboter, Messgeräte und Bewegungseinheiten werden unmittelbar aus der 3D-Ansicht gesteuert; Einzelbewegungen werden zu einer Sequenz zusammengeführt. ([VURT-X](/services/vurtx/))
+- **Digitaler Zwilling in Echtzeit**: Der Zustand von Anlagen und Sensoren wird in Echtzeit dargestellt; Sequenzen werden vor der Ausführung per Simulation geprüft.
+
+### 4. Mess- und Prüftechnik
 - **3D-Formmessung**: Hochauflösende 3D-Digitalisierung mit optischen Scannern ZEISS ATOS und 3D-Profilsensoren.
-- **3D-Verschiebungs- & Dehnungsmessung**: Vollfeldmessung von 3D-Verschiebung und Dehnung mit ZEISS ARAMIS.
-- **Formprüfung vor Ort**: Roboter-/AMR-basierte Messung direkt in der Produktion; mittels Daten-Stitching und Registrierung wird die vollständige Form großer Objekte geprüft. (RoboScan)
-- **Digitaler Zwilling**: Vorabvalidierung und Simulation von Messabläufen in einer virtuellen Umgebung.
-
-### 3. Intelligente Steuerungs- & Strukturierungssysteme
-- **Hochgeschwindigkeits-Synchronsteuerung**: Mehrachsige, hochdynamische Synchronsteuerung, einschließlich 3D-OTF-Steuerung (On-The-Fly), für Präzisionsaufgaben in Echtzeit.
-- **Intelligente Bahngenerierung**: Automatische Generierung optimaler Bahnen für Roboter, Laser und automatisierte Systeme, validiert mit digitalen Zwillingen. (ViaLoom)
-- **Laserstrukturierungssysteme**: 2D/3D-Strukturierung sowie Materialabtrag und Leiterbahnstrukturierung für FPD- und Halbleiterfertigung und Bearbeitungsprozesse.
-- **Adaptive Systeme**: Adaptive Echtzeitregelung und hybride Selbstoptimierung aus PID + KI für einen stabilen, effizienten Betrieb. (VURT-X)
+- **3D-Verschiebungs- und Dehnungsmessung**: Vollfeldmessung von 3D-Verschiebung und Dehnung mit ZEISS ARAMIS.
+- **Formprüfung vor Ort**: Roboter- und AMR-basierte Messung direkt in der Produktion; mittels Daten-Stitching und Registrierung wird die vollständige Form großer Objekte geprüft. (RoboScan)
+- **Hochgeschwindigkeits-Bildverarbeitung**: Hochgeschwindigkeits-Bildverarbeitung mit FPGA-basierten Framegrabbern (Gidel).
 
 
-## Warum VCANUS?
-- Bewährte Expertise: Erfolgreich in Fertigung, Robotik und Industrieautomation eingesetzt, mit messbaren Verbesserungen wie bis zu 20 % Effizienzsteigerung und einer Prognosegenauigkeit von bis zu 98 % in ausgewählten Anwendungen.
-- Skalierbare Lösungen: Vom Pilotprojekt an einer einzelnen Maschine bis zu unternehmensweiten Systemen.
-- Branchenübergreifendes Potenzial: Kerntechnologien, die sich auf Bildung (z. B. KI-Tutorsysteme), Gesundheitswesen (z. B. Analyse medizinischer Bilder) und weitere Bereiche übertragen lassen.
+## Warum VCANUS
+- **Vorhandene Funktionen werden kombiniert**: Die Funktionen von der Erfassung bis zur Steuerung liegen als Nodes vor; sie werden ausgewählt und verbunden, nicht neu entwickelt.
+- **Die Konfiguration bleibt bei größerem Umfang bestehen**: Ob mit einer einzelnen Anlage begonnen oder auf mehrere Werke erweitert wird – die ursprüngliche Konfiguration wird nicht neu entworfen.
+- **KI ist optional**: Der Betrieb ist allein mit Regeln möglich; KI kann dort ergänzt werden, wo sie benötigt wird.
+- **Menschen entscheiden, die Grundlage wird dokumentiert**: Die angewandten Kriterien, die Werte zu diesem Zeitpunkt und der Verlauf der Maßnahmen bleiben gemeinsam erhalten.
+- **Wir ergänzen das Bestehende**: Unsere Produkte werden bidirektional mit bereits betriebenen Systemen verbunden und erweitern deren Funktionen.
+- **Bewährte Expertise**: In Fertigung, Robotik und Industrieautomation eingesetzt, mit bis zu 20 % Effizienzsteigerung und einer Prognosegenauigkeit von bis zu 98 % in ausgewählten Anwendungen.
 
 
-## Unsere Plattformen
+## Produkte
 
-| Plattform | Kernfunktion | Anwendungen |
+Jedes der vier Produkte kann einzeln oder gemeinsam mit den anderen eingesetzt werden.
+
+| Produkt | Beschreibung | Gegenstand |
 |---|---|---|
-| TSLoom | Echtzeit-Analyse von Zeitreihendaten | Monitoring, vorausschauende Wartung, Qualitätskontrolle |
-| DeepVi | KI-basierte Vision-Analytik | Fehlererkennung & -klassifizierung, Präzisionsprüfung (Messung, Code-Lesen) |
-| VURT-X | Adaptive Regelungs- & Feedbacksysteme | Robotik, Prozessoptimierung |
-| ViaLoom | 3D-Scanning & Bahnplanung | Automatisierung, Präzisionsaufgaben |
+| [TSLoom](/services/tsloom/) | Industrielle Workflow-Plattform | Zeitreihen – Anlagensignale und Prozessdaten |
+| [DeepVi](/services/deepvi/) | Industrielle Vision-Plattform | Bilder – Messung, Prüfung, Interpretation |
+| [VURT-X](/services/vurtx/) | Plattform zur integrierten Steuerung von Fertigungszellen | Bewegung – Roboter, Messgeräte, Bewegungseinheiten |
+| [ViaLoom](/services/vialoom/) | Integrierte CAM-Plattform für Bearbeitung und Messung | Form – Bearbeitungs- und Messbahnen |
 
 
 ## Über die Fertigung hinaus
-Unsere Kompetenzen in Datenverarbeitung und KI kommen auch hier zum Einsatz:
-- Bildung: Automatisierte Bewertung, personalisierte Lernanalytik.
-- Gesundheitswesen: Analyse medizinischer Bilder, prädiktive Diagnostik.
-- Smart Cities: Analyse von Verkehrsmustern, Überwachung von Infrastruktur.
 
-Lassen Sie uns gemeinsam intelligente Lösungen entwickeln – vom Konzept bis zur Umsetzung.
-<br>
-📧 info@vcanus.com
-
+Der Aufbau der Produkte ist nicht an eine bestimmte Branche gebunden. Er wird in den folgenden Bereichen in gleicher Weise angewendet.
+- **Luftfahrt- und Flugdaten**: Anhand öffentlicher Flugdaten haben wir ein Beispiel aufgebaut, das Flugzeugpositionen in Echtzeit empfängt und Routenabweichungen sowie auffällige Zustände diagnostiziert.
+- **Sicherheits- und Schutzüberwachung**: Bedingungen wie fehlende Schutzausrüstung, unbefugtes Betreten und Verweilen werden anhand von Videobildern beurteilt und dokumentiert; derselbe Aufbau dient der Sicherheitsüberwachung.
+- **Medizinische Bildgebung**: Detektion, Klassifikation und Segmentierung werden auf die Analyse medizinischer Bilder angewendet.

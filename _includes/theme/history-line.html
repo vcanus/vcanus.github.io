@@ -1,0 +1,26 @@
+{%- comment -%}
+  연혁 노선 — 해를 역으로, 그해의 기록을 그 아래에 둔다. 끝의 점선은 이어질 자리.
+  기록은 _data/history.yml (minor: true 인 항목은 내보내지 않는다), 모습은 _sass/theme/_about.scss 의 .history.
+  받는 값: heading(구역 제목)
+{%- endcomment -%}
+{%- assign lang = site.active_lang | default: "en" -%}
+{%- assign years = site.data.history | where_exp: "e", "e.minor != true" | sort: "date" | group_by_exp: "e", "e.date | slice: 0, 4" -%}
+<section class="history">
+  <div class="home-wrap">
+    {%- if include.heading %}
+    <h2 class="home-h2">{{ include.heading }}</h2>
+    {%- endif %}
+    <ol class="history__line">
+      {%- for y in years %}
+      <li class="history__year">
+        <h3><i class="vc-st vc-st--shared" aria-hidden="true"></i>{{ y.name }}</h3>
+        <ul>
+          {%- for e in y.items %}
+          <li><time datetime="{{ e.date }}">{{ e.date | slice: 5, 5 | replace: "-", "." }}</time><span>{{ e[lang] | default: e.en }}</span></li>
+          {%- endfor %}
+        </ul>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>

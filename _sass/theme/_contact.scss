@@ -1,0 +1,161 @@
+// 문의 페이지 (2027-01-01, 노선도 디자인)
+//
+// 구조: _layouts/contact.html, 폼은 _includes/theme/contact-form.html.
+// 입력 칸은 먹색 테두리의 둥근 칸, 보내기는 문의 행동의 색(붉은 주황) 알약 하나.
+
+.contact-body {
+  --rule-soft: color-mix(in srgb, var(--vc-ink) 16%, transparent);
+  padding: 56px 0 128px;
+  font-family: var(--vc-font);
+  color: var(--vc-ink);
+  -webkit-font-smoothing: antialiased;
+  @media (max-width: 899px) {
+    padding: 40px 0 88px;
+  }
+  .content {
+    margin-bottom: 36px;
+  }
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  column-gap: 96px;
+  align-items: start;
+  @media (max-width: 1099px) {
+    column-gap: 56px;
+  }
+  @media (max-width: 899px) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 64px;
+  }
+}
+
+// ── 폼 ─────────────────────────────────────────────────────────
+.vc-form {
+  display: grid;
+  gap: 26px;
+  max-width: 760px;
+  margin: 0;
+  > .vc-btn {
+    justify-self: start;
+    margin-top: 6px;
+    cursor: pointer;
+  }
+}
+.vc-form__row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 24px;
+  @media (max-width: 599px) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.vc-field {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+  label {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.3;
+    color: var(--vc-ink);
+  }
+  input,
+  textarea {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1.5px solid var(--vc-ink);
+    border-radius: 12px;
+    background-color: var(--vc-bg);
+    font-family: inherit;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--vc-ink);
+    caret-color: var(--vc-link);
+    appearance: none;
+    transition: background-color 0.18s ease-out;
+    &::placeholder {
+      color: var(--vc-ink-2);
+      opacity: 1;
+    }
+    &:hover {
+      background-color: var(--vc-tint);
+    }
+    &:focus-visible {
+      background-color: var(--vc-bg);
+      outline: 3px solid var(--vc-link);
+      outline-offset: 2px;
+    }
+    // 써 본 뒤에도 비었거나 형식이 틀린 칸
+    &:user-invalid {
+      border-color: var(--vc-flame);
+      border-width: 2px;
+    }
+  }
+  textarea {
+    min-height: 190px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+}
+
+// ── 연락처 ─────────────────────────────────────────────────────
+.contact-info {
+  h2 {
+    margin: 0;
+    padding-top: 16px;
+    border-top: 1.5px solid var(--vc-ink);
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -0.012em;
+    color: var(--vc-ink);
+  }
+  dl {
+    margin: 10px 0 0;
+    > div {
+      padding: 18px 0;
+      & + div {
+        border-top: 1px solid var(--rule-soft);
+      }
+    }
+  }
+  dt {
+    font-size: 15px;
+    font-weight: 650;
+    color: var(--vc-ink-2);
+  }
+  dd {
+    margin: 5px 0 0;
+    font-size: 18px;
+    font-weight: 550;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+    a {
+      color: var(--vc-ink);
+      text-decoration: underline;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+      transition: color 0.18s ease-out;
+      &:hover {
+        color: var(--vc-link);
+      }
+      &:focus-visible {
+        outline: 3px solid var(--vc-link);
+        outline-offset: 3px;
+        border-radius: 3px;
+      }
+    }
+  }
+}
+.contact-info__map {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 16px;
+  font-weight: 650;
+}

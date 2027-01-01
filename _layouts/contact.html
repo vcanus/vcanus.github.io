@@ -2,61 +2,55 @@
 layout: default
 body_classes: page-contact
 ---
+{%- comment -%}
+  문의 — 공통 머리, 왼쪽에 폼, 오른쪽에 연락처. 폼 문구 · 연락처 이름표는 _data/i18n.yml(form · contact · footer.contact_us),
+  연락처 값은 _data/contact.yml, 머리 설명은 각 언어 contact.md 의 description. 모습은 _sass/theme/_contact.scss.
+{%- endcomment -%}
+{%- assign T = site.data.i18n[site.active_lang] | default: site.data.i18n.en -%}
+{%- assign C = site.data.contact -%}
+{% include theme/page-head.html title=page.title lead=page.description %}
 
-{% if page.hero.enabled %}
-  {% include framework/hero.html 
-    heading=page.hero.heading
-    sub_heading=page.hero.sub_heading
-    text_color=page.hero.text_color
-    background_image=page.hero.background_image
-    background_image_blend_mode=page.hero.background_image_blend_mode
-    background_color=page.hero.background_color
-    background_gradient=page.hero.background_gradient
-    fullscreen_mobile=page.hero.fullscreen_mobile
-    fullscreen_desktop=page.hero.fullscreen_desktop
-    height=page.hero.height
-    buttons=page.hero.buttons
-  %}
-{% else %}
-  <div class="section">
-    <div class="container">
-    {% include framework/title.html
-      fa_icon=page.fa_icon
-      icon=page.icon
-      title=page.title
-      description=page.description
-      image=page.image
-    %}
+<div class="contact-body">
+  <div class="home-wrap contact-grid">
+    <div class="contact-main">
+      {%- assign body = content | strip_newlines -%}
+      {%- if body != "" %}
+      {% include theme/prose.html body=content %}
+      {%- endif %}
+      {%- if site.contact_form.use_netlify_form %}
+        {% include framework/form-contact-netlify.html %}
+      {%- elsif site.contact_form.use_formspree_form and site.contact_form.formspree_endpoint %}
+        {% include theme/contact-form.html %}
+      {%- endif %}
     </div>
-  </div>
-{% endif %}
 
-{% assign content = content %}
-{% if content != "" %}
-  <div class="section pt-0">
-    <div class="container">
-      <div class="row justify-content-start">
-        <div class="col-12 col-lg-8">
-          <div class="content">{{ content }}</div>
+    <aside class="contact-info">
+      <h2>{{ T.footer.contact_us | default: "Contact Us" }}</h2>
+      <dl>
+        {%- if C.email %}
+        <div>
+          <dt>{{ T.contact.email | default: "Email" | remove: ":" | remove: "：" }}</dt>
+          <dd><a href="mailto:{{ C.email }}">{{ C.email }}</a></dd>
         </div>
-      </div>
-    </div>
-  </div>
-{% endif %}
-
-<div class="section pt-0">
-  <div class="container">
-    <div class="row justify-content-start">
-      <div class="col-12 col-lg-8">
-        {% if site.contact_form.use_netlify_form %}
-          {% include framework/form-contact-netlify.html %}
-        {% elsif site.contact_form.use_formspree_form and site.contact_form.formspree_endpoint %}
-          {% include framework/form-contact-formspree.html %}
-        {% endif %}
-      </div>
-      <div class="col-12 col-lg-4">
-        {% include framework/contact.html %}
-      </div>
-    </div>
+        {%- endif %}
+        {%- if C.phone %}
+        <div>
+          <dt>{{ T.contact.phone | default: "Phone" | remove: ":" | remove: "：" }}</dt>
+          <dd><a href="tel:{{ C.phone | remove: ' ' | remove: '-' }}">{{ C.phone }}</a></dd>
+        </div>
+        {%- endif %}
+        {%- if C.address %}
+        <div>
+          <dt>{{ T.contact.address_label | default: "Address" | remove: ":" | remove: "：" }}</dt>
+          <dd>
+            {{ T.contact.address | default: C.address }}
+            {%- if C.map_link %}
+            <a class="contact-info__map" href="{{ C.map_link }}" target="_blank" rel="noreferrer">{{ T.contact.view_map | default: "View map" | remove: "(" | remove: ")" | remove: "（" | remove: "）" }}</a>
+            {%- endif %}
+          </dd>
+        </div>
+        {%- endif %}
+      </dl>
+    </aside>
   </div>
 </div>

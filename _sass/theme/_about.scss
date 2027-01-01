@@ -1,0 +1,155 @@
+// 소개 페이지 — 큰 첫 문단과 연혁 노선 (2027-01-01, 노선도 디자인)
+//
+// 본문은 공통 본문 틀(_page.scss). 연혁은 _includes/theme/history-line.html, 기록은 _data/history.yml.
+
+// 본문 첫 문단을 소개 글로 키운다 (front matter 의 lead_paragraph)
+.page-body--lead .content > p:first-child {
+  max-width: 32em;
+  margin-bottom: 8px;
+  font-size: clamp(1.25rem, 1.05rem + 0.9vw, 1.625rem);
+  font-weight: 560;
+  line-height: 1.6;
+  letter-spacing: -0.012em;
+}
+// 본문 아래에 연혁 · 문의 띠가 이어질 때는 아래 여백을 그쪽에 맡긴다
+.page-body--flush {
+  padding-bottom: 0;
+}
+
+// ── 연혁 = 노선 ────────────────────────────────────────────────
+// 해가 역(긴 알약)이고, 선은 줄을 바꿔 가며 이어진다. 마지막 해 뒤의 점선은 이어질 자리.
+.history {
+  --gap-x: 40px;
+  padding-top: 112px;
+  // 긴 낱말(독일어 등)이 칸이나 화면을 밀고 나가지 않게
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  font-family: var(--vc-font);
+  color: var(--vc-ink);
+  -webkit-font-smoothing: antialiased;
+  @media (max-width: 899px) {
+    padding-top: 76px;
+  }
+}
+.history__line {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 64px var(--gap-x);
+  margin: 48px 0 0;
+  padding: 0;
+  list-style: none;
+  // 줄 끝의 선이 본문 폭을 넘지 않게 자른다
+  overflow: hidden;
+  @media (max-width: 1099px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.history__year {
+  position: relative;
+  min-width: 0;
+  padding-top: 50px;
+  // 이 해에서 다음 해까지의 선
+  &::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 8px;
+    right: calc(-1 * var(--gap-x) - 8px);
+    height: 8px;
+    border-radius: 4px 0 0 4px;
+    background-color: var(--vc-ink);
+  }
+  &:last-child::before {
+    right: auto;
+    width: 96px;
+    border-radius: 4px;
+  }
+  &:last-child::after {
+    content: "";
+    position: absolute;
+    top: 14px;
+    left: 116px;
+    width: min(132px, calc(100% - 116px));
+    border-top: 4px dashed var(--vc-ink-2);
+  }
+  h3 {
+    margin: 0;
+    font-family: inherit;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    font-variant-numeric: tabular-nums;
+    color: var(--vc-ink);
+    .vc-st {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: var(--vc-bg);
+    }
+  }
+  ul {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: grid;
+    grid-template-columns: 50px minmax(0, 1fr);
+    column-gap: 10px;
+    align-items: baseline;
+    padding: 9px 0;
+    font-size: 16.5px;
+    line-height: 1.5;
+  }
+  time {
+    font-size: 15px;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+    color: var(--vc-ink-2);
+  }
+  // 좁은 화면: 선이 왼쪽에서 아래로 내려간다
+  @media (max-width: 699px) {
+    padding: 0 0 40px 40px;
+    &::before,
+    &:last-child::before {
+      top: 8px;
+      bottom: -8px;
+      left: 4px;
+      right: auto;
+      width: 8px;
+      height: auto;
+      border-radius: 4px 4px 0 0;
+    }
+    &:last-child {
+      padding-bottom: 72px;
+    }
+    &:last-child::before {
+      bottom: 64px;
+      border-radius: 4px;
+    }
+    &:last-child::after {
+      top: auto;
+      bottom: 0;
+      left: 6px;
+      width: 0;
+      height: 52px;
+      border-top: 0;
+      border-left: 4px dashed var(--vc-ink-2);
+    }
+    h3 {
+      font-size: 28px;
+      line-height: 32px;
+    }
+    ul {
+      margin-top: 10px;
+    }
+  }
+}
+@media (max-width: 699px) {
+  .history__line {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    overflow: visible;
+  }
+}
