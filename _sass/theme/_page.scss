@@ -157,6 +157,16 @@
     border-radius: 14px;
   }
 }
+// 솔루션 대표 그림 — 판 없이 머리 아래에 바로 놓고, 그 아래를 먹색 실선으로 맺는다
+.page-head__fig {
+  margin-top: 56px;
+  padding-bottom: 48px;
+  border-bottom: 1.5px solid var(--vc-ink);
+  @media (max-width: 699px) {
+    margin-top: 36px;
+    padding-bottom: 32px;
+  }
+}
 .page-head--post {
   h1 {
     max-width: 22em;
