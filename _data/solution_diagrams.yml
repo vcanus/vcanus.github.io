@@ -179,7 +179,7 @@ coating-setup:
     title: "세 가지 데이터를 하나의 시각에 맞춥니다"
     sub: "두께는 코터에서 떨어진 자리에서 측정됩니다"
     cols:
-      - { title: "공정 데이터", lines: ["설비 제어기(PLC)에서", "유량 · 피딩 속도 · 코팅 갭"] }
+      - { title: "공정 데이터", lines: ["설비 제어기(PLC)에서", "유량 · 라인 속도 · 코팅 갭"] }
       - { title: "메니스커스 영상", lines: ["코터 측면의 카메라에서", "각도 · 거리 · 면적으로 변환"] }
       - { title: "코팅 두께", lines: ["하류의 측정기에서", "예측하려는 값"] }
     key: ["코팅 전 기재", "코팅된 기재", "카메라가 관찰하는 자리"]
@@ -238,3 +238,81 @@ coating-loop:
       - { title: "형상 감지", lines: ["상류 · 하류의 각도", "비드의 길이 · 면적"] }
       - { title: "두께 예측", lines: ["형상 특징과 공정 데이터로", "측정기보다 먼저"] }
       - { title: "제어 변수 추천", lines: ["공급 유량을", "목표 두께에 맞추어"] }
+
+# 적용 사례 글 (collections/_posts/2027-01-02-haccp-standards*.md)
+haccp-lines:
+  en:
+    title: "Different products, the same stations"
+    sub: "Standards are prepared for each station, and a product takes the ones it passes through"
+    cols:
+      - { title: "Washing · sanitizing", lines: ["Time · flow rate", "Concentration · water change"] }
+      - { title: "Heating · pasteurization", lines: ["Core temperature", "Holding time"] }
+      - { title: "Foreign matter", lines: ["Metal detection", "Filtration"] }
+      - { title: "Chilled storage", lines: ["Product temperature", "Room temperature"] }
+    key: ["Salad", "Ready-to-cook food", "Milk"]
+  ko:
+    title: "제품은 달라도 같은 역을 지납니다"
+    sub: "역마다 기준을 준비해 두고, 제품은 지나는 역의 기준을 받습니다"
+    cols:
+      - { title: "세척 · 소독", lines: ["시간 · 유량", "농도 · 물 교체"] }
+      - { title: "가열 · 살균", lines: ["제품 중심온도", "유지 시간"] }
+      - { title: "이물 관리", lines: ["금속 검출", "여과"] }
+      - { title: "냉장 보관", lines: ["품온", "실내 온도"] }
+    key: ["샐러드", "즉석조리식품", "우유"]
+
+haccp-standard:
+  en:
+    title: "A standard returns to itself through verification"
+    sub: "Records from operation become the basis for revising the standard"
+    cols:
+      - { title: "Process standard", lines: ["Control items · collection", "Corrective action"] }
+      - { title: "Product confirmation", lines: ["Critical limit", "Operating limit"] }
+      - { title: "Line operation", lines: ["Continuous collection · judgment", "Notice · batch hold"] }
+      - { title: "Record · verification", lines: ["Signature · batch history", "Margin by process"] }
+  ko:
+    title: "기준은 검증을 거쳐 다시 기준으로 돌아옵니다"
+    sub: "운영하며 쌓인 기록이 기준을 개정하는 근거가 됩니다"
+    cols:
+      - { title: "공정별 기준", lines: ["관리 항목 · 수집 방법", "개선조치 절차"] }
+      - { title: "제품별 확정", lines: ["한계기준", "운영 기준"] }
+      - { title: "라인 운영", lines: ["연속 수집 · 판정", "알림 · 배치 보류"] }
+      - { title: "기록 · 검증", lines: ["서명 · 배치 이력", "공정별 여유"] }
+
+# 적용 사례 글 (collections/_posts/2027-01-02-haccp-operation*.md)
+haccp-batch:
+  en:
+    title: "Production and HACCP meet at every step"
+    sub: "One batch links both records from work order to shipping"
+    cols:
+      - { title: "Work order", lines: ["Batch created", "Standards loaded"] }
+      - { title: "Ingredient input", lines: ["Ingredient lot", "Receiving inspection"] }
+      - { title: "Process · inspection", lines: ["Results", "CCP judgment"] }
+      - { title: "Shipping", lines: ["Destination", "Approval"] }
+    key: ["Production record (MES)", "HACCP record"]
+  ko:
+    title: "생산과 HACCP 이 단계마다 만납니다"
+    sub: "배치 하나가 작업지시부터 출하까지 두 기록을 잇습니다"
+    cols:
+      - { title: "작업지시", lines: ["배치 생성", "기준 불러오기"] }
+      - { title: "원료 투입", lines: ["원료 로트", "입고 검사"] }
+      - { title: "공정 · 검사", lines: ["생산 실적", "중요관리점 판정"] }
+      - { title: "출하", lines: ["출하처", "출하 승인"] }
+    key: ["생산 기록 (MES)", "HACCP 기록"]
+
+haccp-margin:
+  en:
+    title: "Act before the limit is reached"
+    sub: "The prediction shows where the value is heading, and the action turns it back"
+    cols:
+      - { title: "Normal operation", lines: ["Running near the target"] }
+      - { title: "Decline detected", lines: ["Time to reach the limit predicted", "Person in charge notified"] }
+      - { title: "Recovered", lines: ["Conditions adjusted", "Batch stays normal"] }
+    key: ["Measured", "Predicted", "Operating limit", "Critical limit"]
+  ko:
+    title: "기준에 닿기 전에 조치합니다"
+    sub: "예측이 값의 방향을 알려 주고, 조치가 그 방향을 되돌립니다"
+    cols:
+      - { title: "정상 운전", lines: ["목표값 가까이에서 운전"] }
+      - { title: "하락 감지", lines: ["기준 도달 시각을 예측", "담당자에게 알림"] }
+      - { title: "조치 후 회복", lines: ["공정 조건 조정", "배치는 정상 유지"] }
+    key: ["측정값", "예측값", "운영 기준", "한계기준"]
