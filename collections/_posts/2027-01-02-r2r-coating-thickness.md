@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Predicting roll-to-roll coating thickness — starting from the process principle, selecting variables with data"
+title: "Predicting roll-to-roll coating thickness"
 date: 2027-01-02T00:00:00+09:00
 authors: ["SG Lee"]
 categories: ["Application"]

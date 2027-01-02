@@ -2,7 +2,7 @@
 lang: ko
 permalink: /blog/2027-01-02-r2r-coating-thickness/
 layout: post
-title: "롤투롤 코팅 두께 예측 — 공정 원리에서 출발해 데이터로 변수를 선정한 과정"
+title: "롤투롤 코팅 두께 예측"
 date: 2027-01-02T00:00:00+09:00
 authors: ["SG Lee"]
 categories: ["Application"]
