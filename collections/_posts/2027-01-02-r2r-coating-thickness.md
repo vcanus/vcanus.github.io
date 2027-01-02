@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Predicting roll-to-roll coating thickness — starting from the process principle, selecting variables with data"
+title: "Predicting roll-to-roll coating thickness"
 date: 2027-01-02T00:00:00+09:00
 authors: ["SG Lee"]
 categories: ["Application"]
@@ -10,7 +10,7 @@ description: "Thickness in slot-die coating, predicted from process data and men
 
 In roll-to-roll coating, thickness is confirmed after the coating is done. The thickness gauge sits at a distance from the coater, so there is a time difference between the moment the coating liquid meets the web and the moment that position is measured. By the time a change in conditions shows up in the measurement, the length that passed in between has already been produced.
 
-This post is an application case in which **coating thickness was predicted from process data and meniscus images** in a slot-die coating process. It concentrates less on the model than on what comes before it: **deciding what to collect from the process principle and selecting the variables through data analysis**.
+This post is an application case in which **coating thickness was estimated at the coater itself, from process data and meniscus images**, in a slot-die coating process. It concentrates less on the model than on what comes before it: **deciding what to collect from the process principle and selecting the variables through data analysis**.
 
 ## What the prediction is based on
 
@@ -18,7 +18,7 @@ Three kinds of data are used.
 
 {% include theme/solution-diagram.html name="coating-setup" %}
 
-The meniscus is the liquid surface the coating liquid forms between the lips of the slot die and the web. The liquid filling the space between the die and the web is called the coating bead, and its boundaries on either side are the upstream meniscus and the downstream meniscus. A camera installed at the side of the coater shows this cross-section as an outline.
+The meniscus is the liquid surface the coating liquid forms between the lips of the slot die and the web. The liquid filling the space between the die and the web is called the coating bead, and its boundaries on either side are the upstream meniscus and the downstream meniscus. A camera installed at the side of the coater shows this cross-section as an outline at the edge of the coating.
 
 {% include theme/solution-diagram.html name="meniscus-profile" %}
 
@@ -28,17 +28,20 @@ Before collecting data, the principle of the process is established first. It de
 
 > **Wet film thickness = flow rate ÷ (coating width × web speed)**
 
-Thickness after drying follows from this together with the solids content of the coating liquid. The coating gap and the viscosity of the liquid do not change the average thickness. They govern the range of conditions in which the coating bead stays stable, and the variation of thickness along and across the web. In operation, the coating gap and web speed are set within the range where the bead is stable and then held, and thickness is adjusted mainly through the flow rate.
-
-The set values of flow rate and speed only fix the average. Pump pulsation, changes in the state of the coating liquid and gap variation from the rotation of the roll do not appear in the set values; their result appears first in the shape of the bead. This is why meniscus images are added to the process data.
-
-By this principle, the data to collect falls into three groups.
+Thickness after drying follows from this together with the solids content of the coating liquid. The coating gap and the viscosity of the liquid do not change the average thickness. They govern the range of conditions in which the coating bead stays stable, and the uniformity of thickness. In operation, the coating gap and web speed are set within the range where the bead is stable and then held, and thickness is adjusted mainly through the flow rate.
 
 | Role | Variables | Relation to thickness |
 |---|---|---|
 | Set the average thickness | Flow rate (pump speed), web speed, coating width, solids content | The pre-metering relation as it stands |
 | Set bead stability and uniformity | Coating gap, viscosity of the liquid | Leave the average unchanged; govern thickness variation and defects |
-| Show the result first | Meniscus shape | The balance of the variables above appears as shape |
+| Show the actual state first | Meniscus shape | The balance of the variables above appears as shape |
+
+What the relation gives is the average thickness for the set values. What the line needs is the state of the film that is actually forming now. When the state of the coating liquid, the supply system or the gap changes, the set values stay the same while the film changes, and this change appears in the shape of the bead before it reaches the thickness gauge. Adding meniscus images to the process data provides two things.
+
+- Thickness is estimated at the coater, ahead of the thickness gauge
+- The shape of the bead is recorded as numbers, so how the shape changes with conditions can be tracked
+
+In this case, process data from the equipment controller (flow rate, web speed, coating gap and others), meniscus images and thickness measurements were collected.
 
 ## Collecting the data
 
@@ -47,11 +50,10 @@ Collection is built around a message broker. Modules that produce data and modul
 | Source | Collection | Storage |
 |---|---|---|
 | Process data | From the equipment controller, every 0.1 s | Time-series database |
-| High-speed signals | From a data acquisition device at 10 kHz (10,000 points per second per channel) | Time-series database |
 | Meniscus images | Camera images analyzed and converted to feature values | Time-series database |
 | Equipment and process information, events | Recorded as the process runs | Relational database |
 
-Time-series data can be searched by a time condition or by events that occurred on the equipment. Data that arrives quickly is gathered in a buffer and stored in batches.
+Time-series data can be searched by a time condition or by events that occurred on the equipment.
 
 ## Converting images to numbers
 
@@ -65,13 +67,13 @@ Images taken from the side cannot be used as they are. Fixtures outside the foca
 <figure>
 <div style="display:flex; gap:12px;">
 <img src="/assets/images/gen/projects/r2r1.webp" alt="Raw image taken from the side of the coater" width="521" height="335" loading="lazy">
-<img src="/assets/images/gen/projects/r2r2.webp" alt="Meniscus region extracted after background removal" width="521" height="335" loading="lazy">
-<img src="/assets/images/gen/projects/r2r3.webp" alt="Angles calculated at the feature points of the contour" width="521" height="335" loading="lazy">
+<img src="/assets/images/gen/projects/r2r2.webp" alt="Region of coating liquid filling the space between the die tip and the roll" width="521" height="335" loading="lazy">
+<img src="/assets/images/gen/projects/r2r3.webp" alt="Points where the contour bends and the angle calculated at each point" width="521" height="335" loading="lazy">
 </div>
-<figcaption>Raw image, extracted meniscus region, and angles calculated at the feature points of the contour</figcaption>
+<figcaption>From left: the raw image, the region of coating liquid filling the space between the die tip and the roll (white), and the points where its contour bends with the angle calculated at each</figcaption>
 </figure>
 
-The extracted region is divided into **upstream** and **downstream** with the die as the reference, and angles, distances, areas and centroid positions are calculated in each. A single instantaneous value is not used as it is; values over a set period are gathered, and their mean, variance, maximum and minimum are taken together as features. This makes the features less sensitive to image noise and to changes in the state of the roll.
+The extracted region is divided into **upstream** and **downstream** with the die as the reference, and angles, distances, areas and centroid positions are calculated in each. A single instantaneous value is not used as it is; values over a set period are gathered, and their mean, variance, maximum and minimum are taken together as features. This keeps the features steady against image noise and lets changes in the state of the bead be read reliably.
 
 This processing runs on the device that captures the images, and only the feature values are sent to the message broker. The images become time-series data and sit in the same store as the process data.
 
@@ -97,17 +99,26 @@ The correlation coefficients between independent variables are computed as a mat
 - **Variables carrying the same information** — for example, the horizontal and vertical change of the upstream meniscus centroid had a correlation coefficient of 0.98 or higher. The two are effectively the same information, so only one is kept
 - **The relation between process variables and shape** — the data confirmed that meniscus features change together with process conditions. This agrees with the principle that the balance of the process variables appears as shape
 
-There is a reason to sort out overlapping variables first. When several variables carry the same information, contribution is divided among them, and the ranking in the next step becomes unstable. The effect on prediction performance is small. In this case, the difference in prediction performance before and after removing highly correlated variables was under 2 %. Prediction holds with fewer variables, and interpretation and the later optimization become easier to that extent.
+There is a reason to sort out overlapping variables first. When several variables carry the same information, contribution is divided among them, and the ranking in the next step becomes unstable. Prediction performance held after the highly correlated variables were removed. With fewer variables, interpretation and the later search for conditions become easier.
 
 ### Contribution analysis — finding variables that affect thickness
 
-How much each variable contributes to the thickness prediction is ranked by the mean magnitude of its SHAP value. In the model given both process data and meniscus features, pump speed ranked highest; in the model given meniscus features only, the angle of the downstream meniscus ranked highest. In both models, downstream features took the upper ranks.
+How much each variable contributes to the thickness prediction is ranked by the mean magnitude of its SHAP value. In the model given both process data and meniscus features, pump speed ranked highest, followed by features of the downstream meniscus. In the model given meniscus features only, the angle of the downstream meniscus ranked highest.
 
-This result, obtained from the data, agrees with the process principle. Pump speed is the flow rate, and flow rate sets wet film thickness. The downstream meniscus is where the coated film leaves the die, and its curvature is tied to film thickness.
+Flow rate at the top is the pre-metering relation as it stands. What follows it is the point to note. Even in a model that already has the flow rate as an input, features of the downstream meniscus showed a high contribution. The shape carries information separate from the set values. The downstream meniscus is where the coated film leaves the die, and its curvature is tied to film thickness.
+
+### The variables selected
+
+Through the two analyses, five of the meniscus features were selected as inputs for the thickness prediction.
+
+| Region | Selected features |
+|---|---|
+| Downstream meniscus | Height, depth, angle (median), vertical change of centroid |
+| Upstream meniscus | Angle (median) |
 
 ## Building the models
 
-XGBoost was used as the prediction algorithm. The data was split at random into 80% for training and 20% for testing. Three models with different input compositions were compared.
+XGBoost was used as the prediction algorithm, and the error was evaluated on data not used for training. Three models with different input compositions were compared.
 
 | Composition | Input | Test error (MAPE) |
 |---|---|---|
@@ -115,27 +126,27 @@ XGBoost was used as the prediction algorithm. The data was split at random into 
 | Meniscus-only model | Meniscus features | 1.72 % |
 | Sequential model | Process data → predicted meniscus features → predicted thickness | About 6 % |
 
-Meniscus features alone gave an error close to that of the integrated model. The balance of flow rate, speed and gap is already contained in the shape. The sequential model has a larger error because the errors of two models accumulate, but it runs from process conditions through to thickness and so becomes the basis of the next step.
+The error of the meniscus-only model is 0.3 percentage points above that of the integrated model. Thickness can be estimated from images alone, without process data. The sequential model is a two-stage composition: it predicts the meniscus shape from process conditions, then predicts thickness from that shape. The errors of the two stages add up, but because it links process conditions, shape and thickness into one, it forms the frame of the next step, recommending conditions.
 
-## From target thickness to control variables
+## From target thickness to flow rate
 
-Reversing the direction of prediction gives a recommendation. Given the thickness to be reached, the value of a process variable that can be changed (a control variable) is calculated by optimization. The control variable used to adjust thickness is mainly the flow rate.
+Using the prediction model in reverse gives a recommendation of conditions. Given the thickness to be reached, the value of the control variable that brings the prediction closest to it is searched for and presented. The control variable used to adjust thickness is mainly the flow rate.
 
 {% include theme/solution-diagram.html name="coating-loop" %}
 
-On screen, the control variable to be recommended is selected and the target thickness is entered. The remaining process values are retrieved from the database. The result shows the recommended value together with the expected difference from the target.
+The recommendation takes in the current process values together with the meniscus features. Where the pre-metering relation gives a flow rate based on set values, this recommendation reflects the state of the bead now. On screen, the target thickness is entered and the remaining process values are retrieved from the database. The result shows the recommended value together with the expected difference from the target.
 
-The variable selection matters again here. The fewer variables an optimization handles, the less likely it is to settle in a local minimum. The thickness prediction model is not given every meniscus feature, only those selected by contribution.
+The variable selection matters here as well. The fewer the inputs, the simpler the search and the steadier the result. This is why the thickness prediction model uses only the five features selected above.
 
-## What remains
+## Extending the application
 
-- The meniscus takes many shapes depending on conditions. Predicting from images alone requires training on a wider range of shapes
-- Coating thickness can vary with the material and composition of the coating liquid. This information needs to be added to the input variables for performance to hold with other materials
-- One side camera observes a single cross-section. Where the thickness distribution across the web matters, cameras are added or other measurements are combined
+When the same configuration is extended to other conditions and other processes, the following are added.
 
-## Applying this to other processes
+- **A wider range of conditions** — the meniscus takes many shapes depending on conditions. When the range of operating conditions widens, shapes from that range are added to the training
+- **Information on the coating liquid** — in a process where material and composition change, that information is added to the input variables
+- **Distribution across the web** — the side camera observes the cross-section at the edge of the coating. Where the thickness distribution across the web matters, cameras are added or other measurements are combined
 
-The structure of this case is not limited to coating. The same order applies wherever measurement results arrive later than the process, or wherever the state of the process appears in images first: decide what to collect from the process principle, collect it without reducing it, align it in time, select the variables by analysis, then build the model.
+This structure is not limited to coating. The same order applies wherever measurement results arrive later than the process, or wherever the state of the process appears in images first: decide what to collect from the process principle, collect it without reducing it, align it in time, select the variables by analysis, then build the model.
 
 Collection and storage, feature extraction and model execution are configured as workflows in [TSLoom](/services/tsloom/). Virtual metrology for processes where measurement is delayed is covered in [Anomaly Detection & Forecasting](/projects/anomaly-forecasting/), and judging a continuous process by segments in [Solutions by Process Type](/projects/process-types/).
 
