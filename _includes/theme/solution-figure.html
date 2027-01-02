@@ -14,7 +14,8 @@
 {%- case include.slug -%}
   {%- when "anomaly-forecasting" -%}{%- assign sf_crop = "330 0 900 420" -%}
   {%- when "inspection-assessment" -%}{%- assign sf_crop = "50 0 900 420" -%}
-  {%- when "robotics-control" -%}{%- assign sf_crop = "420 0 900 420" -%}
+  {%- when "form-path" -%}{%- assign sf_crop = "420 0 900 420" -%}
+  {%- when "robotics-control" -%}{%- assign sf_crop = "300 0 900 420" -%}
   {%- when "process-types" -%}{%- assign sf_crop = "60 0 900 420" -%}
   {%- else -%}{%- assign sf_crop = "350 0 900 420" -%}
 {%- endcase %}
@@ -55,8 +56,9 @@
     <path class="sf-glyph" d="M778 212l15 16l30-34"/>
     <circle class="sf-st" cx="1010" cy="210" r="13"/>
     <circle class="sf-st" cx="1170" cy="210" r="13"/>
-  {%- when "robotics-control" %}
-    {%- comment %} 측정한 점 → 생성한 경로 → 실행 중인 동작(공구가 선 자리), 남은 구간은 점선 {% endcomment %}
+  {%- when "form-path" %}
+    {%- comment %} 측정한 점 → 생성한 경로 → 실행 중인 동작(공구가 선 자리), 남은 구간은 점선.
+        공구 축은 그 자리의 면 법선 — 경로에 직각이고, 역의 중심에서 곧게 뻗어 원의 끝점에서 나간다 {% endcomment %}
     <path class="sf-hair" d="M120 372H1480"/>
     <g class="sf-pt"><circle cx="120" cy="330" r="7"/><circle cx="156" cy="311" r="7"/><circle cx="192" cy="292" r="7"/><circle cx="228" cy="273" r="7"/><circle cx="264" cy="255" r="7"/><circle cx="300" cy="237" r="7"/><circle cx="336" cy="220" r="7"/><circle cx="372" cy="204" r="7"/><circle cx="408" cy="188" r="7"/><circle cx="444" cy="173" r="7"/><circle cx="480" cy="160" r="7"/><circle cx="516" cy="148" r="7"/></g>
     <g class="sf-pt sf-pt--soft"><circle cx="138" cy="346" r="5"/><circle cx="174" cy="327" r="5"/><circle cx="210" cy="309" r="5"/><circle cx="246" cy="290" r="5"/><circle cx="282" cy="272" r="5"/><circle cx="318" cy="254" r="5"/><circle cx="354" cy="238" r="5"/><circle cx="390" cy="222" r="5"/><circle cx="426" cy="207" r="5"/><circle cx="462" cy="193" r="5"/><circle cx="498" cy="180" r="5"/></g>
@@ -65,9 +67,23 @@
     <path class="sf-line sf-c3 sf-next" d="M1262 219L1282 228L1302 238L1322 248L1342 258L1362 268L1382 278L1402 289L1422 299L1442 310L1462 320L1480 330"/>
     <rect class="sf-st" x="522" y="120" width="36" height="40" rx="18"/>
     <rect class="sf-st" x="982" y="104" width="36" height="40" rx="18"/>
-    <path class="sf-rule" d="M1240 183L1296 91"/>
+    <path class="sf-rule" d="M1247 193.5L1294.2 88.6"/>
     <circle class="sf-st" cx="1240" cy="209" r="17"/>
-    <circle class="sf-st sf-st--fill" cx="1300" cy="83" r="11"/>
+    <circle class="sf-st sf-st--fill" cx="1297.5" cy="81.3" r="11"/>
+  {%- when "robotics-control" %}
+    {%- comment %} 장치 셋(가는 먹선)이 차례로 한 시퀀스(VURT-X 노선)에 들어온다 — 들어오는 자리가 스텝, 뒤는 이어질 구간 {% endcomment %}
+    <path class="sf-feed" d="M180 110H380L520 250"/>
+    <path class="sf-feed" d="M480 370H700L820 250"/>
+    <path class="sf-feed" d="M760 110H980L1120 250"/>
+    <path class="sf-line sf-c3" d="M120 250H1400"/>
+    <path class="sf-line sf-c3 sf-next" d="M1434 250H1500"/>
+    <circle class="sf-st" cx="180" cy="110" r="13"/>
+    <circle class="sf-st" cx="480" cy="370" r="13"/>
+    <circle class="sf-st" cx="760" cy="110" r="13"/>
+    <rect class="sf-st" x="502" y="230" width="36" height="40" rx="18"/>
+    <rect class="sf-st" x="802" y="230" width="36" height="40" rx="18"/>
+    <rect class="sf-st" x="1102" y="230" width="36" height="40" rx="18"/>
+    <circle class="sf-st" cx="1400" cy="250" r="17"/>
   {%- when "process-types" %}
     {%- comment %} 낱장 · 낱개 · 묶음 · 연속 — 세는 단위가 달라도 한 역으로 받아 세 제품으로 {% endcomment %}
     <g class="sf-box"><circle cx="110" cy="66" r="28"/><circle cx="194" cy="66" r="28"/><circle cx="278" cy="66" r="28"/><circle cx="362" cy="66" r="28"/><circle cx="446" cy="66" r="28"/><rect x="84" y="130" width="52" height="52" rx="10"/><rect x="162" y="130" width="52" height="52" rx="10"/><rect x="240" y="130" width="52" height="52" rx="10"/><rect x="318" y="130" width="52" height="52" rx="10"/><rect x="396" y="130" width="52" height="52" rx="10"/><rect x="474" y="130" width="52" height="52" rx="10"/><rect x="84" y="220" width="226" height="52" rx="26"/><rect x="334" y="220" width="226" height="52" rx="26"/><rect x="84" y="312" width="476" height="48" rx="12"/></g>

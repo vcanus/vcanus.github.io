@@ -167,6 +167,43 @@
     padding-bottom: 32px;
   }
 }
+// 솔루션 상세 — 소개글(왼쪽)과 작은 대표 그림(오른쪽)을 나란히. 목록의 글 · 그림 자리와 같은 순서다.
+// 소개글은 본문의 첫 제목 앞 글(_layouts/project.html 이 올려 보낸다). 아래를 먹색 실선으로 맺는다.
+.page-head__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+  column-gap: 72px;
+  align-items: center;
+  margin-top: 52px;
+  padding-bottom: 56px;
+  border-bottom: 1.5px solid var(--vc-ink);
+  @media (max-width: 1099px) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+    column-gap: 48px;
+  }
+  @media (max-width: 799px) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
+    margin-top: 36px;
+    padding-bottom: 36px;
+  }
+}
+.page-head__intro-text {
+  max-width: 36em;
+  font-size: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  line-height: 1.75;
+  color: var(--vc-ink);
+  html:not(:lang(ko)):not(:lang(ja)):not(:lang(zh)) & {
+    line-height: 1.68;
+  }
+  p {
+    margin: 0;
+    text-wrap: pretty;
+  }
+  p + p {
+    margin-top: 0.9em;
+  }
+}
 .page-head--post {
   h1 {
     max-width: 22em;
@@ -537,4 +574,28 @@
     line-height: 1.6;
     overflow: auto;
   }
+}
+
+// 솔루션 상세 아래의 적용 사례 — solutions 에 이 솔루션을 적은 블로그 글 (_layouts/project.html)
+// 글이 있을 때만 나오고, 본문의 아래 여백을 이 구역이 넘겨받는다.
+.page-body:has(+ .page-cases) {
+  padding-bottom: 72px;
+}
+.page-cases {
+  padding-bottom: 128px;
+  font-family: var(--vc-font);
+  @media (max-width: 899px) {
+    padding-bottom: 88px;
+  }
+  .page-related {
+    margin-top: 28px;
+  }
+}
+.page-cases__title {
+  margin: 0 0 22px;
+  font-size: clamp(1.625rem, 1.3rem + 1.1vw, 2.125rem);
+  font-weight: 780;
+  line-height: 1.28;
+  letter-spacing: -0.028em;
+  color: var(--vc-ink);
 }
