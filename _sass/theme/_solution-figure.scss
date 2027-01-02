@@ -8,6 +8,10 @@
   --sf-ink: var(--vc-ink);
   --sf-soft: color-mix(in srgb, var(--vc-ink) 26%, transparent);
   --sf-bg: var(--vc-bg);
+  // 그림의 svg 에는 스타일이 없을 때를 위한 기본 선(stroke="currentColor")이 적혀 있다 — 여기서 거둔다
+  svg {
+    stroke: none;
+  }
 }
 .sol-fig {
   display: block;

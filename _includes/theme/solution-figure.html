@@ -8,6 +8,8 @@
   그림판은 1600×420. 넓은 그림은 왼쪽 끝이 글줄의 기준선에 오도록 72 부터 보인다.
   sf_crop 은 목록과 좁은 화면에서 보일 가운데 구간(viewBox).
   색 · 굵기는 _sass/theme/_solution-figure.scss. 장식이라 읽기 도구에는 숨긴다.
+  svg 에 적은 fill="none" stroke="currentColor" 는 스타일이 아직 없을 때(캐시에 옛 스타일이 남은 때)의 기본값 —
+  면이 검게 칠해지지 않고 가는 선으로 보인다. 스타일이 오면 그쪽이 이긴다.
 {%- endcomment -%}
 {%- case include.slug -%}
   {%- when "anomaly-forecasting" -%}{%- assign sf_crop = "330 0 900 420" -%}
@@ -80,7 +82,7 @@
   </symbol>
   </svg>
   {%- unless include.compact %}
-  <svg class="sol-fig__wide" viewBox="72 0 1456 420" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
+  <svg class="sol-fig__wide" fill="none" stroke="currentColor" stroke-width="5" viewBox="72 0 1456 420" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
   {%- endunless %}
-  <svg class="sol-fig__crop" viewBox="{{ sf_crop }}" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
+  <svg class="sol-fig__crop" fill="none" stroke="currentColor" stroke-width="5" viewBox="{{ sf_crop }}" focusable="false"><use href="#solfig-{{ include.slug }}" width="1600" height="420"/></svg>
 </span>
