@@ -2,7 +2,7 @@
 title: "Solutions by Process Type"
 description: "Whatever the process counts as one, we take that unit as it is — semiconductor, discrete assembly, batch, continuous"
 date: 2026-12-31
-weight: 4
+weight: 5
 header_transparent: false
 client: ""
 

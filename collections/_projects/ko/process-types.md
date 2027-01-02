@@ -3,7 +3,7 @@ lang: ko
 title: "공정 형태별 대응"
 description: "공정이 무엇을 하나로 세는지, 그 단위를 그대로 받습니다 — 반도체 · 이산 조립 · 배치 · 연속"
 date: 2026-12-31
-weight: 4
+weight: 5
 header_transparent: false
 client: ""
 

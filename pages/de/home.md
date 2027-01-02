@@ -44,8 +44,8 @@ intro:
 projects:
   enabled: true
   heading: "VCANUS-Lösungen"
-  sub_heading: "Vier Bereiche — was wir darin übernehmen und wie es angewendet wird."
-  limit: 4
+  sub_heading: "Fünf Bereiche — was wir darin übernehmen und wie es angewendet wird."
+  limit: 5
   view_more_button_text: "Alle Lösungen ansehen"
   view_more_button_link: "/projects/"
 

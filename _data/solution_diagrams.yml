@@ -90,7 +90,7 @@ shape-deviation:
     key: ["측정한 단면", "설계 형상 · 음영은 공차 범위"]
     note: "벗어난 구간이 어디인지, 얼마나 벗어났는지가 판정 근거로 함께 남습니다"
 
-robotics-flow:
+form-path-flow:
   en:
     title: "Measure the form, generate the path, carry it out"
     sub: "Also for parts with no drawing, or a form that differs piece by piece"
@@ -98,7 +98,7 @@ robotics-flow:
       - { title: "Measure the form", lines: ["3D measuring systems", "Robot-mounted sensors", "Laser scanners"] }
       - { title: "Build the form", lines: ["From measured points", "into a 3D form", "with deviation from design"] }
       - { title: "Generate the path", lines: ["Machining · measuring paths", "Multi-axis tool orientation", "Verified on screen first"] }
-      - { title: "Carry it out", lines: ["Directly with a robot tool", "or exported as G-code", "for machining or DED"] }
+      - { title: "Carry it out", lines: ["Directly with a robot tool", "or exported as G-code", "for cutting, printing, dispensing"] }
     note: "All on one work tree — the four stages share the coordinate system and the tool and sensor libraries"
   ko:
     title: "형상을 측정해 경로를 생성하고 수행합니다"
@@ -107,7 +107,7 @@ robotics-flow:
       - { title: "형상을 측정합니다", lines: ["3차원 측정기", "로봇에 단 센서", "레이저 스캐너"] }
       - { title: "형상을 생성합니다", lines: ["측정한 점에서", "3차원 형상으로", "설계와의 차이까지"] }
       - { title: "경로를 생성합니다", lines: ["가공 · 측정 경로", "공구를 기울이는 다축 자세", "생산 전 화면에서 검증"] }
-      - { title: "수행합니다", lines: ["로봇에 단 툴로 직접", "또는 G코드로 내보내", "가공 · DED 장비가 받음"] }
+      - { title: "수행합니다", lines: ["로봇에 단 툴로 직접", "또는 G코드로 내보내", "절삭 · 프린팅 · 디스펜싱 장비로"] }
     note: "같은 작업 트리에서 이어집니다 — 좌표계와 공구 · 센서 라이브러리를 네 단계가 공유합니다"
 
 measure-to-path:

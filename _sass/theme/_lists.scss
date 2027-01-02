@@ -137,7 +137,8 @@
 .list-station {
   position: relative;
   display: grid;
-  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 440px);
+  // 셋째 칸은 대표 그림 — 글 묶음(제목 · 설명 · 제품)보다 크게 솟지 않도록 396px
+  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 396px);
   column-gap: 32px;
   align-items: center;
   padding: 40px 0;
@@ -185,7 +186,7 @@
     transform: translateX(8px);
   }
   @media (max-width: 1099px) {
-    grid-template-columns: 64px minmax(0, 1fr) minmax(0, 320px);
+    grid-template-columns: 64px minmax(0, 1fr) minmax(0, 288px);
     column-gap: 24px;
     > .vc-mark {
       width: 64px;
