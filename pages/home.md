@@ -45,8 +45,8 @@ intro:
 projects:
   enabled: true
   heading: "VCANUS Solutions"
-  sub_heading: "Four fields — what we take on in each, and how it is applied."
-  limit: 4
+  sub_heading: "Five fields — what we take on in each, and how it is applied."
+  limit: 5
   view_more_button_text: "View All Solutions"
   view_more_button_link: "/projects/"
 

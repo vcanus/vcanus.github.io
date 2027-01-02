@@ -44,8 +44,8 @@ intro:
 projects:
   enabled: true
   heading: "VCANUS ソリューション"
-  sub_heading: "4つの分野で当社が担う領域と適用方法です。"
-  limit: 4
+  sub_heading: "5つの分野で当社が担う領域と適用方法です。"
+  limit: 5
   view_more_button_text: "すべてのソリューションを見る"
   view_more_button_link: "/projects/"
 

@@ -17,6 +17,13 @@
   {%- comment %} 검사 틀 안의 판정 {% endcomment %}
   <path class="vc-mark__glyph" d="M14 19v-5h5M29 14h5v5M34 29v5h-5M19 34h-5v-5"/>
   <path class="vc-mark__glyph" d="M19 24.5l3.5 3.5 6.5-7.5"/>
+  {%- when "form-path" %}
+  {%- comment %} 측정한 점 둘이 경로로 이어지고, 경로 위 한 자리에서 법선이 선다 {% endcomment %}
+  <circle class="vc-mark__dot" cx="12" cy="31" r="1.5"/>
+  <circle class="vc-mark__dot" cx="14.9" cy="27.4" r="1.5"/>
+  <path class="vc-mark__glyph" d="M18.3 24.8c3.6-3.4 10.8-4.6 17.7 0.2M28 19.5l0.6-6.1"/>
+  <circle class="vc-mark__glyph" cx="27.8" cy="21.9" r="2.4"/>
+  <circle class="vc-mark__dot" cx="28.7" cy="12.3" r="1.5"/>
   {%- when "robotics-control" %}
   {%- comment %} 관절 둘, 집게 하나 {% endcomment %}
   <g transform="translate(-1.5 0)">

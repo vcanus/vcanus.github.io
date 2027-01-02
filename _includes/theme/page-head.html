@@ -10,6 +10,8 @@
     product    제품 키(tsloom …) — _data/lines.yml 에 있으면 그 제품 색의 노선과 역을 그린다
     solution   솔루션 파일 이름 — 분야 그림과 담당 제품 표시를 붙인다. 대표 그림(theme/solution-figure.html)이 있으면 image 대신 그것을 쓴다
     image      제목 아래 넓은 그림 (솔루션의 대표 그림 · 글의 대표 사진)
+    intro      소개글 마크업 — 솔루션의 대표 그림이 있을 때, 소개글(왼쪽)과 작은 그림(오른쪽)을 나란히 놓는다.
+               없으면 대표 그림이 제목 아래에 넓게 나간다
     date       글 날짜
     categories 글 분류 목록
     nav        머리 아래에 붙일 마크업 (블로그 목록의 분류 알약) — capture 로 만들어 넘긴다
@@ -63,7 +65,12 @@
       </ol>
     </div>
     {%- endif %}
-    {%- if has_fig %}
+    {%- if has_fig and include.intro %}
+    <div class="page-head__intro">
+      <div class="page-head__intro-text">{{ include.intro }}</div>
+      {% include theme/solution-figure.html slug=include.solution compact=true class="page-head__intro-fig" %}
+    </div>
+    {%- elsif has_fig %}
     {% include theme/solution-figure.html slug=include.solution class="page-head__fig" %}
     {%- elsif include.image %}
     <img class="page-head__figure" src="{{ include.image | relative_url }}" alt="">

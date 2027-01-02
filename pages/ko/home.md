@@ -44,8 +44,8 @@ intro:
 projects:
   enabled: true
   heading: "VCANUS 솔루션"
-  sub_heading: "네 분야에서 저희가 맡는 자리와 적용 방식입니다."
-  limit: 4
+  sub_heading: "다섯 분야에서 저희가 맡는 자리와 적용 방식입니다."
+  limit: 5
   view_more_button_text: "전체 솔루션 보기"
   view_more_button_link: "/projects/"
 

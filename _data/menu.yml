@@ -22,6 +22,8 @@ main:
         url: /projects/anomaly-forecasting/
       - name: "Inspection & Assessment"
         url: /projects/inspection-assessment/
+      - name: "Form & Path"
+        url: /projects/form-path/
       - name: "Robotics & Control"
         url: /projects/robotics-control/
       - name: "Solutions by Process Type"

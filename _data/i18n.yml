@@ -49,6 +49,11 @@ en:
     "Product": "Product"
     "Solution": "Solution"
     "Marketing": "Marketing"
+    "Application": "Application"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "Applications"
+    all_cases: "All applications"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Collection"
@@ -85,6 +90,7 @@ ko:
     "Terms and Conditions": "이용약관"
     "Anomaly Detection & Forecasting": "이상 감지·예측"
     "Inspection & Assessment": "검사·판정"
+    "Form & Path": "형상·경로"
     "Robotics & Control": "로봇·제어"
     "Solutions by Process Type": "공정 형태별 대응"
   ui:
@@ -130,6 +136,11 @@ ko:
     "Product": "제품"
     "Solution": "솔루션"
     "Marketing": "마케팅"
+    "Application": "적용 사례"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "적용 사례"
+    all_cases: "전체 보기"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "수집"
@@ -166,6 +177,7 @@ de:
     "Terms and Conditions": "Nutzungsbedingungen"
     "Anomaly Detection & Forecasting": "Anomalieerkennung & Prognose"
     "Inspection & Assessment": "Prüfung & Bewertung"
+    "Form & Path": "Form & Bahn"
     "Robotics & Control": "Robotik & Steuerung"
     "Solutions by Process Type": "Lösungen nach Prozesstyp"
   ui:
@@ -211,6 +223,11 @@ de:
     "Product": "Produkt"
     "Solution": "Lösung"
     "Marketing": "Marketing"
+    "Application": "Anwendung"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "Anwendungen"
+    all_cases: "Alle Anwendungen"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Erfassung"
@@ -247,6 +264,7 @@ ja:
     "Terms and Conditions": "利用規約"
     "Anomaly Detection & Forecasting": "異常検知・予測"
     "Inspection & Assessment": "検査・判定"
+    "Form & Path": "形状・経路"
     "Robotics & Control": "ロボット・制御"
     "Solutions by Process Type": "工程形態別の対応"
   ui:
@@ -292,6 +310,11 @@ ja:
     "Product": "製品"
     "Solution": "ソリューション"
     "Marketing": "マーケティング"
+    "Application": "適用事例"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "適用事例"
+    all_cases: "すべて見る"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "収集"
@@ -328,6 +351,7 @@ zh:
     "Terms and Conditions": "使用条款"
     "Anomaly Detection & Forecasting": "异常检测与预测"
     "Inspection & Assessment": "检测与判定"
+    "Form & Path": "形状与路径"
     "Robotics & Control": "机器人与控制"
     "Solutions by Process Type": "按工艺类型的解决方案"
   ui:
@@ -373,6 +397,11 @@ zh:
     "Product": "产品"
     "Solution": "解决方案"
     "Marketing": "营销"
+    "Application": "应用案例"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "应用案例"
+    all_cases: "查看全部"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "采集"
@@ -409,6 +438,7 @@ es:
     "Terms and Conditions": "Términos y condiciones"
     "Anomaly Detection & Forecasting": "Detección de anomalías y previsión"
     "Inspection & Assessment": "Inspección y evaluación"
+    "Form & Path": "Forma y trayectoria"
     "Robotics & Control": "Robótica y control"
     "Solutions by Process Type": "Soluciones por tipo de proceso"
   ui:
@@ -454,6 +484,11 @@ es:
     "Product": "Producto"
     "Solution": "Solución"
     "Marketing": "Marketing"
+    "Application": "Aplicación"
+  # 솔루션 상세 아래의 적용 사례 목록 (글 front matter 의 solutions 로 이어진다)
+  solution:
+    cases: "Aplicaciones"
+    all_cases: "Ver todas"
   # 노선도 — 역(노드) 이름 · 데이터 종류 · 범례. 구성은 _data/lines.yml
   nodes:
     collect: "Adquisición"

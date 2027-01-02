@@ -44,8 +44,8 @@ intro:
 projects:
   enabled: true
   heading: "VCANUS 解决方案"
-  sub_heading: "四个领域中我们承担的工作与应用方式。"
-  limit: 4
+  sub_heading: "五个领域中我们承担的工作与应用方式。"
+  limit: 5
   view_more_button_text: "查看全部解决方案"
   view_more_button_link: "/projects/"
 
